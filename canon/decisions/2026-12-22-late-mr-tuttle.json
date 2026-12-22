@@ -13,7 +13,21 @@
       "decision": "Bring reusable characters, places, art, music and dialogue practice from the game into the kit for review.",
       "status": "proposed",
       "date": "2026-12-22",
-      "basis": "Owner asked for relevant material to be added. Individual facts still need approval; see canon/late-mr-tuttle.json."
+      "basis": "Owner asked for relevant material to be added, then confirmed it is optional for every game."
+    },
+    {
+      "id": "LMT-03",
+      "decision": "Do not force canon. New lore is offered, not required. What games and other media actually use is what becomes canon, and the community decides that by using it.",
+      "status": "owner-confirmed",
+      "date": "2026-12-22",
+      "basis": "Direct owner statement."
+    },
+    {
+      "id": "LMT-04",
+      "decision": "The owner intends this to be a CC0 universe. Not yet applied: the existing rights notes stand until the owner confirms which files it covers.",
+      "status": "development-direction",
+      "date": "2026-12-22",
+      "basis": "Direct owner statement of intent. CC0 cannot be withdrawn, and some files have their own terms (fonts, theme music, generated art)."
     }
   ]
 }

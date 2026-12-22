@@ -1,6 +1,6 @@
 # The Late Mr. Tuttle: new people, places and rules
 
-**Everything here is proposed.** It comes from a detective game in development. The [data version](late-mr-tuttle.json) uses the same facts. **No spoilers:** the solution is not recorded in this public repository.
+**Everything here is optional.** Use it, change it or ignore it. It comes from a detective game in development. The [data version](late-mr-tuttle.json) uses the same facts. **No spoilers:** the solution is not recorded in this public repository.
 
 A Guild appraiser is found at his desk behind a door bolted from the inside. Squeak decides it is murder. Brick broke the door and feels bad about it.
 
@@ -51,9 +51,13 @@ The Guild is funniest when a rule is reasonable on its own and terrible next to 
 - **Velvet and Brick:** she can lie to a clever question, but not easily to somebody who believes her.
 - **Finch:** vain, not wicked. He signed a false statement because the form said "Leader of the Party".
 
-## Questions for Raul
+## Can I use this?
 
-1. May Tuttle and Pell appear in other games, or only in this one?
-2. Do the Guild rules apply across Crookhaven, or only in this case?
-3. Is Squeak's oilskin coat his official night outfit?
-4. Are Velvet's glass pearls true everywhere?
+Yes. None of it is required. Raul answered on 2026-12-22:
+
+- **Can Tuttle and Pell appear in other games?** Yes, if a game wants them.
+- **Do the Guild rules apply across Crookhaven?** They can. No game has to use them.
+- **Is the oilskin coat Squeak's night outfit?** It can be.
+- **Are Velvet's pearls glass everywhere?** They can be. Another story may decide otherwise.
+
+See [how canon works here](README.md#how-something-becomes-canon).

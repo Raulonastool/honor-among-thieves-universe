@@ -13,4 +13,4 @@
 | The paper remembers | A closing Daily Vine built from the player's choices: confident, and wrong. | Everything |
 
 ## Before release
-Finish the case, get the new lore approved, and replace the pinned universe version with the approved one.
+Finish the case and pin the universe version it was built with.

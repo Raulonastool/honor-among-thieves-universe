@@ -3,7 +3,7 @@
 **Read first:** [canon governance](canon/README.md) and [decisions](canon/decisions/2026-12-21-franchise-foundation.json), then the [world bible](canon/WORLD_BIBLE.md), [character bible](canon/CHARACTER_BIBLE.md), [visual sheets](style/characters/README.md), root registries and art direction. The original audit is historical evidence.
 
 ## Rules
-1. **Do not invent canon silently.** Label new facts `proposed` until the owner approves them.
+1. **Do not invent canon silently.** Label new facts `proposed`. Proposed lore is optional: use it, change it or skip it. See [how something becomes canon](canon/README.md#how-something-becomes-canon).
 2. **Do not settle a CON-xx conflict yourself.** Avoid the topic or ask.
 3. **Keep IDs forever.** Use `char.finch`, `item.boots`, `loc.crooked-spoon`. Add, never rename.
 4. **Canon hierarchy:** explicit approved owner decision > approved bible and masters > released-game evidence > earlier briefs > prompts/alternates. Proposed development material remains reviewable; shipped facts remain historical facts.
