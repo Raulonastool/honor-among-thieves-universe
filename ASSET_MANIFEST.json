@@ -2,7 +2,7 @@
   "schema": "hat-universe/assets@1",
   "generated": "2026-12-22",
   "base": "Paths are relative to this file. live_path is relative to the running game.",
-  "count": 200,
+  "count": 237,
   "excluded": "Player records, room data, the developer key and friends' feedback screenshots were left out on purpose.",
   "sound_effects": "All effects are synthesized in source/public/sound.js; no audio files exist for them.",
   "vector_note": "Four legacy treasure SVGs had duplicate attributes removed so they open outside the game.",
@@ -3889,6 +3889,1034 @@
       "used_in_game": false,
       "approval_status": "draft",
       "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-master-street",
+      "path": "assets/masters/concepts/late-mr-tuttle/street-v1-draft.png",
+      "format": "png",
+      "bytes": 1756113,
+      "sha256": "dbefc9cb53334113e41c990e50521e05786f2ca24c18ead88bde786bfd279544",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [],
+      "npcs": [],
+      "items": [],
+      "locations": [
+        "loc.crookhaven",
+        "loc.guildhall"
+      ],
+      "purpose": "Noir master: crookhaven-night-street",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-master-arrival",
+      "path": "assets/masters/concepts/late-mr-tuttle/arrival-v1-draft.png",
+      "format": "png",
+      "bytes": 1939950,
+      "sha256": "bb906321f3ec50c3d043606a18bb50adbe38400a5f530499341da5f3c4dd0767",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.squeak",
+        "char.brick"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [
+        "loc.guildhall"
+      ],
+      "purpose": "Noir master: squeak-brick-arrival",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-master-corridor",
+      "path": "assets/masters/concepts/late-mr-tuttle/corridor-v1-draft.png",
+      "format": "png",
+      "bytes": 1781132,
+      "sha256": "6bd858c2da9e6feeaa1b78e77900d834abd72e76b0b6a6e9732bc4ad6bb15ced",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [],
+      "npcs": [],
+      "items": [],
+      "locations": [
+        "loc.guildhall"
+      ],
+      "purpose": "Noir master: guildhall-corridor",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-master-office",
+      "path": "assets/masters/concepts/late-mr-tuttle/office-v1-draft.png",
+      "format": "png",
+      "bytes": 1805451,
+      "sha256": "256d7c36dc57513da8851ed0461af5ff4eb9db24f3acbd8182513f9f19bc9773",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [],
+      "npcs": [
+        "npc.tuttle"
+      ],
+      "items": [],
+      "locations": [
+        "loc.guildhall-appraisal-office"
+      ],
+      "purpose": "Noir master: tuttle-office",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-master-grave",
+      "path": "assets/masters/concepts/late-mr-tuttle/grave-v1-draft.png",
+      "format": "png",
+      "bytes": 1694048,
+      "sha256": "581798bdadacd9368e36f136cd11c4507d7014d5b99d4696b49f88fb73bbbdb0",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [],
+      "npcs": [
+        "npc.gravedigger"
+      ],
+      "items": [],
+      "locations": [
+        "loc.guildhall-yard"
+      ],
+      "purpose": "Noir master: guild-yard-grave",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-master-tuttle-close",
+      "path": "assets/masters/concepts/late-mr-tuttle/tuttle-close-v1-draft.png",
+      "format": "png",
+      "bytes": 1910178,
+      "sha256": "dbbf412f9bd7e24484e2a29a5bd0f1780f79621da17ae7627f6ce3c9d791e863",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [],
+      "npcs": [
+        "npc.tuttle"
+      ],
+      "items": [],
+      "locations": [
+        "loc.guildhall-appraisal-office"
+      ],
+      "purpose": "Noir master: tuttle-closeup",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-master-pell-neutral",
+      "path": "assets/masters/concepts/late-mr-tuttle/pell-neutral-v1-draft.png",
+      "format": "png",
+      "bytes": 1724944,
+      "sha256": "5f13eecb0b03fd7684834f493ea98f577810a112bc03221949c615ae3ddb240d",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [],
+      "npcs": [
+        "npc.pell"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Noir master: pell-neutral",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-master-squeak-neutral",
+      "path": "assets/masters/concepts/late-mr-tuttle/squeak-neutral-v1-draft.png",
+      "format": "png",
+      "bytes": 1990766,
+      "sha256": "0ba02935611ba55a60829775d2e82f33abd4d335b5614b2347e1f7b82a15ec9c",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.squeak"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Noir master: squeak-noir-neutral",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-master-brick-tired",
+      "path": "assets/masters/concepts/late-mr-tuttle/brick-tired-v1-draft.png",
+      "format": "png",
+      "bytes": 2097503,
+      "sha256": "77596e3bd91aa035332b4d372cc972e3af409e95a0ec14040856029c6a866125",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.brick"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Noir master: brick-noir-tired",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-master-finch-neutral",
+      "path": "assets/masters/concepts/late-mr-tuttle/finch-neutral-v1-draft.png",
+      "format": "png",
+      "bytes": 1610526,
+      "sha256": "c20e6e744d34dbbc80ecae95f24e8fd5ac9a26e881f6806c6252e242fb37146c",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.finch"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Noir master: finch-interrogation-neutral",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-master-velvet-neutral",
+      "path": "assets/masters/concepts/late-mr-tuttle/velvet-neutral-v1-draft.png",
+      "format": "png",
+      "bytes": 1738119,
+      "sha256": "1caf08c8c9b659b05542f3f8acb5934aaf472ad99387abf090a6afc6b9226926",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.velvet"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Noir master: velvet interview, neutral",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-master-thumbnail",
+      "path": "assets/masters/concepts/late-mr-tuttle/thumbnail-v1-draft.png",
+      "format": "png",
+      "bytes": 1837134,
+      "sha256": "e440102e1c469ff16f14217fcfc6cd4a4ba2bfb824c6b5a9cf067cf59e96e159",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.squeak",
+        "char.brick"
+      ],
+      "npcs": [
+        "npc.tuttle"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Noir master: app store thumbnail",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-arrival",
+      "path": "assets/web/late-mr-tuttle/arrival.webp",
+      "format": "webp",
+      "bytes": 128204,
+      "sha256": "2d3a645ec6009f0c3374485505c9552538834aa94197bd7b2c0a06c7e8f8a4f3",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.squeak",
+        "char.brick"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [
+        "loc.guildhall"
+      ],
+      "purpose": "Noir game art: squeak-brick-arrival",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-brick-shocked",
+      "path": "assets/web/late-mr-tuttle/brick-shocked.webp",
+      "format": "webp",
+      "bytes": 40774,
+      "sha256": "2a06a0511c2e5b532af5f68a341958a8e5dc4e5a71ef70c92f9050167d0da827",
+      "project_paths": [],
+      "dimensions": [
+        560,
+        560
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.brick"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Noir game art: brick-noir-shocked",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-brick-smug",
+      "path": "assets/web/late-mr-tuttle/brick-smug.webp",
+      "format": "webp",
+      "bytes": 40580,
+      "sha256": "3eee0330dabfd13f684e720153a92780e2c54392d32cf101d235e4589ad7bd97",
+      "project_paths": [],
+      "dimensions": [
+        560,
+        560
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.brick"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Noir game art: brick-noir-content",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-brick-tired",
+      "path": "assets/web/late-mr-tuttle/brick-tired.webp",
+      "format": "webp",
+      "bytes": 41224,
+      "sha256": "7ab0faae43ffa6cebe40bbf983833f00ddfa387be848c940f09c1c390ed8ad78",
+      "project_paths": [],
+      "dimensions": [
+        560,
+        560
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.brick"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Noir game art: brick-noir-tired",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-chimney",
+      "path": "assets/web/late-mr-tuttle/chimney.webp",
+      "format": "webp",
+      "bytes": 85356,
+      "sha256": "5051624624e7ccc544149ef11e48527b6a700da2eb192708ed9b356cb708942c",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.squeak"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [
+        "loc.guildhall-appraisal-office"
+      ],
+      "purpose": "Noir game art: chimney-theory",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-coatstand",
+      "path": "assets/web/late-mr-tuttle/coatstand.webp",
+      "format": "webp",
+      "bytes": 104186,
+      "sha256": "35158869a066a4f295b6797c513292330ed20460f5fc1b9b822b1b8beed77a79",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.squeak",
+        "char.brick"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [
+        "loc.guildhall-appraisal-office"
+      ],
+      "purpose": "Noir game art: coat-stand-arrest",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-corridor",
+      "path": "assets/web/late-mr-tuttle/corridor.webp",
+      "format": "webp",
+      "bytes": 89524,
+      "sha256": "0fbba56566532ada841d4fc044061efd269e34ac1c70ecb6c57801a8059af6d0",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [],
+      "npcs": [],
+      "items": [],
+      "locations": [
+        "loc.guildhall"
+      ],
+      "purpose": "Noir game art: guildhall-corridor",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-finch-neutral",
+      "path": "assets/web/late-mr-tuttle/finch-neutral.webp",
+      "format": "webp",
+      "bytes": 61446,
+      "sha256": "9d21e6b0d54b51a6b38a9588a6b24b4839e1f5c51e0ad26d708dc3347045565e",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.finch"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Noir game art: finch-interrogation-neutral",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-finch-shocked",
+      "path": "assets/web/late-mr-tuttle/finch-shocked.webp",
+      "format": "webp",
+      "bytes": 61732,
+      "sha256": "fe375353f9ad7f8f461343fa30a9e6d41bba1eba80786796a81dd33bda8737f6",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.finch"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Noir game art: finch-interrogation-shocked",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-finch-smug",
+      "path": "assets/web/late-mr-tuttle/finch-smug.webp",
+      "format": "webp",
+      "bytes": 65564,
+      "sha256": "04be51b5ec6de415de10658085d7435acf70dc94d3ccc353dabd1a61dc51eb3f",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.finch"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Noir game art: finch-interrogation-smug",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-finch-soft",
+      "path": "assets/web/late-mr-tuttle/finch-soft.webp",
+      "format": "webp",
+      "bytes": 60188,
+      "sha256": "7c71e966a7d27a334d3e4db628ce0e3698a86240f08c3601c587ceab141ac09b",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.finch"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Noir game art: finch-interrogation-soft",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-grave",
+      "path": "assets/web/late-mr-tuttle/grave.webp",
+      "format": "webp",
+      "bytes": 90520,
+      "sha256": "dfeeaea4e325cac3b3f486afb2101c3c87c876f124866abd0d3e0c1d3ebd30c0",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [],
+      "npcs": [
+        "npc.gravedigger"
+      ],
+      "items": [],
+      "locations": [
+        "loc.guildhall-yard"
+      ],
+      "purpose": "Noir game art: guild-yard-grave",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-office",
+      "path": "assets/web/late-mr-tuttle/office.webp",
+      "format": "webp",
+      "bytes": 101620,
+      "sha256": "34c9affb91275665e4e4fc34a8f2dc04c36e315fd77f1a7caebf3a4676cae29c",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [],
+      "npcs": [
+        "npc.tuttle"
+      ],
+      "items": [],
+      "locations": [
+        "loc.guildhall-appraisal-office"
+      ],
+      "purpose": "Noir game art: tuttle-office",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-pell-neutral",
+      "path": "assets/web/late-mr-tuttle/pell-neutral.webp",
+      "format": "webp",
+      "bytes": 25836,
+      "sha256": "fb43f130d23fa1d75714dba55031505cfaf5c9ada0d7cc31e56f3714f8a578df",
+      "project_paths": [],
+      "dimensions": [
+        560,
+        560
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [],
+      "npcs": [
+        "npc.pell"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Noir game art: pell-neutral",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-squeak-angry",
+      "path": "assets/web/late-mr-tuttle/squeak-angry.webp",
+      "format": "webp",
+      "bytes": 36772,
+      "sha256": "ab55d66350a65e64471d98aebaa6238057165fc04a3bf712fe1f19387c688564",
+      "project_paths": [],
+      "dimensions": [
+        560,
+        560
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.squeak"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Noir game art: squeak-noir-angry-v2",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-squeak-brooding",
+      "path": "assets/web/late-mr-tuttle/squeak-brooding.webp",
+      "format": "webp",
+      "bytes": 37770,
+      "sha256": "4c7d823dd22101de1845a6bf06e583a97ae0897ba444e6bd53675e3c5c7d43fe",
+      "project_paths": [],
+      "dimensions": [
+        560,
+        560
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.squeak"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Noir game art: squeak-noir-brooding",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-squeak-neutral",
+      "path": "assets/web/late-mr-tuttle/squeak-neutral.webp",
+      "format": "webp",
+      "bytes": 36658,
+      "sha256": "6484d1ac3f06870c96b326e875e1b715d873897e941d8418da10108c84a88658",
+      "project_paths": [],
+      "dimensions": [
+        560,
+        560
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.squeak"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Noir game art: squeak-noir-neutral",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-squeak-shocked",
+      "path": "assets/web/late-mr-tuttle/squeak-shocked.webp",
+      "format": "webp",
+      "bytes": 37608,
+      "sha256": "af3cdd5bfddad7dadfac63f8aec29ee56e8cd1ad350287af098f6fe67c7e8c44",
+      "project_paths": [],
+      "dimensions": [
+        560,
+        560
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.squeak"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Noir game art: squeak-noir-shocked",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-squeak-smug",
+      "path": "assets/web/late-mr-tuttle/squeak-smug.webp",
+      "format": "webp",
+      "bytes": 37440,
+      "sha256": "c5d59ce7fc908d9241d34b153356e7f15ff47a82410847994d5ca88bb42638a9",
+      "project_paths": [],
+      "dimensions": [
+        560,
+        560
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.squeak"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Noir game art: squeak-noir-smug",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-street",
+      "path": "assets/web/late-mr-tuttle/street.webp",
+      "format": "webp",
+      "bytes": 110228,
+      "sha256": "ccb76d5a26c1c6f9f7644c8ea6d2dfdd76dbc132b2c3c626b10b02201efd0954",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [],
+      "npcs": [],
+      "items": [],
+      "locations": [
+        "loc.crookhaven",
+        "loc.guildhall"
+      ],
+      "purpose": "Noir game art: crookhaven-night-street",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-tuttle-close",
+      "path": "assets/web/late-mr-tuttle/tuttle-close.webp",
+      "format": "webp",
+      "bytes": 100204,
+      "sha256": "7b03b0a335e8b74084858feacd50dc05cfd26a933dbfe67abce176c3f4425a81",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [],
+      "npcs": [
+        "npc.tuttle"
+      ],
+      "items": [],
+      "locations": [
+        "loc.guildhall-appraisal-office"
+      ],
+      "purpose": "Noir game art: tuttle-closeup",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-velvet-neutral",
+      "path": "assets/web/late-mr-tuttle/velvet-neutral.webp",
+      "format": "webp",
+      "bytes": 85146,
+      "sha256": "9d9a51dad89b075e143170296826a24aa486c73219060e2608cc0b1cf09e827a",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.velvet"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Noir game art: velvet interview, neutral",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-velvet-pearls",
+      "path": "assets/web/late-mr-tuttle/velvet-pearls.webp",
+      "format": "webp",
+      "bytes": 81036,
+      "sha256": "6ce290a0cba83d5421d1c758c0a0d14e79e323a5c204bbe8f48408bdfdb3ba65",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.velvet"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Noir game art: velvet interview, guarded",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.late-mr-tuttle-web-velvet-soft",
+      "path": "assets/web/late-mr-tuttle/velvet-soft.webp",
+      "format": "webp",
+      "bytes": 81532,
+      "sha256": "34414c4ed314c5f6d297ea1454b62984602c0b765af8537532e04595ef57e28b",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "Generated for the owner's project; review-only draft, no general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) from recorded reference images; see style/late-mr-tuttle-generation.json.",
+      "characters": [
+        "char.velvet"
+      ],
+      "npcs": [],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Noir game art: velvet interview, soft",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.web-audio-rogues-waltz-midnight-v1-mp3",
+      "path": "assets/web/audio/rogues-waltz-midnight-v1.mp3",
+      "format": "mp3",
+      "bytes": 2699329,
+      "sha256": "607b6553b83c32c7068f772fe512fbc18a68ec685c9eea736dde326f4160aa5d",
+      "project_paths": [],
+      "license": "Processed from the owner-confirmed theme. No public license granted.",
+      "provenance": "assets/web/audio/rogues-waltz.mp3 slowed to 0.79, filtered and given echo. Not a new arrangement.",
+      "derived_from": "asset.web-audio-rogues-waltz-mp3",
+      "characters": [],
+      "items": [],
+      "purpose": "Night variation of the main theme",
+      "used_in_game": false,
+      "used_in": [
+        "game.the-late-mr-tuttle"
+      ],
+      "approval_status": "draft",
+      "rights_status": "derived-from-owner-confirmed"
     }
   ]
 }

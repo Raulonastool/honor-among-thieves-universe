@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "decisions": [
+    {
+      "id": "LMT-01",
+      "decision": "Develop The Late Mr. Tuttle as a detective game in this universe, led by Squeak and Brick. Title and premise approved.",
+      "status": "development-direction",
+      "date": "2026-12-22",
+      "basis": "Owner approved the title, premise and opening chapters during development."
+    },
+    {
+      "id": "LMT-02",
+      "decision": "Bring reusable characters, places, art, music and dialogue practice from the game into the kit for review.",
+      "status": "proposed",
+      "date": "2026-12-22",
+      "basis": "Owner asked for relevant material to be added. Individual facts still need approval; see canon/late-mr-tuttle.json."
+    }
+  ]
+}

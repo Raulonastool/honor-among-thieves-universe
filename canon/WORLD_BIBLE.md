@@ -46,3 +46,5 @@ Use relative eras: before expedition, dungeon expedition, tavern split, next mor
 - [Chronicles: proposed episodes](CHRONICLES.md)
 - [Illustrated Crookhaven map](../style/locations/MAP.md) and [location architecture](../style/locations/README.md)
 - [Prop backlog](../style/props/README.md)
+
+- [The Late Mr. Tuttle: proposed people, places and Guild rules](LATE_MR_TUTTLE.md)

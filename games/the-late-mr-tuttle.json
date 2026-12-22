@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "game.the-late-mr-tuttle",
+  "name": "The Late Mr. Tuttle",
+  "status": "in-development",
+  "source": "external",
+  "canonImpact": "fixed-story",
+  "worldEra": "after-dungeon",
+  "universeVersion": "7f50ad777b0343966e33b64ac516c1b5cd3b71d8",
+  "characters": [
+    "char.squeak",
+    "char.brick",
+    "char.finch",
+    "char.velvet",
+    "char.pip",
+    "char.boom"
+  ],
+  "items": [
+    "item.rock",
+    "item.hourglass"
+  ],
+  "runtime": "independent",
+  "notes": "Playable: the opening, the locked room, Finch and Velvet. All new lore is proposed. The solution is withheld from this public repository."
+}
