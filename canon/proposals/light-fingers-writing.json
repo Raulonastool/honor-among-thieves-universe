@@ -1,0 +1,364 @@
+{
+  "schema": 1,
+  "status": "proposed",
+  "game": "game.light-fingers",
+  "note": "Written for a repeatable game. None of it records a fixed event.",
+  "districts": [
+    "Market Row",
+    "Spoon Lane",
+    "Temple Steps",
+    "Guildhall Hill",
+    "Tinkers’ End",
+    "The Old Ruins",
+    "Baker’s Dawn"
+  ],
+  "items": [
+    {
+      "key": "copper",
+      "name": "Copper coin",
+      "text": "Old Crookhaven mint.",
+      "rarity": "Common",
+      "worth": 3
+    },
+    {
+      "key": "spoon",
+      "name": "Tavern spoon",
+      "text": "Stamped with the Crooked Spoon’s mark.",
+      "rarity": "Common",
+      "worth": 6
+    },
+    {
+      "key": "sock",
+      "name": "Wool sock",
+      "text": "Hand-knitted. Left foot.",
+      "rarity": "Common",
+      "worth": 3
+    },
+    {
+      "key": "candle",
+      "name": "Candle stub",
+      "text": "A few hours of light left.",
+      "rarity": "Common",
+      "worth": 4
+    },
+    {
+      "key": "fishy",
+      "name": "Wrapped fish",
+      "text": "Bought this morning at the docks.",
+      "rarity": "Common",
+      "worth": 3
+    },
+    {
+      "key": "sausage",
+      "name": "String of sausages",
+      "text": "Smoked, with too much garlic.",
+      "rarity": "Common",
+      "worth": 5
+    },
+    {
+      "key": "egg",
+      "name": "Warm egg",
+      "text": "Not from a chicken.",
+      "rarity": "Common",
+      "worth": 7
+    },
+    {
+      "key": "smallpurse",
+      "name": "Empty purse",
+      "text": "Someone got here first.",
+      "rarity": "Common",
+      "worth": 3
+    },
+    {
+      "key": "complaint",
+      "name": "Letter of complaint",
+      "text": "Three pages about pickpockets.",
+      "rarity": "Common",
+      "worth": 3
+    },
+    {
+      "key": "pie",
+      "name": "Half-eaten pie",
+      "text": "Blackberry.",
+      "rarity": "Common",
+      "worth": 8
+    },
+    {
+      "key": "ladle",
+      "name": "Brass ladle",
+      "text": "Polished daily.",
+      "rarity": "Common",
+      "worth": 5
+    },
+    {
+      "key": "snail",
+      "name": "Gerald",
+      "text": "A snail. The name is painted on his shell.",
+      "rarity": "Common",
+      "worth": 4
+    },
+    {
+      "key": "feather",
+      "name": "Plumed feather",
+      "text": "Fell off an expensive hat.",
+      "rarity": "Common",
+      "worth": 6
+    },
+    {
+      "key": "key",
+      "name": "Iron key",
+      "text": "No label, no lock.",
+      "rarity": "Common",
+      "worth": 9
+    },
+    {
+      "key": "silver",
+      "name": "Silver coins",
+      "text": "Enough for a week’s rent.",
+      "rarity": "Uncommon",
+      "worth": 14
+    },
+    {
+      "key": "glasses",
+      "name": "Reading glasses",
+      "text": "Thick lenses, bent frame.",
+      "rarity": "Uncommon",
+      "worth": 16
+    },
+    {
+      "key": "teeth",
+      "name": "False teeth",
+      "text": "Carved from ivory.",
+      "rarity": "Uncommon",
+      "worth": 18
+    },
+    {
+      "key": "mustache",
+      "name": "False mustache",
+      "text": "Still tacky with glue.",
+      "rarity": "Uncommon",
+      "worth": 15
+    },
+    {
+      "key": "divorce",
+      "name": "Divorce papers",
+      "text": "Signed by one of them.",
+      "rarity": "Uncommon",
+      "worth": 20
+    },
+    {
+      "key": "morals",
+      "name": "Certificate of good character",
+      "text": "The name has been left blank.",
+      "rarity": "Uncommon",
+      "worth": 22
+    },
+    {
+      "key": "cheese",
+      "name": "Wheel of cheese",
+      "text": "Aged two years. Weighs more than Finch.",
+      "rarity": "Uncommon",
+      "worth": 28
+    },
+    {
+      "key": "bell",
+      "name": "Crier’s bell",
+      "text": "Loud enough to wake the whole street.",
+      "rarity": "Uncommon",
+      "worth": 17
+    },
+    {
+      "key": "wig",
+      "name": "Judge’s wig",
+      "text": "Powdered horsehair.",
+      "rarity": "Uncommon",
+      "worth": 24
+    },
+    {
+      "key": "portrait",
+      "name": "Portrait of Finch",
+      "text": "A good likeness. Possibly evidence.",
+      "rarity": "Uncommon",
+      "worth": 26
+    },
+    {
+      "key": "pocketwatch",
+      "name": "Gold pocket watch",
+      "text": "Engraved with a family crest.",
+      "rarity": "Rare",
+      "worth": 50
+    },
+    {
+      "key": "monocle",
+      "name": "Monocle",
+      "text": "Gold rim, silk cord.",
+      "rarity": "Rare",
+      "worth": 42
+    },
+    {
+      "key": "pearls",
+      "name": "Pearl necklace",
+      "text": "Forty-one pearls, all real.",
+      "rarity": "Rare",
+      "worth": 60
+    },
+    {
+      "key": "tooth",
+      "name": "Gold tooth",
+      "text": "Solid, not plated.",
+      "rarity": "Rare",
+      "worth": 55
+    },
+    {
+      "key": "deed",
+      "name": "House deed",
+      "text": "Two floors and a cellar.",
+      "rarity": "Rare",
+      "worth": 75
+    },
+    {
+      "key": "mayorchain",
+      "name": "Mayor’s chain",
+      "text": "Worn by every mayor since the first.",
+      "rarity": "Rare",
+      "worth": 120
+    },
+    {
+      "key": "notebook",
+      "name": "Brick’s notebook",
+      "text": "Poems, mostly about rain.",
+      "rarity": "Personal",
+      "worth": 25
+    },
+    {
+      "key": "clause",
+      "name": "Squeak’s contract",
+      "text": "Clause nine is underlined twice.",
+      "rarity": "Personal",
+      "worth": 25
+    },
+    {
+      "key": "rock",
+      "name": "Inexplicably Valuable Rock",
+      "text": "Every appraiser agrees. None can say why.",
+      "rarity": "Legendary",
+      "worth": 500
+    },
+    {
+      "key": "crown",
+      "name": "Crown of the Unqualified King",
+      "text": "His reign lasted nine days.",
+      "rarity": "Legendary",
+      "worth": 300
+    },
+    {
+      "key": "goblet",
+      "name": "Goblet of Poor Decisions",
+      "text": "Never empty for long.",
+      "rarity": "Legendary",
+      "worth": 220
+    },
+    {
+      "key": "boots",
+      "name": "Boots of Questionable Escape",
+      "text": "They choose the direction.",
+      "rarity": "Legendary",
+      "worth": 240
+    },
+    {
+      "key": "bread",
+      "name": "The Last Loaf of Dungeon Bread",
+      "text": "A hundred years old. Still warm.",
+      "rarity": "Legendary",
+      "worth": 180
+    },
+    {
+      "key": "dagger",
+      "name": "The Honest Dagger",
+      "text": "It can’t be hidden.",
+      "rarity": "Legendary",
+      "worth": 260
+    },
+    {
+      "key": "hourglass",
+      "name": "The Six-Second Hourglass",
+      "text": "Always runs exactly six seconds.",
+      "rarity": "Legendary",
+      "worth": 280
+    },
+    {
+      "key": "sword",
+      "name": "A Very Small Sword",
+      "text": "Perfectly balanced.",
+      "rarity": "Legendary",
+      "worth": 200
+    }
+  ],
+  "friendLines": {
+    "char.brick": "Really, Finch?",
+    "char.mags": "Hey!",
+    "char.pip": "I saw that.",
+    "char.velvet": "Put it back.",
+    "char.boom": "Was that mine?",
+    "char.nibbles": "Finch.",
+    "char.squeak": "Thief!"
+  },
+  "results": {
+    "washer": "Ran into a washerwoman",
+    "fisher": "Ran into a fisher",
+    "merchant": "Ran into a merchant",
+    "pensioner": "Ran into a pensioner",
+    "aristocrat": "Ran into a noble",
+    "nervous": "Ran into a hedgehog",
+    "enormous": "Ran into the baker",
+    "mayor": "Ran into the mayor",
+    "rival": "Ran into a rival",
+    "guard": "Caught by a guard",
+    "barrel": "Hit by a barrel",
+    "cart": "Hit by a vegetable cart",
+    "wagon": "Hit by an ox cart",
+    "stall": "Crashed into a stall",
+    "stack": "Crashed into barrels",
+    "planter": "Crashed into a planter",
+    "crate": "Tripped on a crate",
+    "puddle": "Slipped in a puddle",
+    "chicken": "Tripped on a chicken",
+    "friend": "Ran into a friend",
+    "washer1": "Ran into a hen",
+    "washer2": "Ran into a milkmaid",
+    "fisher1": "Ran into a messenger",
+    "nervous1": "Ran into a squirrel",
+    "brick": "Ran into Brick",
+    "squeak": "Ran into Squeak",
+    "velvet": "Ran into Velvet",
+    "mags": "Ran into Mags",
+    "pip": "Ran into Pip",
+    "boom": "Ran into Boom",
+    "nibbles": "Ran into Nibbles"
+  },
+  "shopSigns": [
+    "Swordsmith",
+    "Apothecary",
+    "Lost & Found",
+    "Weights & Scales",
+    "Fresh Fish",
+    "Hatter",
+    "Locksmith",
+    "Guild Office",
+    "Glovemaker",
+    "Bakery",
+    "Stonecutter",
+    "Quiet Goose Inn",
+    "Candlemaker",
+    "Fortune Teller"
+  ],
+  "banners": [
+    "CROOKHAVEN MARKET",
+    "HARVEST FAIR",
+    "BEWARE OF PICKPOCKETS",
+    "GUILD DAY",
+    "LANTERN FESTIVAL",
+    "NO RUNNING",
+    "WELCOME TO CROOKHAVEN"
+  ]
+}

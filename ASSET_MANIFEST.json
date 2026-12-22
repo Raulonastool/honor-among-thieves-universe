@@ -2,7 +2,7 @@
   "schema": "hat-universe/assets@1",
   "generated": "2026-12-22",
   "base": "Paths are relative to this file. live_path is relative to the running game.",
-  "count": 302,
+  "count": 442,
   "excluded": "Player records, room data, the developer key and friends' feedback screenshots were left out on purpose.",
   "sound_effects": "All effects are synthesized in source/public/sound.js; no audio files exist for them.",
   "vector_note": "Four legacy treasure SVGs had duplicate attributes removed so they open outside the game.",
@@ -6576,6 +6576,3441 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-aristocrat0-v1-draft",
+      "path": "assets/masters/light-fingers/aristocrat0-v1-draft.webp",
+      "format": "webp",
+      "bytes": 547756,
+      "sha256": "4c06d58c69a9ff22527586d8f964ff0b26f8dd7fdf187b2601d939c0323305f5",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: aristocrat0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-clouds-v1-draft",
+      "path": "assets/masters/light-fingers/clouds-v1-draft.webp",
+      "format": "webp",
+      "bytes": 195402,
+      "sha256": "382a4644e9554a6567cf383cd3d68ca8298d31c26261a11e328db29ca4a88d0a",
+      "project_paths": [],
+      "dimensions": [
+        1493,
+        640
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: clouds",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-cobble-v1-draft",
+      "path": "assets/masters/light-fingers/cobble-v1-draft.webp",
+      "format": "webp",
+      "bytes": 359132,
+      "sha256": "325b4f8cbdb0e7d1d32040fe7d5df27e5edc193c05471cb372ba8d6381dc7dff",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: cobble",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-enormous0-v1-draft",
+      "path": "assets/masters/light-fingers/enormous0-v1-draft.webp",
+      "format": "webp",
+      "bytes": 517620,
+      "sha256": "15899de8ddc96669240f5451e8cff0bdbe26fdcd7b573585eb2257027c700a83",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: enormous0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-f-boom-lady-v1-draft",
+      "path": "assets/masters/light-fingers/f-boom-lady-v1-draft.webp",
+      "format": "webp",
+      "bytes": 598392,
+      "sha256": "a4372652ff3988de424452b1e063ab69182767bb58eb8a7eda9dfdfb5b846f46",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: f-boom-lady",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-f-brick-mags-v1-draft",
+      "path": "assets/masters/light-fingers/f-brick-mags-v1-draft.webp",
+      "format": "webp",
+      "bytes": 457354,
+      "sha256": "05f581937e5d2b75e979fc8f293fc71167a0042c4c2c82fd8ad87ad73ba7bc4c",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [
+        "char.brick",
+        "char.mags"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: f-brick-mags",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-f-pip-squeak-v1-draft",
+      "path": "assets/masters/light-fingers/f-pip-squeak-v1-draft.webp",
+      "format": "webp",
+      "bytes": 532002,
+      "sha256": "19527efff935a0fdf7a6ee2f3a55ef2c83975b8afeaae271a10721f7f18f3681",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [
+        "char.pip",
+        "char.squeak"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: f-pip-squeak",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-f-velvet-nibbles-v1-draft",
+      "path": "assets/masters/light-fingers/f-velvet-nibbles-v1-draft.webp",
+      "format": "webp",
+      "bytes": 483696,
+      "sha256": "a4f6b40618790b847117a8cfad52b121d54c8d6f415ed3c2c5a322fa06451f9e",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [
+        "char.velvet",
+        "char.nibbles"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: f-velvet-nibbles",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-finch-acts-v1-draft",
+      "path": "assets/masters/light-fingers/finch-acts-v1-draft.webp",
+      "format": "webp",
+      "bytes": 348454,
+      "sha256": "a7cb8cadfdfd1b491e38414df640508ce6b743d0da96e99dd2d3bb846ae5775e",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: finch-acts",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-finch-run-v1-draft",
+      "path": "assets/masters/light-fingers/finch-run-v1-draft.webp",
+      "format": "webp",
+      "bytes": 451530,
+      "sha256": "032c5d582856c0d2ff242e3df7e1fc7045855cfc804d46b433c8cfae8a7f7d8a",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: finch-run",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-finch-walk-v1-draft",
+      "path": "assets/masters/light-fingers/finch-walk-v1-draft.webp",
+      "format": "webp",
+      "bytes": 409812,
+      "sha256": "ecc7ad16da6c93261be9307454c2888e4a5b57e3dea14a2e5d5228f058c7ea50",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: finch-walk",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-fisher0-v1-draft",
+      "path": "assets/masters/light-fingers/fisher0-v1-draft.webp",
+      "format": "webp",
+      "bytes": 564048,
+      "sha256": "9d1f32a5123ea1148d3e7648ea90581d72f79312ec1e58b93227ca851f7260aa",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: fisher0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-gate-v1-draft",
+      "path": "assets/masters/light-fingers/gate-v1-draft.webp",
+      "format": "webp",
+      "bytes": 818142,
+      "sha256": "0898e11ace72e3a8f5d8afe280ad71e076362e4276427a7ec6bbc31b3275b7d6",
+      "project_paths": [],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: gate",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-guard0-v1-draft",
+      "path": "assets/masters/light-fingers/guard0-v1-draft.webp",
+      "format": "webp",
+      "bytes": 612340,
+      "sha256": "e404d37d9bb09c48cc968373b26cf1731ef365e33dc436ff4e56eb6e33878039",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: guard0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-logo-v1-draft",
+      "path": "assets/masters/light-fingers/logo-v1-draft.webp",
+      "format": "webp",
+      "bytes": 543926,
+      "sha256": "f2268e35271d69d8f34e8e652e25d246b9958711c312935725138b4994084b06",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1600
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: logo",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-loot-a-v1-draft",
+      "path": "assets/masters/light-fingers/loot-a-v1-draft.webp",
+      "format": "webp",
+      "bytes": 534848,
+      "sha256": "c0e04575c8832940460c3b9973d9fc747d5e218ca5a2cef0822ca7ecd773bb04",
+      "project_paths": [],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: loot-a",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-loot-b-v1-draft",
+      "path": "assets/masters/light-fingers/loot-b-v1-draft.webp",
+      "format": "webp",
+      "bytes": 599226,
+      "sha256": "f505bcdde3d2287cf43f52f01b9e0302dc4580c12994dfa9a0046b041652e65d",
+      "project_paths": [],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: loot-b",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-mayor0-v1-draft",
+      "path": "assets/masters/light-fingers/mayor0-v1-draft.webp",
+      "format": "webp",
+      "bytes": 561588,
+      "sha256": "8af42d55e85f8248f116d0f96114354f4132dc69389b12fc6c405d933a9fee48",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: mayor0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-merchant0-v1-draft",
+      "path": "assets/masters/light-fingers/merchant0-v1-draft.webp",
+      "format": "webp",
+      "bytes": 535886,
+      "sha256": "707515d8626cc62adf95790dd296d2cfd142d748e3598849e470b2ea51a02ce8",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: merchant0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-movers-v1-draft",
+      "path": "assets/masters/light-fingers/movers-v1-draft.webp",
+      "format": "webp",
+      "bytes": 487086,
+      "sha256": "56b073df105a9b0c7ce94dd809d181435ca43d87e13a8e9e03ad42609cfa9700",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: movers",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-nervous0-v1-draft",
+      "path": "assets/masters/light-fingers/nervous0-v1-draft.webp",
+      "format": "webp",
+      "bytes": 561010,
+      "sha256": "bbce737734da3efb68f17d6ce47890d4a9e6e4d8bb69552f58d72b77ebf27eab",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: nervous0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-pensioner0-v1-draft",
+      "path": "assets/masters/light-fingers/pensioner0-v1-draft.webp",
+      "format": "webp",
+      "bytes": 515414,
+      "sha256": "3d3274584dbd56a361fbc8069333c5923d58b163f4c6498ece82d4e187b4f7c1",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: pensioner0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-props-a-v1-draft",
+      "path": "assets/masters/light-fingers/props-a-v1-draft.webp",
+      "format": "webp",
+      "bytes": 643306,
+      "sha256": "85fd52bef330946cf97e1a5aba072ff05801ef49c72c929389863c6c53b7b19e",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: props-a",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-rival0-v1-draft",
+      "path": "assets/masters/light-fingers/rival0-v1-draft.webp",
+      "format": "webp",
+      "bytes": 508160,
+      "sha256": "0c6aca7d8cf9223853d2637703ac1b7def8618e05c99eb1e150fa097dddb7ffc",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: rival0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-skyline-v1-draft",
+      "path": "assets/masters/light-fingers/skyline-v1-draft.webp",
+      "format": "webp",
+      "bytes": 422528,
+      "sha256": "18b9b19d8b9fd398cb34208ca703f3ca4e1e3ce142d3b7eb2b20d56c27782ab7",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1029
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: skyline",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-town-a-v1-draft",
+      "path": "assets/masters/light-fingers/town-a-v1-draft.webp",
+      "format": "webp",
+      "bytes": 796940,
+      "sha256": "c45dfdd6764fd205e1e2215995aed45421a7d03d54108d50225d2f8f32bdcf4e",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: town-a",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-town-b-v1-draft",
+      "path": "assets/masters/light-fingers/town-b-v1-draft.webp",
+      "format": "webp",
+      "bytes": 725496,
+      "sha256": "f5c556c8823932ea50833841237b16cbae334e7e7813a459842e4d3de5b79f9d",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: town-b",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-v-hen-boar-v1-draft",
+      "path": "assets/masters/light-fingers/v-hen-boar-v1-draft.webp",
+      "format": "webp",
+      "bytes": 589946,
+      "sha256": "c2defca52aa5fee0efeb5dfe03cae2ade45b94af037cfb1d08dd417ec131d07a",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: v-hen-boar",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-v-heron-squirrel-v1-draft",
+      "path": "assets/masters/light-fingers/v-heron-squirrel-v1-draft.webp",
+      "format": "webp",
+      "bytes": 547096,
+      "sha256": "76552ef57991652c67823319cf74504daa0e3d7a470c05507e5f55531697b2ad",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: v-heron-squirrel",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-v-shrew-cow-v1-draft",
+      "path": "assets/masters/light-fingers/v-shrew-cow-v1-draft.webp",
+      "format": "webp",
+      "bytes": 647240,
+      "sha256": "3a154d885c2f1342176778855e7a75f9ed507d5b18a935a9fc536e5463632dcd",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: v-shrew-cow",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-master-washer0-v1-draft",
+      "path": "assets/masters/light-fingers/washer0-v1-draft.webp",
+      "format": "webp",
+      "bytes": 525538,
+      "sha256": "4d883399ca4973339f560f569485e31ced9a0cb1b7d25f964ec5388fc6a91f70",
+      "project_paths": [],
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Nano Banana 3 edit model through fal, for Light Fingers. Resized and saved as WebP from the original PNG. See style/light-fingers/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: washer0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-cast-boom",
+      "path": "assets/web/light-fingers/cast/boom.webp",
+      "format": "webp",
+      "bytes": 98762,
+      "sha256": "76d279e87f01a19ba2521046d651292a9ff8505e634f2d5c82156eb97e7c927d",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Friend, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-cast-brick",
+      "path": "assets/web/light-fingers/cast/brick.webp",
+      "format": "webp",
+      "bytes": 78802,
+      "sha256": "8fc470eb71505084763674cbb5ad392e010803a17d798907bb51cc30d654d6a0",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Friend, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-cast-finch-acts",
+      "path": "assets/web/light-fingers/cast/finch-acts.webp",
+      "format": "webp",
+      "bytes": 75674,
+      "sha256": "8e4876d3a49c23920f159f3d0fcf583b3317fdac76d12b429969441b44032557",
+      "project_paths": [],
+      "dimensions": [
+        1488,
+        416
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Finch animation frames",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-cast-finch-front",
+      "path": "assets/web/light-fingers/cast/finch-front.webp",
+      "format": "webp",
+      "bytes": 74278,
+      "sha256": "e015f1daf6f75785febe000abd9e8a646e94a7e497d8fe9adfce34c4fb5a6780",
+      "project_paths": [],
+      "dimensions": [
+        560,
+        820
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Finch animation frames",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-cast-finch-run",
+      "path": "assets/web/light-fingers/cast/finch-run.webp",
+      "format": "webp",
+      "bytes": 193088,
+      "sha256": "6fc3c371f6317022e2e4d97441bcab9ed605702cbe3fd2e1f9fee6d6193e5a89",
+      "project_paths": [],
+      "dimensions": [
+        1504,
+        832
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Finch animation frames",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-cast-finch-walk",
+      "path": "assets/web/light-fingers/cast/finch-walk.webp",
+      "format": "webp",
+      "bytes": 183266,
+      "sha256": "7339dc3bfd607f2cea6507b3072bbfb6348d58fbcd3a31571535efdf55128715",
+      "project_paths": [],
+      "dimensions": [
+        1504,
+        832
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Finch animation frames",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-cast-mags",
+      "path": "assets/web/light-fingers/cast/mags.webp",
+      "format": "webp",
+      "bytes": 73142,
+      "sha256": "434326d2d224b0111c2d718cb5be79f3801fae3e2cd5531f059be5ee4866d0f1",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Friend, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-cast-nibbles",
+      "path": "assets/web/light-fingers/cast/nibbles.webp",
+      "format": "webp",
+      "bytes": 78372,
+      "sha256": "ad6309ac3285a4f838fd6433a7cc6f3a20dda3d1c84a491fec38862edf20096a",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [
+        "char.nibbles"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Friend, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-cast-pip",
+      "path": "assets/web/light-fingers/cast/pip.webp",
+      "format": "webp",
+      "bytes": 95820,
+      "sha256": "d7eee9333f56ac9119ed5c41863e98c38b61af41c48121960142a5183c555795",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Friend, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-cast-squeak",
+      "path": "assets/web/light-fingers/cast/squeak.webp",
+      "format": "webp",
+      "bytes": 85820,
+      "sha256": "b501600e3b0da1b0b6a77d741a43cf9381b96033c2424333d3a3bf6d1691d7d1",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [
+        "char.squeak"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Friend, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-cast-velvet",
+      "path": "assets/web/light-fingers/cast/velvet.webp",
+      "format": "webp",
+      "bytes": 85428,
+      "sha256": "ff93ebb93c005ca8e1cbfaa0bd4039deef082d8cb609dd59ffde6400bbac9de0",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [
+        "char.velvet"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Friend, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-folk-aristocrat0",
+      "path": "assets/web/light-fingers/folk/aristocrat0.webp",
+      "format": "webp",
+      "bytes": 84530,
+      "sha256": "fde88b194ffa775f180b5426ad5c73a1134a5ab143419dc6f90705973e306998",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Townsperson, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-folk-aristocrat1",
+      "path": "assets/web/light-fingers/folk/aristocrat1.webp",
+      "format": "webp",
+      "bytes": 100676,
+      "sha256": "c46045aa95611c1a2c3134c8fa14f5e9c8f00e3a795edc931fc46a9ef5768ebe",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Townsperson, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-folk-enormous0",
+      "path": "assets/web/light-fingers/folk/enormous0.webp",
+      "format": "webp",
+      "bytes": 76942,
+      "sha256": "f918712fba651996debf00a800fb6828cd9b4b7e0ccfda6a9ae33a5329af6ae0",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Townsperson, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-folk-fisher0",
+      "path": "assets/web/light-fingers/folk/fisher0.webp",
+      "format": "webp",
+      "bytes": 88474,
+      "sha256": "03cfdb6a5ca442ce2ac8593ab29ea0518f54f4298d20afccf3e9cbf90bb7d726",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Townsperson, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-folk-fisher1",
+      "path": "assets/web/light-fingers/folk/fisher1.webp",
+      "format": "webp",
+      "bytes": 85390,
+      "sha256": "10f351ce4ff860045e0cb3409b4e26b0fc7017449ae3022e333dcac11ebb30f0",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Townsperson, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-folk-guard0",
+      "path": "assets/web/light-fingers/folk/guard0.webp",
+      "format": "webp",
+      "bytes": 81818,
+      "sha256": "42f64bba1829d3e4cd911eb6c4fe41d0a2a910eda6738a4215504566f498c403",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Townsperson, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-folk-mayor0",
+      "path": "assets/web/light-fingers/folk/mayor0.webp",
+      "format": "webp",
+      "bytes": 86860,
+      "sha256": "335deea407f777fc30a0d62eed4b808bf232e142a6e79bf49d28f4135f186e84",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Townsperson, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-folk-merchant0",
+      "path": "assets/web/light-fingers/folk/merchant0.webp",
+      "format": "webp",
+      "bytes": 80858,
+      "sha256": "d9ef9aa19ab22b5d04a298e947ce42d5911139bf61e2231f5dd74152f422fa3a",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Townsperson, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-folk-merchant1",
+      "path": "assets/web/light-fingers/folk/merchant1.webp",
+      "format": "webp",
+      "bytes": 97774,
+      "sha256": "fcdcd0bf17ded7a54afb9d9d96cb84658697f1ee843a50e656ea17cc84d75063",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Townsperson, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-folk-nervous0",
+      "path": "assets/web/light-fingers/folk/nervous0.webp",
+      "format": "webp",
+      "bytes": 96268,
+      "sha256": "abf791f94a002781cae0b93a099665969ec34ae4a9cb12c23cb10c14760cd031",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Townsperson, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-folk-nervous1",
+      "path": "assets/web/light-fingers/folk/nervous1.webp",
+      "format": "webp",
+      "bytes": 115894,
+      "sha256": "824efd39908f51a3cbeab7f00c559599ffab60f4d15248caf9f4b97edc19e4d8",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Townsperson, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-folk-pensioner0",
+      "path": "assets/web/light-fingers/folk/pensioner0.webp",
+      "format": "webp",
+      "bytes": 83520,
+      "sha256": "0edea41bc11ca7df74d6133fd79920a53d3f53f311c65b9460f943041740b9bb",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Townsperson, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-folk-pensioner1",
+      "path": "assets/web/light-fingers/folk/pensioner1.webp",
+      "format": "webp",
+      "bytes": 118608,
+      "sha256": "31b5eed17718cd9ffff7bf53a836cf5eedf3adc0adaac75e749a45bc059df501",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Townsperson, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-folk-rival0",
+      "path": "assets/web/light-fingers/folk/rival0.webp",
+      "format": "webp",
+      "bytes": 92788,
+      "sha256": "10d7bb94a57705399c24f3e5613cd23da5edd20190da9fe7ae5b4b7b59821121",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Townsperson, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-folk-washer0",
+      "path": "assets/web/light-fingers/folk/washer0.webp",
+      "format": "webp",
+      "bytes": 88526,
+      "sha256": "724ee5173990df68007ce235d14e682570d5c75aa044d3bd45d96170231ae504",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Townsperson, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-folk-washer1",
+      "path": "assets/web/light-fingers/folk/washer1.webp",
+      "format": "webp",
+      "bytes": 104238,
+      "sha256": "fdb0c84d584344998f97c59d7af23b6aa36c600559fd778d813341ab6b07d5d0",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Townsperson, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-folk-washer2",
+      "path": "assets/web/light-fingers/folk/washer2.webp",
+      "format": "webp",
+      "bytes": 125274,
+      "sha256": "e7e7618371192aca94472a8b76693aae0f35a7bd3eab83852c7efe9a57cbac6c",
+      "project_paths": [],
+      "dimensions": [
+        1152,
+        368
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Townsperson, four frames: left step, passing, right step, startled",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-props-barrel",
+      "path": "assets/web/light-fingers/props/barrel.webp",
+      "format": "webp",
+      "bytes": 59890,
+      "sha256": "2bae13967a3a82ec7f06311daba1fcd9bb2cfbe5f93ff2c3483f1d9626d0830b",
+      "project_paths": [],
+      "dimensions": [
+        912,
+        232
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-props-barrels",
+      "path": "assets/web/light-fingers/props/barrels.webp",
+      "format": "webp",
+      "bytes": 55972,
+      "sha256": "7ae8271595f290b96598d342c2aca1870e05516acf9c94fe25b1b036bd463a3b",
+      "project_paths": [],
+      "dimensions": [
+        475,
+        480
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-props-cart",
+      "path": "assets/web/light-fingers/props/cart.webp",
+      "format": "webp",
+      "bytes": 67890,
+      "sha256": "6d4a0fa4aa00d235667967dd145a5b5bd24e193c645f6c9b4e6c6b7beaf9784b",
+      "project_paths": [],
+      "dimensions": [
+        612,
+        480
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-props-chicken",
+      "path": "assets/web/light-fingers/props/chicken.webp",
+      "format": "webp",
+      "bytes": 79572,
+      "sha256": "b2575e50fe1ea322920cfe042690e078b6823c5dda4a4f0346154a3e2f5e1ea3",
+      "project_paths": [],
+      "dimensions": [
+        1200,
+        300
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-props-crates",
+      "path": "assets/web/light-fingers/props/crates.webp",
+      "format": "webp",
+      "bytes": 64974,
+      "sha256": "0159387604aa343f93708ca7298b0d5581fdb7001707ca5ba6373ca020c395ea",
+      "project_paths": [],
+      "dimensions": [
+        542,
+        480
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-props-fountain",
+      "path": "assets/web/light-fingers/props/fountain.webp",
+      "format": "webp",
+      "bytes": 57512,
+      "sha256": "bc2f543f9a43646c343153bebee7bdf007c057e3d5296660056318fb143cd44f",
+      "project_paths": [],
+      "dimensions": [
+        481,
+        480
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-props-herbs",
+      "path": "assets/web/light-fingers/props/herbs.webp",
+      "format": "webp",
+      "bytes": 84568,
+      "sha256": "720b98c5cb628625a0b17383ac79b37024abb8ba2e5e9e77c09f43c3fb224116",
+      "project_paths": [],
+      "dimensions": [
+        534,
+        480
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-props-lamp",
+      "path": "assets/web/light-fingers/props/lamp.webp",
+      "format": "webp",
+      "bytes": 23190,
+      "sha256": "9e8445dcf474bf89ac4ef726b96362351328a359968029d592848172d8988e7c",
+      "project_paths": [],
+      "dimensions": [
+        215,
+        480
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-props-stall-green",
+      "path": "assets/web/light-fingers/props/stall-green.webp",
+      "format": "webp",
+      "bytes": 87522,
+      "sha256": "bc179a01660ea89fd07f44a028760de145c97081a9afc559c12ed008a73fcdcc",
+      "project_paths": [],
+      "dimensions": [
+        516,
+        480
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-props-stall-red",
+      "path": "assets/web/light-fingers/props/stall-red.webp",
+      "format": "webp",
+      "bytes": 77110,
+      "sha256": "93f5492133f02c07853853d33a6f4f87dc39f52d7efa303a0c8b92f311f83559",
+      "project_paths": [],
+      "dimensions": [
+        455,
+        480
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-props-wagon",
+      "path": "assets/web/light-fingers/props/wagon.webp",
+      "format": "webp",
+      "bytes": 62930,
+      "sha256": "372fac440e2d46969ec6e530571c4791441e54a7ee88716f0d8e3e8d1e8f5900",
+      "project_paths": [],
+      "dimensions": [
+        361,
+        480
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-town-attic",
+      "path": "assets/web/light-fingers/town/attic.webp",
+      "format": "webp",
+      "bytes": 133596,
+      "sha256": "485ea6e104ad6a95dcefe176f5bded6317e0323b113b3af385cac17d7043b5ae",
+      "project_paths": [],
+      "dimensions": [
+        494,
+        800
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.pips-attic"
+      ],
+      "purpose": "Building or scenery",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-town-clouds",
+      "path": "assets/web/light-fingers/town/clouds.webp",
+      "format": "webp",
+      "bytes": 149834,
+      "sha256": "83be86d5c3f3782d79b10e1752da328c173a15df80e9ca4af53fb57a3935f547",
+      "project_paths": [],
+      "dimensions": [
+        1493,
+        640
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Building or scenery",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-town-gate",
+      "path": "assets/web/light-fingers/town/gate.webp",
+      "format": "webp",
+      "bytes": 206186,
+      "sha256": "080f0cc87d0cc1bae31a01e40ac144bd917e7473c51e1738096495ffc2079c24",
+      "project_paths": [],
+      "dimensions": [
+        900,
+        854
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Building or scenery",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-town-guildhall",
+      "path": "assets/web/light-fingers/town/guildhall.webp",
+      "format": "webp",
+      "bytes": 116654,
+      "sha256": "8a19d62c0b70468dc26c3066e7c85e1ddefee5687e10ba7f2d445cf02f38a17d",
+      "project_paths": [],
+      "dimensions": [
+        476,
+        800
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.guildhall"
+      ],
+      "purpose": "Building or scenery",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-town-logo",
+      "path": "assets/web/light-fingers/town/logo.webp",
+      "format": "webp",
+      "bytes": 176098,
+      "sha256": "6a0a23a600abd49b4c6209e143df08ca4a0ff6c5a21f3b9139028a3d8d247a6d",
+      "project_paths": [],
+      "dimensions": [
+        1000,
+        615
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Building or scenery",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-town-market",
+      "path": "assets/web/light-fingers/town/market.webp",
+      "format": "webp",
+      "bytes": 126052,
+      "sha256": "783a82edbfea91d3110dc1197bc5d0fa24322832616450fc305f568f8cd37e07",
+      "project_paths": [],
+      "dimensions": [
+        498,
+        800
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.market"
+      ],
+      "purpose": "Building or scenery",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-town-skyline",
+      "path": "assets/web/light-fingers/town/skyline.webp",
+      "format": "webp",
+      "bytes": 187822,
+      "sha256": "57d15eac7e38b6ba78a3981f35a7caa50fcdb92190370460b5227c5b4d78f48e",
+      "project_paths": [],
+      "dimensions": [
+        1600,
+        567
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Building or scenery",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-town-spoon",
+      "path": "assets/web/light-fingers/town/spoon.webp",
+      "format": "webp",
+      "bytes": 132624,
+      "sha256": "3ff7101081af45b4dbb428057cebbb765b792ce15d1a13165a06a322e7ac9f26",
+      "project_paths": [],
+      "dimensions": [
+        512,
+        800
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Building or scenery",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-town-temple",
+      "path": "assets/web/light-fingers/town/temple.webp",
+      "format": "webp",
+      "bytes": 92070,
+      "sha256": "e95f8681ad90d11d694243f846f6cdd7dc62b843be11431bcccb655b717b096b",
+      "project_paths": [],
+      "dimensions": [
+        439,
+        800
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.temple"
+      ],
+      "purpose": "Building or scenery",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-town-workshop",
+      "path": "assets/web/light-fingers/town/workshop.webp",
+      "format": "webp",
+      "bytes": 132622,
+      "sha256": "41bd9eae6593b818bbf683d7e50ce79ad0c4e82fce62c22997ca76a26c6ac5d8",
+      "project_paths": [],
+      "dimensions": [
+        464,
+        800
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.boom-workshop"
+      ],
+      "purpose": "Building or scenery",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-bell",
+      "path": "assets/web/light-fingers/loot/bell.webp",
+      "format": "webp",
+      "bytes": 11120,
+      "sha256": "cbedee8b1d9582ffc83b1ad59b3e639af9ffbe5d6f8e8cb5f1773513e7760fba",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Crier’s bell",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-candle",
+      "path": "assets/web/light-fingers/loot/candle.webp",
+      "format": "webp",
+      "bytes": 14338,
+      "sha256": "5ebaccf548bfb24491f5da93dfabbac47f40f1d4e260d28690344df21b50dd90",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Candle stub",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-cheese",
+      "path": "assets/web/light-fingers/loot/cheese.webp",
+      "format": "webp",
+      "bytes": 13338,
+      "sha256": "a1bea27007e101717ad9879f53977037854a3f727962769a6d9eb8e928eba6d1",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Wheel of cheese",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-clause",
+      "path": "assets/web/light-fingers/loot/clause.webp",
+      "format": "webp",
+      "bytes": 16880,
+      "sha256": "143ed308053320cd85650d33265f1850fe5f13d8d7eb4643917851e322931829",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Squeak’s contract",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-complaint",
+      "path": "assets/web/light-fingers/loot/complaint.webp",
+      "format": "webp",
+      "bytes": 18222,
+      "sha256": "54ca57ea904a79299932e3f94fc35df6fca8aa693edf8bb21bbebeb07f41e055",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Letter of complaint",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-copper",
+      "path": "assets/web/light-fingers/loot/copper.webp",
+      "format": "webp",
+      "bytes": 21344,
+      "sha256": "1db2943289b7354df412e02108e996db25139ae8e1c9310b1b80a25c95e95b39",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Copper coin",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-deed",
+      "path": "assets/web/light-fingers/loot/deed.webp",
+      "format": "webp",
+      "bytes": 16990,
+      "sha256": "4cd190c8f1c3ce9dd76bbd10e9c20d29f9d2c114c29b78e063301d8542038700",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: House deed",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-divorce",
+      "path": "assets/web/light-fingers/loot/divorce.webp",
+      "format": "webp",
+      "bytes": 19052,
+      "sha256": "dcd89060c7d147809d1a391e43d29a2100cba49ef3dec2b9bfff059743d818ba",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Divorce papers",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-egg",
+      "path": "assets/web/light-fingers/loot/egg.webp",
+      "format": "webp",
+      "bytes": 12594,
+      "sha256": "8415260344d1a2567916095f5a3bff50cd1a16dd42691c8954c1c84e0094da54",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Warm egg",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-feather",
+      "path": "assets/web/light-fingers/loot/feather.webp",
+      "format": "webp",
+      "bytes": 14540,
+      "sha256": "4921f18f45d54333d9bda7aec32fa67f0a7aac42830b7203c372141fcc4a68a0",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Plumed feather",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-fishy",
+      "path": "assets/web/light-fingers/loot/fishy.webp",
+      "format": "webp",
+      "bytes": 12052,
+      "sha256": "418fe85fc18e490b3fc5b12d3a889602d94181cf3ecbe4a0afe38f0e2982383a",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Wrapped fish",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-glasses",
+      "path": "assets/web/light-fingers/loot/glasses.webp",
+      "format": "webp",
+      "bytes": 13164,
+      "sha256": "fadd0999ab014d47066cec59e8e6ce7146c50f442633ee6ca1e2c04aa5a8b775",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Reading glasses",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-key",
+      "path": "assets/web/light-fingers/loot/key.webp",
+      "format": "webp",
+      "bytes": 13608,
+      "sha256": "ef51ed1d06589a3af8a549587217a07667b44ba1fd65b1893c6b36c5bf6500d6",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Iron key",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-ladle",
+      "path": "assets/web/light-fingers/loot/ladle.webp",
+      "format": "webp",
+      "bytes": 10364,
+      "sha256": "d79b51f58772fb9ec7d2f519dcda0225aff47abab84e8a39aa8a8a4dff479873",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Brass ladle",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-mayorchain",
+      "path": "assets/web/light-fingers/loot/mayorchain.webp",
+      "format": "webp",
+      "bytes": 23130,
+      "sha256": "a3284c231fd02ef403253d37e7c77f7321dfd41fd3505bed1d74f8f73415c95b",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Mayor’s chain",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-monocle",
+      "path": "assets/web/light-fingers/loot/monocle.webp",
+      "format": "webp",
+      "bytes": 21428,
+      "sha256": "919dfa81a0f255ff9822d8077cb5f3bd0345fcc875423d98afd960cf9e937f72",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Monocle",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-morals",
+      "path": "assets/web/light-fingers/loot/morals.webp",
+      "format": "webp",
+      "bytes": 16392,
+      "sha256": "c7f73bf96e7cc41f0395c9a07d37e71ac1e80127202f060819e68a9b183fc9d9",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Certificate of good character",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-mustache",
+      "path": "assets/web/light-fingers/loot/mustache.webp",
+      "format": "webp",
+      "bytes": 9718,
+      "sha256": "7f2da9cbe212f46675ecea58b74381c9b48bf247e1feb87230b957be2bc42cc5",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: False mustache",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-notebook",
+      "path": "assets/web/light-fingers/loot/notebook.webp",
+      "format": "webp",
+      "bytes": 15540,
+      "sha256": "a3ef9f8860aef4aa59c1c37b64aa492c110a97f9f7a92a31bcc19e80c71d93bc",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Brick’s notebook",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-pearls",
+      "path": "assets/web/light-fingers/loot/pearls.webp",
+      "format": "webp",
+      "bytes": 16858,
+      "sha256": "488fb397c70e58f51ad59b36766c9179617c187aa96b48e81cb0c2b8b533f3d9",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Pearl necklace",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-pie",
+      "path": "assets/web/light-fingers/loot/pie.webp",
+      "format": "webp",
+      "bytes": 15460,
+      "sha256": "3bc8a0d241cb5cbb7c36a0c8a8a9145bb92257a5a0943a0888fb7232203430c7",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Half-eaten pie",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-pocketwatch",
+      "path": "assets/web/light-fingers/loot/pocketwatch.webp",
+      "format": "webp",
+      "bytes": 23434,
+      "sha256": "14e0d029b9debab3db0b8f7753b6d12c05897422cf019729f1568644daacb2e3",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Gold pocket watch",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-portrait",
+      "path": "assets/web/light-fingers/loot/portrait.webp",
+      "format": "webp",
+      "bytes": 23628,
+      "sha256": "180cadbb20431e97495396187757e02c886ede83c0bf83611e11bc560b3cc1d1",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Portrait of Finch",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-sausage",
+      "path": "assets/web/light-fingers/loot/sausage.webp",
+      "format": "webp",
+      "bytes": 18876,
+      "sha256": "1eb06ae65abc50d6df6140fc6540bf2496884b683fbd0258747d294f13939d5e",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: String of sausages",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-silver",
+      "path": "assets/web/light-fingers/loot/silver.webp",
+      "format": "webp",
+      "bytes": 15548,
+      "sha256": "c01813d1e79a73285db0718480f3f98e986427bc338a9ba23670fdf3a827d311",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Silver coins",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-smallpurse",
+      "path": "assets/web/light-fingers/loot/smallpurse.webp",
+      "format": "webp",
+      "bytes": 18542,
+      "sha256": "c559dd885655e271d3f152801000cc6987f82a02f269ebd1cd7ae6d93bcfc732",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Empty purse",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-snail",
+      "path": "assets/web/light-fingers/loot/snail.webp",
+      "format": "webp",
+      "bytes": 16208,
+      "sha256": "f2d3b1f5b54230578f75a58aa87de7b6dd56d6aa1beb8a240cc85e77437e4792",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Gerald",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-sock",
+      "path": "assets/web/light-fingers/loot/sock.webp",
+      "format": "webp",
+      "bytes": 15958,
+      "sha256": "eb8642487edee2aa8e3effe4a10a9511b017f17d6c5fe6432bb0d5ec9cc45fbc",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Wool sock",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-spoon",
+      "path": "assets/web/light-fingers/loot/spoon.webp",
+      "format": "webp",
+      "bytes": 11150,
+      "sha256": "4830544d2a6cd5d8bf429323166741c475e0be8734cd2223392629e4189835de",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Tavern spoon",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-teeth",
+      "path": "assets/web/light-fingers/loot/teeth.webp",
+      "format": "webp",
+      "bytes": 20602,
+      "sha256": "e642c8227be7ca2b272bc429c74f64a34584191e92eb22b30ce7f1ab276fd85c",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: False teeth",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-tooth",
+      "path": "assets/web/light-fingers/loot/tooth.webp",
+      "format": "webp",
+      "bytes": 14896,
+      "sha256": "3a41387d373a3e4269554622e62952eaad310204d8aefb2d96f94ce8e6d6c9b7",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Gold tooth",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-loot-wig",
+      "path": "assets/web/light-fingers/loot/wig.webp",
+      "format": "webp",
+      "bytes": 16886,
+      "sha256": "6cad8ebd810b4ad2bac958ab10d714c67604b2215c98e2ffdc3a60d363a2b5ff",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        260
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Collection picture: Judge’s wig",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-tex-cobble",
+      "path": "assets/web/light-fingers/tex/cobble.webp",
+      "format": "webp",
+      "bytes": 289330,
+      "sha256": "5bda911321132808fa1a2031264cc7466bef2a4b9178c581c6c6260b78ebeb40",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Texture",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-screens-title",
+      "path": "assets/web/light-fingers/screens/title.webp",
+      "format": "webp",
+      "bytes": 95000,
+      "sha256": "7f9299732b02654d05268e6ef1d353e707d0c9d552296db6338be42ce0e77789",
+      "project_paths": [],
+      "dimensions": [
+        412,
+        750
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Screenshot of Light Fingers in a test browser.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crookhaven"
+      ],
+      "purpose": "Screenshot: title",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-screens-street",
+      "path": "assets/web/light-fingers/screens/street.webp",
+      "format": "webp",
+      "bytes": 100386,
+      "sha256": "244455fad52337a375895a847753e66e1366c47d6a497bb399beceb9352b3b9d",
+      "project_paths": [],
+      "dimensions": [
+        412,
+        750
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Screenshot of Light Fingers in a test browser.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crookhaven"
+      ],
+      "purpose": "Screenshot: street",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-aristocrat0",
+      "path": "assets/web/light-fingers/stills/aristocrat0.webp",
+      "format": "webp",
+      "bytes": 10558,
+      "sha256": "a0eb4b7bc63e7cd0a6ae5cefb983e84f7e3a0524ff565bdd033f852383b12584",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: aristocrat0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-aristocrat1",
+      "path": "assets/web/light-fingers/stills/aristocrat1.webp",
+      "format": "webp",
+      "bytes": 11774,
+      "sha256": "9061727ce69a00d3887b7ebcf43d8fc3c48f3497aa49bc77ebdbf0810270a681",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: aristocrat1",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-enormous0",
+      "path": "assets/web/light-fingers/stills/enormous0.webp",
+      "format": "webp",
+      "bytes": 9096,
+      "sha256": "fcb898574431540449f4a5b72675df3f437c495458eb421392ece0d44cab601c",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: enormous0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-fisher0",
+      "path": "assets/web/light-fingers/stills/fisher0.webp",
+      "format": "webp",
+      "bytes": 10866,
+      "sha256": "588820218df5f912c43b0368128b041ad3a3a666fe02c2dd59c5cea42a7733b3",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: fisher0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-fisher1",
+      "path": "assets/web/light-fingers/stills/fisher1.webp",
+      "format": "webp",
+      "bytes": 10232,
+      "sha256": "9a8ca37c9cb6018c079e3d398d8f4980b14eb226f1589b69db35a2697fd0ad02",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: fisher1",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-guard0",
+      "path": "assets/web/light-fingers/stills/guard0.webp",
+      "format": "webp",
+      "bytes": 11212,
+      "sha256": "101a71578c9509ca3e38574a54b2d1defc9d77697f2e0dc563de277135927e4e",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: guard0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-mayor0",
+      "path": "assets/web/light-fingers/stills/mayor0.webp",
+      "format": "webp",
+      "bytes": 11308,
+      "sha256": "e193f11abfd3e05707548d2c47d0f20d6822807f004f085d8258065e46324b2d",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: mayor0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-merchant0",
+      "path": "assets/web/light-fingers/stills/merchant0.webp",
+      "format": "webp",
+      "bytes": 9734,
+      "sha256": "4009f60bd07c8b013546bfb320f58e5b08c371da223fc8e4e5040cd201487436",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: merchant0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-merchant1",
+      "path": "assets/web/light-fingers/stills/merchant1.webp",
+      "format": "webp",
+      "bytes": 11752,
+      "sha256": "b4204768f63ac5dedb9cabc6665b2b1113205f1b750de1d0850e04167bf50396",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: merchant1",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-nervous0",
+      "path": "assets/web/light-fingers/stills/nervous0.webp",
+      "format": "webp",
+      "bytes": 11156,
+      "sha256": "ffeac6f4a390a909b41e2f9a15f1ca4d5c0722849742004f2bda3353f0934675",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: nervous0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-nervous1",
+      "path": "assets/web/light-fingers/stills/nervous1.webp",
+      "format": "webp",
+      "bytes": 14492,
+      "sha256": "2398e62b0560d73ab3ded552342d0b3ceb25fb0de83281f7b3d6375e1d2faa93",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: nervous1",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-pensioner0",
+      "path": "assets/web/light-fingers/stills/pensioner0.webp",
+      "format": "webp",
+      "bytes": 10972,
+      "sha256": "a68cc7aab6dc73686253449ffd075d31b6a1d7352615b50e58b5c840828ae8a2",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: pensioner0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-pensioner1",
+      "path": "assets/web/light-fingers/stills/pensioner1.webp",
+      "format": "webp",
+      "bytes": 13804,
+      "sha256": "fbb9d520b5e34b0cfe81a84128ae3805e8c99ea155e5c27cd181eee41f28f4e6",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: pensioner1",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-rival0",
+      "path": "assets/web/light-fingers/stills/rival0.webp",
+      "format": "webp",
+      "bytes": 11912,
+      "sha256": "78f9e52e79359f49050e39cfdeb087ebabf34cc0a259fa11cdb0f44152eabc29",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: rival0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-washer0",
+      "path": "assets/web/light-fingers/stills/washer0.webp",
+      "format": "webp",
+      "bytes": 10170,
+      "sha256": "0eefdca0b22837aeaea0919d90b6db2016eca4cd4ad738a8f27c1bd4de26b735",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: washer0",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-washer1",
+      "path": "assets/web/light-fingers/stills/washer1.webp",
+      "format": "webp",
+      "bytes": 13216,
+      "sha256": "7b73c140501426b781c9f5825219c05b2e54a76559b5fb1b597f50970af88b22",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: washer1",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-washer2",
+      "path": "assets/web/light-fingers/stills/washer2.webp",
+      "format": "webp",
+      "bytes": 16240,
+      "sha256": "900e36ba00aba39559cd4862846bfe5cf237d9edab0a8ab04c83e837f9fc33c8",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: washer2",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-brick",
+      "path": "assets/web/light-fingers/stills/brick.webp",
+      "format": "webp",
+      "bytes": 10688,
+      "sha256": "068f8f21005365d4e79e24deb814ecc0d3ff375013630d2b0d06a22e8df6bb07",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: brick",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-mags",
+      "path": "assets/web/light-fingers/stills/mags.webp",
+      "format": "webp",
+      "bytes": 9948,
+      "sha256": "1f8b69f85c3e47636f425c9e616cd086c9bebf8b9d29759d8afa8ea7f22261d0",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: mags",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-pip",
+      "path": "assets/web/light-fingers/stills/pip.webp",
+      "format": "webp",
+      "bytes": 12320,
+      "sha256": "4157eb937e7cc7a17d324e961b50defa061008d463dab1c60e113a6fcef989bd",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: pip",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-velvet",
+      "path": "assets/web/light-fingers/stills/velvet.webp",
+      "format": "webp",
+      "bytes": 11040,
+      "sha256": "ac4855df48a6b9c310e0b38e0bfd64b8a67be6bbf44d84d9ca97e33f76d12fde",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [
+        "char.velvet"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: velvet",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-boom",
+      "path": "assets/web/light-fingers/stills/boom.webp",
+      "format": "webp",
+      "bytes": 12584,
+      "sha256": "30701436c146fa5df8b6d00caf85ccf8e667fe0a2d90d3fde1977866198e6799",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: boom",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-nibbles",
+      "path": "assets/web/light-fingers/stills/nibbles.webp",
+      "format": "webp",
+      "bytes": 9934,
+      "sha256": "6071931679cfd4e4f7087e0f1701b9f13fc878220a1b2ec1820dc70b5c25bf8d",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [
+        "char.nibbles"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: nibbles",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-squeak",
+      "path": "assets/web/light-fingers/stills/squeak.webp",
+      "format": "webp",
+      "bytes": 11262,
+      "sha256": "1dbb2c7c14e0af8b6e48201cd3523948b6356204e7c9408fb01317a2eca57bcf",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [
+        "char.squeak"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: squeak",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.light-fingers-stills-finch",
+      "path": "assets/web/light-fingers/stills/finch.webp",
+      "format": "webp",
+      "bytes": 12410,
+      "sha256": "613b368bb408795d9495b33a5a3b1564345ac827465cb2341dc32f9a4bf20e85",
+      "project_paths": [],
+      "dimensions": [
+        217,
+        240
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "First frame of the matching strip.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Single frame for the art page: finch",
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
       "rights_status": "review-only"
     }
   ]

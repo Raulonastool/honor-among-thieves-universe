@@ -24,6 +24,9 @@ What later games can borrow:
 - **Story sits on top of the rules**, keyed by permanent IDs. Text and art can change without breaking puzzles or saved progress.
 - **A failed attempt costs nothing.** Unlimited undo suits this world's tone.
 
+## Built outside the numbered list — Light Fingers
+Finch, endless-runner pickpocketing. Steal by passing close, with a daily street and a leaderboard for everyone who plays. Playable and in review; see [how it plays and what to borrow](LIGHT_FINGERS.md) and the [game record](light-fingers.json).
+
 ## First MVP — Forty-Seven Spells
 12 handcrafted puzzles, 3 chapters, phone first; no mandatory signup, instant reset, undo, deterministic rules, existing Pip expressions, one studio environment, rune slab and a few puzzle glyphs. Teach by action. Example: levitate rug instead of key; guide key toward a mouse-sized passage. No need to implement all 47 spells. First four puzzles should be tested before polishing the rest. Five fresh testers: four can complete first without assistance, median rule comprehension under one minute, three choose to continue voluntarily; no unreachable states. Publish only after visual and mobile review. New rules are game-specific until separately canonized.
 
