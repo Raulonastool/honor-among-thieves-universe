@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "reviewStatus": "draft",
+  "note": "Every picture was made from masters in this kit. The exact prompts and the list of references for each picture were not saved, so they are null here.",
+  "generations": [
+    {
+      "assetId": "asset.light-fingers-master-aristocrat0-v1-draft",
+      "path": "assets/masters/light-fingers/aristocrat0-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-clouds-v1-draft",
+      "path": "assets/masters/light-fingers/clouds-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-cobble-v1-draft",
+      "path": "assets/masters/light-fingers/cobble-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-enormous0-v1-draft",
+      "path": "assets/masters/light-fingers/enormous0-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-f-boom-lady-v1-draft",
+      "path": "assets/masters/light-fingers/f-boom-lady-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-f-brick-mags-v1-draft",
+      "path": "assets/masters/light-fingers/f-brick-mags-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-f-pip-squeak-v1-draft",
+      "path": "assets/masters/light-fingers/f-pip-squeak-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-f-velvet-nibbles-v1-draft",
+      "path": "assets/masters/light-fingers/f-velvet-nibbles-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-finch-acts-v1-draft",
+      "path": "assets/masters/light-fingers/finch-acts-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-finch-run-v1-draft",
+      "path": "assets/masters/light-fingers/finch-run-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-finch-walk-v1-draft",
+      "path": "assets/masters/light-fingers/finch-walk-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-fisher0-v1-draft",
+      "path": "assets/masters/light-fingers/fisher0-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-gate-v1-draft",
+      "path": "assets/masters/light-fingers/gate-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-guard0-v1-draft",
+      "path": "assets/masters/light-fingers/guard0-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-logo-v1-draft",
+      "path": "assets/masters/light-fingers/logo-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-loot-a-v1-draft",
+      "path": "assets/masters/light-fingers/loot-a-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-loot-b-v1-draft",
+      "path": "assets/masters/light-fingers/loot-b-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-mayor0-v1-draft",
+      "path": "assets/masters/light-fingers/mayor0-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-merchant0-v1-draft",
+      "path": "assets/masters/light-fingers/merchant0-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-movers-v1-draft",
+      "path": "assets/masters/light-fingers/movers-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-nervous0-v1-draft",
+      "path": "assets/masters/light-fingers/nervous0-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-pensioner0-v1-draft",
+      "path": "assets/masters/light-fingers/pensioner0-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-props-a-v1-draft",
+      "path": "assets/masters/light-fingers/props-a-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-rival0-v1-draft",
+      "path": "assets/masters/light-fingers/rival0-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-skyline-v1-draft",
+      "path": "assets/masters/light-fingers/skyline-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-town-a-v1-draft",
+      "path": "assets/masters/light-fingers/town-a-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-town-b-v1-draft",
+      "path": "assets/masters/light-fingers/town-b-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-v-hen-boar-v1-draft",
+      "path": "assets/masters/light-fingers/v-hen-boar-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-v-heron-squirrel-v1-draft",
+      "path": "assets/masters/light-fingers/v-heron-squirrel-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-v-shrew-cow-v1-draft",
+      "path": "assets/masters/light-fingers/v-shrew-cow-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    },
+    {
+      "assetId": "asset.light-fingers-master-washer0-v1-draft",
+      "path": "assets/masters/light-fingers/washer0-v1-draft.webp",
+      "date": "2026-12-22",
+      "provider": "fal through Bash.tv",
+      "model": "google/nano-banana-3/edit",
+      "prompt": null,
+      "references": null
+    }
+  ]
+}
