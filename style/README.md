@@ -5,3 +5,5 @@ Three complementary styles: **A** painted storybook animation (narrative and cha
 [Character reference sheets](characters/README.md) • [Generation protocol](GENERATION_PROTOCOL.md)
 
 Color tokens are available in [tokens.json](tokens.json). Use IM Fell English SC for headings, IM Fell English for atmosphere, Alegreya for legible body, Caveat for notes, UnifrakturMaguntia for newspaper masthead. Include licenses; ensure contrast, readable mobile layouts, reduced motion and mute. The Rogue's Waltz is the owner-confirmed original franchise theme; variations are proposed, not generated here.
+
+[Crookhaven after dark](NOIR.md) • [Writing dialogue](DIALOGUE.md)

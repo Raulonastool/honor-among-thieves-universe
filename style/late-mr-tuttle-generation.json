@@ -1,0 +1,446 @@
+{
+  "schema": 1,
+  "reviewStatus": "draft",
+  "game": "game.the-late-mr-tuttle",
+  "note": "Expression masters without a path are kept with the game; their source URL and checksum are recorded here. A few short phrases are withheld, each marked in place, because this repository is public and the game is unfinished.",
+  "generations": [
+    {
+      "path": "assets/masters/concepts/late-mr-tuttle/street-v1-draft.png",
+      "purpose": "crookhaven-night-street",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x768",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://raw.githubusercontent.com/Raulonastool/honor-among-thieves-universe/7f50ad777b0343966e33b64ac516c1b5cd3b71d8/assets/masters/environments/title.png",
+        "https://raw.githubusercontent.com/Raulonastool/honor-among-thieves-universe/7f50ad777b0343966e33b64ac516c1b5cd3b71d8/assets/masters/concepts/crookhaven-town-map-v1-draft.png"
+      ],
+      "prompt": "Wide cinematic establishing shot of the crooked medieval market town in the second reference, at midnight in heavy rain, street-level view, painted in the animated storybook ink-outline style of the first reference but graded as film noir. A steep wet cobblestone street climbs toward a tall dark stone Guildhall with a modest crooked clock tower, one single upper leaded window glowing dim amber. Leaning timber-framed houses crowd both sides like eavesdroppers, iron brackets, one hanging lantern in the middle distance, long gold reflections broken up on wet stone, low fog, deep black shadow shapes. Graphic novel composition with strong silhouettes, large areas of near-black. Palette restricted to charcoal, midnight blue, aged parchment, a little burgundy, muted antique gold. Clean confident ink outlines, soft painted texture. Street empty, no characters. No text, no lettering on signs, no clock numerals, no border, no neon, no photorealism, no 3D render.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfkwrc10ho31hoqx6vz.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/street.webp",
+      "masterSha256": "dbefc9cb53334113e41c990e50521e05786f2ca24c18ead88bde786bfd279544"
+    },
+    {
+      "path": "assets/masters/concepts/late-mr-tuttle/arrival-v1-draft.png",
+      "purpose": "squeak-brick-arrival",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x768",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://raw.githubusercontent.com/Raulonastool/honor-among-thieves-universe/7f50ad777b0343966e33b64ac516c1b5cd3b71d8/assets/masters/concepts/turnarounds/squeak-turnaround-v1-draft.png",
+        "https://raw.githubusercontent.com/Raulonastool/honor-among-thieves-universe/7f50ad777b0343966e33b64ac516c1b5cd3b71d8/assets/masters/concepts/turnarounds/brick-turnaround-v1-draft.png",
+        "https://raw.githubusercontent.com/Raulonastool/honor-among-thieves-universe/7f50ad777b0343966e33b64ac516c1b5cd3b71d8/assets/masters/environments/title.png"
+      ],
+      "prompt": "Cinematic film noir storybook illustration. The lean grey rat from the first reference (dark brown felt hat with evergreen feather, white quill behind ear, buckled pouches, scroll on chest) and the very broad armoured badger from the second reference (steel kettle helmet, tabard, tower shield) stand together on wet cobblestones at midnight in heavy rain, before a huge arched oak guildhall door. Exactly two characters. Three-quarter front view, medium-full shot, low camera. The rat has turned up the collar of a long dark weathered oilskin coat worn over his usual clothes and gazes dramatically into the distance, rain dripping from his hat brim. The badger stands beside him, holding his tower shield flat over both of their heads as an umbrella, looking sideways at the rat with patient exhaustion. One iron lantern lights them from the left with antique gold rim light; long shadows, fog, reflections. Keep both characters' faces, species, proportions and signature clothing exactly as the references. Animated-feature look with clean ink outlines and soft painted texture as in the third reference. Palette charcoal, midnight blue, parchment, burgundy, muted gold. No text, no border, no 3D render.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfums9qboc0mjqvugok.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/arrival.webp",
+      "masterSha256": "bb906321f3ec50c3d043606a18bb50adbe38400a5f530499341da5f3c4dd0767"
+    },
+    {
+      "path": "assets/masters/concepts/late-mr-tuttle/corridor-v1-draft.png",
+      "purpose": "guildhall-corridor",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x768",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfkwrc10ho31hoqx6vz.png",
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfoefruohwj81zrp2re.png"
+      ],
+      "prompt": "Cinematic film noir interior in exactly the same storybook ink-outline style and palette as the references: the long entrance corridor of the dark stone Guildhall at midnight, one-point perspective. Tall leaded windows along the right side throw lattice shadows and cold moonlight across a worn stone floor. A row of small candles in iron brackets on the left recedes into darkness. Pigeonhole shelves overflowing with rolled forms and ribboned paper line the left wall. In the middle distance a tidy registrar's counter with one warm lamp, a neat stack of blank papers, a teapot, and two folded towels, one big and one tiny. Wet footprints on the floor. Fog at the far end. No characters. Palette charcoal, midnight blue, parchment, burgundy, muted antique gold. No text, no letters, no border, no 3D render.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnmkk1wcyxu46qcwxdgcbj.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/corridor.webp",
+      "masterSha256": "6bd858c2da9e6feeaa1b78e77900d834abd72e76b0b6a6e9732bc4ad6bb15ced"
+    },
+    {
+      "path": "assets/masters/concepts/late-mr-tuttle/office-v1-draft.png",
+      "purpose": "tuttle-office",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x768",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://raw.githubusercontent.com/Raulonastool/honor-among-thieves-universe/7f50ad777b0343966e33b64ac516c1b5cd3b71d8/assets/masters/environments/title.png",
+        "https://raw.githubusercontent.com/Raulonastool/honor-among-thieves-universe/7f50ad777b0343966e33b64ac516c1b5cd3b71d8/assets/masters/treasures/rock.png",
+        "https://raw.githubusercontent.com/Raulonastool/honor-among-thieves-universe/7f50ad777b0343966e33b64ac516c1b5cd3b71d8/assets/masters/treasures/hourglass.png"
+      ],
+      "prompt": "Wide cinematic film noir interior, animated storybook ink-outline style of the first reference. The cramped tall office of an old guild appraiser, at midnight. Clear readable staging, all objects separate and unobstructed, seen straight on from the front. CENTRE: a heavy oak desk; behind it an elderly tortoise gentleman in a burgundy waistcoat and small round spectacles is slumped forward peacefully, cheek resting on the desk, eyes closed, [phrase withheld: story spoiler], domed shell visible behind his shoulders. On the desk, left to right: a small brass-and-green hourglass from the third reference, a small polished brass bell near his nose, and the plain grey rock on a burgundy tasselled cushion from the second reference. FAR LEFT: a stone fireplace, cold and dead, wet black soot and a little rubble spilled onto the hearth, thin cold blue light falling down the chimney. BACK WALL LEFT: a tall leaded window with rain, casting a long lattice-shaped shadow of moonlight over the desk. BACK WALL RIGHT: a large plain wall calendar sheet with rows of crossed-out squares. FAR RIGHT: a heavy oak door hanging broken inward from its hinges with a big iron bolt and splintered frame; beside it a tall coat stand wearing a hat and long coat, looking exactly like a sinister person. Lower right: a small side table with an untouched covered supper tray. One guttering candle. Palette charcoal, midnight blue, parchment, burgundy, muted antique gold. No other characters, no blood, no text, no letters, no numbers, no border, no 3D render.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfoefruohwj81zrp2re.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/office.webp",
+      "masterSha256": "256d7c36dc57513da8851ed0461af5ff4eb9db24f3acbd8182513f9f19bc9773"
+    },
+    {
+      "path": "assets/masters/concepts/late-mr-tuttle/grave-v1-draft.png",
+      "purpose": "guild-yard-grave",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x768",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfkwrc10ho31hoqx6vz.png"
+      ],
+      "prompt": "Cinematic film noir view in the same town and exactly the same storybook ink-outline style as the reference: looking down from a high leaded window, its dark iron lattice framing the foreground, into the Guildhall's small walled churchyard at midnight in heavy rain. Far below, one tiny lone gravedigger, a mole in a wide hat, stands waist-deep in a freshly dug rectangular hole beside a mound of earth, leaning on his spade and looking up at the window. One lantern on the ground makes a small pool of antique gold in a sea of midnight blue. Leaning old headstones without writing, a bare crooked tree, fog. Restrained, lonely, beautiful. No text, no border, no 3D render.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnlll7jzkst0kofmgpj61b.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/grave.webp",
+      "masterSha256": "581798bdadacd9368e36f136cd11c4507d7014d5b99d4696b49f88fb73bbbdb0"
+    },
+    {
+      "path": "assets/masters/concepts/late-mr-tuttle/tuttle-close-v1-draft.png",
+      "purpose": "tuttle-closeup",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x768",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfoefruohwj81zrp2re.png"
+      ],
+      "prompt": "Dramatic film noir close-up inside the same scene as the reference, same art style: the elderly tortoise gentleman in burgundy waistcoat and round spectacles, cheek resting on the oak desk, eyes closed, peaceful faint smile, a few wisps of clean yellow straw poking out from the collar edge of his shell. In the foreground, very near his nose, the small polished brass bell, sharply lit by moonlight [phrase withheld: story spoiler]. Lattice window shadow falls across everything. Palette charcoal, midnight blue, parchment, burgundy, muted antique gold. Clean ink outlines, soft painted texture. No other characters, no text, no border, no 3D render.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnlllcvjtj0xxyef27a6io.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/tuttle-close.webp",
+      "masterSha256": "dbbf412f9bd7e24484e2a29a5bd0f1780f79621da17ae7627f6ce3c9d791e863"
+    },
+    {
+      "path": "assets/masters/concepts/late-mr-tuttle/pell-neutral-v1-draft.png",
+      "purpose": "pell-neutral",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x1024",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://raw.githubusercontent.com/Raulonastool/honor-among-thieves-universe/7f50ad777b0343966e33b64ac516c1b5cd3b71d8/assets/masters/portraits/finch-neutral.png",
+        "https://raw.githubusercontent.com/Raulonastool/honor-among-thieves-universe/7f50ad777b0343966e33b64ac516c1b5cd3b71d8/assets/masters/portraits/mags-neutral.png"
+      ],
+      "prompt": "Character portrait of a NEW character in exactly the same art style and framing as the references: animated-feature storybook look, clean ink outlines, cel shading with soft painterly texture. Subject: a middle-aged grey heron guild registrar, long elegant neck slightly stooped with politeness, soft kind tired eyes behind half-moon spectacles, dove-grey feathers, long narrow beak, neat charcoal robe with a parchment-coloured collar and a small plain brass key on a ribbon, holding a tidy stack of blank papers and a steaming clay cup of tea he is offering. Temperament: gentle, helpful, sympathetic, thoroughly reasonable, the nicest person in the building. [phrase withheld: story spoiler] Head-and-shoulders bust, slight three-quarter view, centred. Lighting: film noir midnight guildhall, warm antique gold candle rim light from the left, deep midnight blue shadow and blurred shelves behind, full-bleed background. Expression: a small apologetic smile. No text, no border, square, no 3D render.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfrwbstxd0omwgxushr.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/pell-neutral.webp",
+      "masterSha256": "5f13eecb0b03fd7684834f493ea98f577810a112bc03221949c615ae3ddb240d"
+    },
+    {
+      "path": "assets/masters/concepts/late-mr-tuttle/squeak-neutral-v1-draft.png",
+      "purpose": "squeak-noir-neutral",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x1024",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnllkveor4ug4uxxu2xjsm.png"
+      ],
+      "prompt": "Keep this exact picture: same rat, outfit, framing, pose, lighting and background. Change only the facial expression: dry, attentive, unimpressed, eyes open and looking at someone just right of the viewer, mouth closed. No text.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnnf94u1z7qdbpx8lllzu5.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/squeak-neutral.webp",
+      "masterSha256": "0ba02935611ba55a60829775d2e82f33abd4d335b5614b2347e1f7b82a15ec9c"
+    },
+    {
+      "path": "assets/masters/concepts/late-mr-tuttle/brick-tired-v1-draft.png",
+      "purpose": "brick-noir-tired",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x1024",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://raw.githubusercontent.com/Raulonastool/honor-among-thieves-universe/7f50ad777b0343966e33b64ac516c1b5cd3b71d8/assets/masters/portraits/brick-neutral.png",
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfums9qboc0mjqvugok.png"
+      ],
+      "prompt": "Film noir character portrait of exactly the armoured badger in the first reference, same face, steel kettle helmet, mail, pauldrons and tabard, same animated storybook ink-outline style. Head-and-shoulders bust, three-quarter view facing left, looking sideways out of frame with flat, patient, deeply tired deadpan, mouth a straight line, raindrops on the helmet. Hard antique gold lantern rim light from the right, midnight blue and near-black stone behind, full-bleed. No text, no border, square, no 3D render.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnlll4z491t1nsdmxjh83m.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/brick-tired.webp",
+      "masterSha256": "77596e3bd91aa035332b4d372cc972e3af409e95a0ec14040856029c6a866125"
+    },
+    {
+      "path": "assets/masters/concepts/late-mr-tuttle/finch-neutral-v1-draft.png",
+      "purpose": "finch-interrogation-neutral",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x768",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfx24bvqrho91e5cwdf.png"
+      ],
+      "prompt": "Keep this exact picture: same character, outfit, framing, camera, room, lantern, lighting, table and background, identical positions. Change only the fox's facial expression and paws: calm, managerial, attentive half-lidded politeness with mouth closed, both gloved paws folded neatly together on the table. No text.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnllkmqrxm7qthjnf4e9wh.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/finch-neutral.webp",
+      "masterSha256": "c20e6e744d34dbbc80ecae95f24e8fd5ac9a26e881f6806c6252e242fb37146c"
+    },
+    {
+      "path": "assets/masters/concepts/late-mr-tuttle/velvet-neutral-v1-draft.png",
+      "purpose": "velvet interview, neutral",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x768",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://user-uploads.bashcdn.com/agent-generated/03hgpxsgey3i49nvi77j2qwj1.png"
+      ],
+      "prompt": "Keep this exact picture: same cat, face, gown, framing, camera, chair, table, pie, fire, window, lighting, identical positions. Make only two changes. 1: remove the wine glass hanging from her paw on the chair arm at the left, so that paw simply rests empty and relaxed on the end of the chair arm. The wine glass on the table stays. 2: make the black wet soot stains along the bottom hem of the gown heavier and easier to see. No text.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgpxxcdyk9pjlrge3btzx0c.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/velvet-neutral.webp",
+      "masterSha256": "1caf08c8c9b659b05542f3f8acb5934aaf472ad99387abf090a6afc6b9226926"
+    },
+    {
+      "path": "assets/masters/concepts/late-mr-tuttle/thumbnail-v1-draft.png",
+      "purpose": "app store thumbnail",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x768",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnlllcvjtj0xxyef27a6io.png",
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfums9qboc0mjqvugok.png"
+      ],
+      "prompt": "Cinematic noir storybook key art for a comedy murder mystery game, landscape, full bleed. Inside the dark guildhall office from the first reference at night. In the foreground, the large old tortoise from the first reference (round spectacles, burgundy waistcoat) lies slumped face down [phrase withheld: story spoiler] on his wooden desk beside the brass bell, across the lower part of the picture. Standing behind the desk, looking down at him: on the left the lean grey rat detective from the second reference (brown hat, evergreen feather, white quill, dark oilskin coat, collar up), holding a lit candle and looking intensely dramatic; on the right the very broad badger from the second reference (steel kettle helmet, burgundy tabard with gold tower), looking apologetic. Exactly three characters. Keep faces, species, proportions and clothing exactly as the references. Warm gold candlelight on the faces, tall window with rain and midnight blue moonlight behind. The upper third is dark and uncluttered and carries the title in large elegant old-style serif small capitals, aged gold, perfectly spelled, one line, centered: \"THE LATE MR. TUTTLE\". No other text anywhere. Palette charcoal, midnight blue, parchment, burgundy, muted gold. Clean ink outlines, soft painted texture. No border, no 3D render. Keep all heads and the title well inside the frame.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgppo1dnoy07tb451s9w6g6.png",
+      "approval": "draft",
+      "web": null,
+      "masterSha256": "e440102e1c469ff16f14217fcfc6cd4a4ba2bfb824c6b5a9cf067cf59e96e159"
+    },
+    {
+      "path": null,
+      "purpose": "brick-noir-shocked",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x1024",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnlll4z491t1nsdmxjh83m.png"
+      ],
+      "prompt": "Keep this exact picture: same badger, armour, framing, pose, lighting and background. Change only the facial expression: quietly worried, eyes wider, brows up, mouth slightly open. Understated. No text.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnnf9alv4ze59wijggs1yo.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/brick-shocked.webp",
+      "masterSha256": "26f54b93bc5399d57d44c7235e414064c792c265351adde39619a7e4c0e7131e"
+    },
+    {
+      "path": null,
+      "purpose": "brick-noir-content",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x1024",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnlll4z491t1nsdmxjh83m.png"
+      ],
+      "prompt": "Keep this exact picture: same badger, armour, framing, pose, lighting and background. Change only the facial expression: a small, warm, contented closed-mouth smile, soft eyes. Understated. No text.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnnf96nix1yapz21axa5as.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/brick-smug.webp",
+      "masterSha256": "7c7d3ef10dfce49202ed04bc5ea7ef77c8e85fa670e0737707a652da8a369e45"
+    },
+    {
+      "path": null,
+      "purpose": "chimney-theory",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x768",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfums9qboc0mjqvugok.png",
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfoefruohwj81zrp2re.png"
+      ],
+      "prompt": "Deadpan comic film noir illustration in the same storybook ink-outline style: the stone fireplace of the office in the second reference seen front-on. From the top of the fireplace opening only the grey rat's lower half hangs down: brown boots, trousers, long pink tail and the hem of his dark oilskin coat, legs dangling, stuck up the chimney, soot drifting down. His brown felt hat with evergreen feather lies on the sooty hearth. Beside the fireplace the broad armoured badger from the first reference stands holding a candle, looking at the dangling boots with patient, tired calm. Cold blue light and thin rain fall down the chimney. Palette charcoal, midnight blue, parchment, burgundy, muted antique gold. No text, no border, no 3D render.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnlll9u6bk60xb7z0wknce.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/chimney.webp",
+      "masterSha256": "fc1b708bb1015191dbfcafb14dda59fc0c2d44a6713b0029efd6c1be5bf5eeb0"
+    },
+    {
+      "path": null,
+      "purpose": "coat-stand-arrest",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x768",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfums9qboc0mjqvugok.png",
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfoefruohwj81zrp2re.png"
+      ],
+      "prompt": "Deadpan comic film noir illustration in the same storybook ink-outline style: in a dark stone guildhall corridor, the grey rat in dark oilskin coat and feathered brown hat from the first reference leans intensely across a small table under a single hanging lantern, pointing an accusing finger at a wooden COAT STAND that wears a hat and long coat, seated and propped up in the chair opposite him with its wooden arms tied together with rope, casting a sinister man-shaped shadow on the wall. In the background the armoured badger from the first reference stands with folded arms, looking at the floor in silent embarrassment. Exactly two characters plus the coat stand. Treated with total dramatic seriousness. Palette charcoal, midnight blue, parchment, burgundy, muted antique gold. No text, no border, no 3D render.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnlll28r4xqijqxb93gdjt.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/coatstand.webp",
+      "masterSha256": "6eb8f9a27b0283e8845e6386d87259f7e94576d21ed801200305827a9bbe3303"
+    },
+    {
+      "path": null,
+      "purpose": "finch-interrogation-shocked",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x768",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfx24bvqrho91e5cwdf.png"
+      ],
+      "prompt": "Keep this exact picture: same character, outfit, framing, camera, room, lantern, lighting, table and background, identical positions. Change only the fox's facial expression and paws: caught out, wide eyes, ears tilted back, mouth slightly open mid-excuse, both gloved paws raised just above the table. No text.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnlll09gpmtmw11z2f6lzr.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/finch-shocked.webp",
+      "masterSha256": "4798b75f4e1eaa604a1b877c3ed23cfb7e4d7a5756c39672d7ad3637393acc9a"
+    },
+    {
+      "path": null,
+      "purpose": "finch-interrogation-smug",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x768",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://raw.githubusercontent.com/Raulonastool/honor-among-thieves-universe/7f50ad777b0343966e33b64ac516c1b5cd3b71d8/assets/masters/portraits/finch-smug.png",
+        "https://raw.githubusercontent.com/Raulonastool/honor-among-thieves-universe/7f50ad777b0343966e33b64ac516c1b5cd3b71d8/assets/masters/concepts/turnarounds/finch-turnaround-v1-draft.png"
+      ],
+      "prompt": "Cinematic film noir interrogation close-up of exactly this fox character, same face, fur markings, clothing and animated storybook ink-outline style as the first reference. He sits behind a bare wooden table in a dark stone guildhall records room, chest-up, centred, facing camera, leaning back with one paw spread on his chest, eyebrows raised, an enormously self-satisfied half smile. A single hanging iron lantern directly above throws a hard cone of antique gold light on him; shadows of leaded window bars fall diagonally across his face and the wall behind; shelves of rolled documents vanish into darkness left and right; thin mist and dust in the light. Large areas of near-black on both sides. Palette charcoal, midnight blue, parchment, burgundy, muted antique gold, with his orange fur as the only strong colour. No text, no border, no other characters, no 3D render.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfx24bvqrho91e5cwdf.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/finch-smug.webp",
+      "masterSha256": "10c2d966796d048c838a6e294bc8769771b2116cee1be49f989f3015dea0df92"
+    },
+    {
+      "path": null,
+      "purpose": "finch-interrogation-soft",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x768",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfx24bvqrho91e5cwdf.png"
+      ],
+      "prompt": "Keep this exact picture: same character, outfit, framing, camera, room, lantern, lighting, table and background, identical positions. Change only the fox's facial expression and paws: quietly honest and a little ashamed, ears lowered, eyes looking down at the table, small closed mouth, gloved paws loosely holding each other on the table. Vulnerable, not crying. No text.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnllkxu1zkbmq2abbtca68.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/finch-soft.webp",
+      "masterSha256": "9654eb62b9976855f6440f225d3c38119365d91d68b3178bb4e988ea4222699b"
+    },
+    {
+      "path": null,
+      "purpose": "squeak-noir-angry-v2",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x1024",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnnf94u1z7qdbpx8lllzu5.png"
+      ],
+      "prompt": "Keep this exact picture: same rat, outfit, framing, pose, lighting and background. Change only the facial expression: indignant and offended, like a clerk who has found an error in a form. Brows pulled down, eyes sharp, mouth a small tight frown, closed. No teeth, no fangs, no snarl. No text.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnomesmi192e24bmqkat28.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/squeak-angry.webp",
+      "masterSha256": "51828f701c9b277b5847a31752c11ee92025f4e27723c9efeabf91dfb69b2f86"
+    },
+    {
+      "path": null,
+      "purpose": "squeak-noir-brooding",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x1024",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://raw.githubusercontent.com/Raulonastool/honor-among-thieves-universe/7f50ad777b0343966e33b64ac516c1b5cd3b71d8/assets/masters/portraits/squeak-neutral.png",
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnlbfums9qboc0mjqvugok.png"
+      ],
+      "prompt": "Film noir character portrait of exactly the grey rat in the first reference, same face, brown felt hat with evergreen feather, white quill behind ear, buckled pouches and chest scroll, now with the dark weathered oilskin coat from the second reference, collar turned up. Same animated storybook ink-outline style. Head-and-shoulders bust, three-quarter view facing right, gazing past the viewer into the middle distance with enormous tragic seriousness, eyes narrowed, hat brim shadow across the brow, raindrops on the brim. Hard antique gold lantern rim light from the left, midnight blue and near-black behind with faint leaded-window shadow, full-bleed. No text, no border, square, no cigarette, no 3D render.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnllkveor4ug4uxxu2xjsm.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/squeak-brooding.webp",
+      "masterSha256": "ee7b272d0c85c0ae9dc3101f893e684331df05812e4f1012de43eb56a5dc83ff"
+    },
+    {
+      "path": null,
+      "purpose": "squeak-noir-shocked",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x1024",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnllkveor4ug4uxxu2xjsm.png"
+      ],
+      "prompt": "Keep this exact picture: same rat, outfit, framing, pose, lighting and background. Change only the facial expression: genuinely thrown, eyes wide, ears up, mouth slightly open. No text.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnnf92955ujjj3nif797sp.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/squeak-shocked.webp",
+      "masterSha256": "31d53f4146785129d35b63af0f808f4ade5198fcf1548b3b62eaccc466d7b5b2"
+    },
+    {
+      "path": null,
+      "purpose": "squeak-noir-smug",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x1024",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://user-uploads.bashcdn.com/agent-generated/03hgnllkveor4ug4uxxu2xjsm.png"
+      ],
+      "prompt": "Keep this exact picture: same rat, outfit, framing, pose, lighting and background. Change only the facial expression: privately delighted with his own cleverness, one eyebrow raised, small crooked closed-mouth smile. No text.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgnnf98hch6ul9dbmprhfmq.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/squeak-smug.webp",
+      "masterSha256": "d6e41b52c7e88efa4322c59fad145b2a89bc35f36b4bab2494962ce51b37bd77"
+    },
+    {
+      "path": null,
+      "purpose": "velvet interview, guarded",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x768",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://user-uploads.bashcdn.com/agent-generated/03hgpxxcdyk9pjlrge3btzx0c.png"
+      ],
+      "prompt": "Keep this exact picture: same cat, gown, soot, framing, camera, chair, table, pie, wine glass, fire, window, lighting, identical positions. Change only the paw that rests on the chair arm at the left: it is now raised to her throat, fingers closed protectively around her pearl necklace. And change her expression: guarded, caught out, eyes slightly wider and looking to the side, mouth closed, smile gone. Understated. No text.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgpy1jkpqzvcxb84vaadfnp.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/velvet-pearls.webp",
+      "masterSha256": "775747784e516680f73f1215e2e46e04da26832fe401fbb5e14a94db7f3063e6"
+    },
+    {
+      "path": null,
+      "purpose": "velvet interview, soft",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "dimensions": "1024x768",
+      "format": "png",
+      "date": "2026-12-22",
+      "references": [
+        "https://user-uploads.bashcdn.com/agent-generated/03hgpxxcdyk9pjlrge3btzx0c.png"
+      ],
+      "prompt": "Keep this exact picture: same cat, gown, soot, framing, camera, chair, table, pie, wine glass, fire, window, lighting, pose, identical positions. Change only her facial expression: quietly sorry, the smile gone, brows softly raised in the middle, eyes gentle and looking at the viewer, ears lowered very slightly. Understated and dignified, no tears. No text.",
+      "source": "https://user-uploads.bashcdn.com/agent-generated/03hgpy1jn5evuoqdbqg3zn5oy.png",
+      "approval": "draft",
+      "web": "assets/web/late-mr-tuttle/velvet-soft.webp",
+      "masterSha256": "1bc829a43f81a732b0c88ae1fabe9dfa8c6f9b9267523dc996457a2c19613e8e"
+    }
+  ]
+}

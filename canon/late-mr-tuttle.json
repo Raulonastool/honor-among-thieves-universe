@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "status": "proposed",
+  "source": "game.the-late-mr-tuttle",
+  "date": "2026-12-22",
+  "spoilers": "The solution to the case is deliberately not recorded here. This repository is public and the game is unfinished.",
+  "npcs": [
+    {
+      "id": "npc.tuttle",
+      "name": "Ambrose Tuttle",
+      "species": "tortoise",
+      "pronouns": "he/him",
+      "role": "Appraiser to the Guild for forty years.",
+      "personality": "Checks everybody's arithmetic, including when the mistake is in their favor. Argued with Squeak every Tuesday about forty feet of rope, and sent out for the good biscuits.",
+      "look": "Burgundy waistcoat, round spectacles, domed shell.",
+      "status": "proposed",
+      "art": [
+        "assets/web/late-mr-tuttle/tuttle-close.webp",
+        "assets/web/late-mr-tuttle/office.webp"
+      ]
+    },
+    {
+      "id": "npc.pell",
+      "name": "Registrar Pell",
+      "species": "heron",
+      "pronouns": "he/him",
+      "role": "Keeps the Guild's paperwork.",
+      "personality": "Kind, patient and very well organized. Puts out a small towel for the rat.",
+      "look": "Middle-aged grey heron, half-moon spectacles, charcoal robe, small brass key.",
+      "status": "proposed",
+      "art": [
+        "assets/web/late-mr-tuttle/pell-neutral.webp"
+      ]
+    },
+    {
+      "id": "npc.gravedigger",
+      "name": "The gravedigger",
+      "species": "mole",
+      "pronouns": null,
+      "role": "Digs in the Guildhall yard.",
+      "personality": "Practical. Assumes visitors are the wedding.",
+      "look": "Wide hat. No name yet.",
+      "status": "proposed",
+      "art": [
+        "assets/web/late-mr-tuttle/grave.webp"
+      ]
+    }
+  ],
+  "guildRules": [
+    {
+      "number": "31",
+      "text": "If an appraiser dies, his last valuations are final.",
+      "status": "proposed"
+    },
+    {
+      "number": "32",
+      "text": "If an appraiser is away, his valuations are suspended until he returns.",
+      "status": "proposed"
+    },
+    {
+      "number": "40",
+      "text": "Guild officers are buried at first light.",
+      "status": "proposed"
+    },
+    {
+      "number": null,
+      "text": "A death is confirmed by no pulse for one full turn of the glass. The rule does not say which glass.",
+      "status": "proposed"
+    }
+  ],
+  "details": [
+    {
+      "subject": "char.squeak",
+      "fact": "Narrates out loud when he investigates. Everybody can hear him.",
+      "status": "proposed"
+    },
+    {
+      "subject": "char.squeak",
+      "fact": "Wears a long oilskin coat over his usual clothes at night, with a pocket made to fit his notebook.",
+      "status": "proposed"
+    },
+    {
+      "subject": "char.squeak",
+      "fact": "Rents a room over a candle shop, four silver a month.",
+      "status": "proposed"
+    },
+    {
+      "subject": "char.squeak",
+      "fact": "Has an unpaid claim for forty feet of rope, and saw Tuttle about it every Tuesday. He will not admit he liked him.",
+      "status": "proposed"
+    },
+    {
+      "subject": "char.brick",
+      "fact": "Gets letters from his mother.",
+      "status": "proposed"
+    },
+    {
+      "subject": "char.brick",
+      "fact": "His grandfather died in the bath.",
+      "status": "proposed"
+    },
+    {
+      "subject": "char.finch",
+      "fact": "Privately admits he never knows which way the party is going.",
+      "status": "proposed"
+    },
+    {
+      "subject": "char.pip",
+      "fact": "Performs examinations for the Guild.",
+      "status": "proposed"
+    },
+    {
+      "subject": "char.velvet",
+      "fact": "Her pearls came from the dragon's hoard, and they are glass. Somebody cheated the dragon first.",
+      "status": "proposed"
+    },
+    {
+      "subject": "char.velvet",
+      "fact": "Holds her pearls when she is hiding something.",
+      "status": "proposed"
+    },
+    {
+      "subject": "item.rock",
+      "fact": "It took two days and most of Squeak's rope to get out of the dungeon.",
+      "status": "proposed"
+    }
+  ],
+  "use": "optional",
+  "useNote": "Owner, 2026-12-22: available to any game, required by none.",
+  "answers": [
+    {
+      "question": "Can Tuttle and Pell appear in other games?",
+      "answer": "Yes, if a game wants them."
+    },
+    {
+      "question": "Do the Guild rules apply across Crookhaven?",
+      "answer": "They can. No game has to use them."
+    },
+    {
+      "question": "Is the oilskin coat Squeak's night outfit?",
+      "answer": "It can be."
+    },
+    {
+      "question": "Are Velvet's pearls glass everywhere?",
+      "answer": "They can be. Another story may decide otherwise."
+    }
+  ]
+}
