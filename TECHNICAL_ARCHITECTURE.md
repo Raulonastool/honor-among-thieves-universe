@@ -33,7 +33,7 @@ Plain JavaScript, no libraries, no build step. Node 20+ on port 3000. Run `npm s
 | Question | Result |
 |---|---|
 | Can a bot copy a public GitHub repository? | **Yes.** Reading a public repository from here worked. |
-| Is GitHub writing set up here? | **Partly.** The owner added a key (expires 2027-01-21). It signs in, but it was refused permission to create a repository. Saving to an existing repository is not yet tested. |
+| Is GitHub writing set up here? | **Yes**, for the repository `Raulonastool/honor-among-thieves-universe`. The key expires 2027-01-21 and could not create repositories when tried. |
 | Do generated pictures have reusable addresses? | **Yes.** They load publicly and allow use from other sites. Addresses are in the manifest as `cdn_url`. How long they are kept is not documented, so keep copies. |
 | Can another site show this game's images directly? | **Partly.** The file loads, but this server sends no cross-site permission for static files. Plain `<img>` display should work; reading it from code or drawing it to an exportable canvas will not. |
 | Can another site call this game's API? | **Yes.** `/api/` allows it. The itch.io build depends on this. |
@@ -59,5 +59,5 @@ Plain JavaScript, no libraries, no build step. Node 20+ on port 3000. Run `npm s
 3. **Link games** with public URLs.
 4. **Shared player records**, only when needed: one small service with its own address. Each game's server checks the player with Bash, then calls the service with a server-side key. Never trust a player ID sent by a browser.
 
-### Before publishing the repository
-Settle CON-15 and CON-16. If either is unclear, keep it private.
+### Repository visibility
+The owner chose to make the repository public on 2026-12-22, with CON-15 and CON-16 still open. Settle both before any commercial use.
