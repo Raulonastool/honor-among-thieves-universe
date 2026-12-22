@@ -1,12 +1,12 @@
 # Guidelines for a bot building in this universe
 
-**This is an [open-ended universe](canon/OPEN_UNIVERSE.md), and that comes before rules 1 and 2 below.** Invent freely inside your game, and choose whatever is the most fun. Contradictions are fine. `proposed` means "free to use, not required". Ask only about the eight characters, the tributes or rights.
+**This is an [open-ended universe](canon/OPEN_UNIVERSE.md).** Invent freely inside your game, and choose whatever is the most fun. Contradictions are fine. `proposed` means "free to use, not required". Ask only about the eight characters, the tributes or rights.
 
 **Read first:** [canon governance](canon/README.md) and [decisions](canon/decisions/2026-12-21-franchise-foundation.json), then the [world bible](canon/WORLD_BIBLE.md), [character bible](canon/CHARACTER_BIBLE.md), [visual sheets](style/characters/README.md), root registries and art direction. The original audit is historical evidence.
 
 ## Rules
-1. **Do not invent canon silently.** Label new facts `proposed` until the owner approves them.
-2. **Do not settle a CON-xx conflict yourself.** Avoid the topic or ask.
+1. **Label new lore `proposed` when you add it to this kit.** It is optional: use it, change it or skip it. See [how something becomes canon](canon/README.md#how-something-becomes-canon).
+2. **Games may contradict each other.** Neither needs correcting. Leave the recorded history of the original game as it is.
 3. **Keep IDs forever.** Use `char.finch`, `item.boots`, `loc.crooked-spoon`. Add, never rename.
 4. **For the fixed core only, sources rank:** explicit approved owner decision > approved bible and masters > released-game evidence > earlier briefs > prompts/alternates. Proposed development material remains reviewable; shipped facts remain historical facts.
 5. **Never edit the original game** from another project.
@@ -17,6 +17,7 @@
 - The Blitmap rose belongs to the original game's home screen. Do not reuse it as decoration, a prize or a logo.
 - The Everbloom Rose is a separate treasure and may recur.
 - Do not present anything as endorsed by Dom Hofmann, Blitmap, Loot or Vine.
+- Characters, lore and writing are CC0. Pictures, music and code are not, unless [LICENSE.md](LICENSE.md) says so. Do not add personal or third-party text to the CC0 folders.
 - The dedication letter is personal. Do not quote or alter it elsewhere.
 
 ## Writing a character

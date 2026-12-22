@@ -10,6 +10,8 @@ This is what makes a game feel like it belongs here.
 - **The starting point:** they survived a dungeon. That was the easy part.
 - **The tributes:** the Blitmap rose and the dedication letter stay with the original game.
 
+These are for games that want to belong here. They do not limit what the [license](../LICENSE.md) lets anyone do.
+
 ## Everything else is open
 Each game tells its own version. Games may borrow from each other, ignore each other or disagree. **You don't need approval to invent a place, a customer, a rule or a rumor.** Write down good ones so others can use them.
 

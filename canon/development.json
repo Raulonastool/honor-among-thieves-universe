@@ -181,6 +181,33 @@
       "nature": "Affectionate frustration",
       "description": "Repairs and rescue planning after experiments.",
       "status": "proposed"
+    },
+    {
+      "id": "rel.squeak-brick",
+      "from": "char.squeak",
+      "to": "char.brick",
+      "nature": "Account and witness",
+      "description": "Squeak narrates; Brick says what happened. Brick is often right and nobody notices. They tease because they like each other.",
+      "status": "proposed",
+      "source": "game.the-late-mr-tuttle"
+    },
+    {
+      "id": "rel.squeak-velvet",
+      "from": "char.squeak",
+      "to": "char.velvet",
+      "nature": "Two good readers",
+      "description": "Each can tell what the other is hiding. Velvet says it kindly, and sooner.",
+      "status": "proposed",
+      "source": "game.the-late-mr-tuttle"
+    },
+    {
+      "id": "rel.velvet-brick",
+      "from": "char.velvet",
+      "to": "char.brick",
+      "nature": "Disarmed by sincerity",
+      "description": "Velvet can lie to a clever question. She finds it hard to lie to Brick, who simply believes her.",
+      "status": "proposed",
+      "source": "game.the-late-mr-tuttle"
     }
   ],
   "locations": [
@@ -231,6 +258,18 @@
       "status": "proposed",
       "name": "Market and back alleys",
       "description": "Trading, deliveries and rumors."
+    },
+    {
+      "id": "loc.guildhall-appraisal-office",
+      "status": "proposed",
+      "name": "Appraiser's office",
+      "description": "Upstairs at the Guildhall: one bolted door, a brass bell, a rules plaque and a very tidy desk."
+    },
+    {
+      "id": "loc.guildhall-yard",
+      "status": "proposed",
+      "name": "Guildhall yard",
+      "description": "Walled yard used for both burials and weddings, sometimes on the same day."
     }
   ],
   "idAliases": {

@@ -9,12 +9,14 @@ Shared source of truth for games in this original universe. Honor Among Thieves 
 - [Canon governance and decision log](canon/README.md)
 - [Visual reference sheets](style/characters/README.md) and [art standards](style/README.md)
 - [Spin-off roadmap](games/ROADMAP.md)
-- [Crookhaven Couriers: proposals to review](canon/proposals/crookhaven-couriers.md) and [art kit](style/crookhaven/README.md)
+- [Crookhaven Couriers: ideas to borrow](canon/proposals/crookhaven-couriers.md) and [art kit](style/crookhaven/README.md)
 
 The original [audit](UNIVERSE_AUDIT.md), [character registry](CHARACTERS.json), [world registry](WORLD.json), source and reference history are preserved. Proposed development fields are separate from shipped facts. Validate the kit with `node tools/validate-universe.mjs` in a full checkout.
 
 ## Rights
-Public does not mean free to reuse. No open license is granted for the project as a whole. Fonts: SIL OFL (assets/licenses). Blitmap #1 Rose: CC0; the tribute remains specific to the original game. Original title artwork and The Rogue's Waltz: owner-confirmed for franchise use (see CON-15/16 in decision log). Other generated art has per-file provenance and outstanding provider-term checks as applicable. [Asset manifest](ASSET_MANIFEST.json).
+**The characters, lore and writing are CC0: free for anyone to use, change and sell.** Pictures, music and code are not included yet. [See exactly what is covered](LICENSE.md).
+
+Fonts: SIL OFL (assets/licenses). Blitmap #1 Rose: CC0; the tribute remains specific to the original game. Original title artwork and The Rogue's Waltz: owner-confirmed for franchise use (see CON-15/16 in decision log). Other generated art has per-file provenance and outstanding provider-term checks as applicable. [Asset manifest](ASSET_MANIFEST.json).
 
 ## Visual worldbuilding v0.2 (development)
 - [Eight character model sheets](style/characters/README.md)
@@ -23,3 +25,9 @@ Public does not mean free to reuse. No open license is granted for the project a
 - [Prop inventory](style/props/README.md)
 - [Character chronicles](canon/CHRONICLES.md)
 - [Exact generation prompts and review notes](style/visual-development-v2-generation.json)
+
+## The Late Mr. Tuttle (development)
+- [New people, places and Guild rules](canon/LATE_MR_TUTTLE.md)
+- [Writing dialogue](style/DIALOGUE.md)
+- [Crookhaven after dark: night art](style/NOIR.md)
+- [The game, and ideas to reuse](games/THE_LATE_MR_TUTTLE.md)

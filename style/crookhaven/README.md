@@ -1,6 +1,6 @@
 # Crookhaven art kit
 
-**Draft art from Crookhaven Couriers, awaiting Raul's approval.** Ready to reuse in small games: the pieces have clear backgrounds and share one ink-and-watercolor style (tier B).
+**Draft art from Crookhaven Couriers, awaiting Raul's approval.** **The pictures are not CC0;** see [what the license covers](../../LICENSE.md). They are prepared for games in this franchise: the pieces have clear backgrounds and share one ink-and-watercolor style (tier B).
 
 [Prompts and references](generation.json) • [Proposals](../../canon/proposals/crookhaven-couriers.md) • Full-size originals in `assets/masters/crookhaven/`
 

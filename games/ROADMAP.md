@@ -28,3 +28,6 @@ What later games can borrow:
 12 handcrafted puzzles, 3 chapters, phone first; no mandatory signup, instant reset, undo, deterministic rules, existing Pip expressions, one studio environment, rune slab and a few puzzle glyphs. Teach by action. Example: levitate rug instead of key; guide key toward a mouse-sized passage. No need to implement all 47 spells. First four puzzles should be tested before polishing the rest. Five fresh testers: four can complete first without assistance, median rule comprehension under one minute, three choose to continue voluntarily; no unreachable states. Publish only after visual and mobile review. New rules are game-specific until separately canonized.
 
 Defer shared economy, identity, blockchain and hub until actual cross-game demand and platform feasibility are proven. No live flagship changes in this branch.
+
+## In development
+[The Late Mr. Tuttle](THE_LATE_MR_TUTTLE.md): a detective story led by Squeak and Brick.
