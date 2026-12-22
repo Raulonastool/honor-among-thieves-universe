@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "decisions": [
+    {
+      "id": "CON-18",
+      "decision": "The universe is open-ended, not a strict canon. A short fixed core keeps characters recognizable; everything else is a story any game may use, change or contradict.",
+      "status": "owner-confirmed",
+      "date": "2026-12-22",
+      "basis": "Raul, 2026-12-22: \"its up to you. What would be the most fun? I want an open ended universe not a strict canon.\""
+    },
+    {
+      "id": "CON-19",
+      "decision": "The Old Ruins are their own place, above the dungeon. The dungeon has many entrances, and nobody has found the same one twice.",
+      "status": "development-direction",
+      "date": "2026-12-22",
+      "basis": "Chosen by the bot at Raul's request, for the most fun"
+    },
+    {
+      "id": "CON-20",
+      "decision": "Crookhaven uses Monday to Sunday. Nobody agrees what year it is: the Guild, the temple and the Daily Vine each keep their own count.",
+      "status": "development-direction",
+      "date": "2026-12-22",
+      "basis": "Chosen by the bot at Raul's request, for the most fun"
+    },
+    {
+      "id": "CON-21",
+      "decision": "The temple is devoted to small kindnesses and correct paperwork. The form naming who it is dedicated to was misfiled long ago. No real religion is represented.",
+      "status": "development-direction",
+      "date": "2026-12-22",
+      "basis": "Chosen by the bot at Raul's request, for the most fun"
+    }
+  ]
+}

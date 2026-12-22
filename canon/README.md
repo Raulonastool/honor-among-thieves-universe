@@ -1,5 +1,7 @@
 # Franchise canon and development
 
+**Start with [An open-ended universe](OPEN_UNIVERSE.md).** Raul chose this direction on 22 December 2026, and it takes priority over stricter wording below. The labels record where an idea came from. They do not stop a game from telling its own version.
+
 This is the approved **development direction**, not a rewrite of the shipped game. The original root registries record the historical evidence. Read [decisions](decisions/2026-12-21-franchise-foundation.json), [world bible](WORLD_BIBLE.md), [character bible](CHARACTER_BIBLE.md), and [development data](development.json).
 
 - **Established**: documented shipped fact or explicit owner decision.

@@ -3,6 +3,7 @@
 Shared source of truth for games in this original universe. Honor Among Thieves is the flagship; Tales from Crookhaven is the working franchise direction.
 
 ## Start here
+- [An open-ended universe](canon/OPEN_UNIVERSE.md): what stays the same, and what is yours to invent
 - [Agent guidelines](AGENT_GUIDELINES.md)
 - [World bible](canon/WORLD_BIBLE.md) and [character bible](canon/CHARACTER_BIBLE.md)
 - [Canon governance and decision log](canon/README.md)

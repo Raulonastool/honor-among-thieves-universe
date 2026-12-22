@@ -4146,7 +4146,7 @@
       "locations": [
         "loc.guildhall",
         "loc.pips-attic",
-        "loc.dungeon",
+        "loc.old-ruins",
         "loc.vine-print-room"
       ],
       "purpose": "Exteriors: guildhall, attic, ruins, print room",
@@ -5264,7 +5264,7 @@
       "characters": [],
       "items": [],
       "locations": [
-        "loc.dungeon"
+        "loc.old-ruins"
       ],
       "purpose": "Exterior, transparent",
       "used_in_game": false,

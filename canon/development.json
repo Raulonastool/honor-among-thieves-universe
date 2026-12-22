@@ -191,6 +191,12 @@
       "description": "Crooked market town built near older ruins; geography provisional."
     },
     {
+      "id": "loc.old-ruins",
+      "status": "proposed",
+      "name": "The Old Ruins",
+      "description": "Weathered ruins outside town, above the dungeon. One of its many entrances is probably here."
+    },
+    {
       "id": "loc.guildhall",
       "status": "proposed",
       "name": "Guildhall",

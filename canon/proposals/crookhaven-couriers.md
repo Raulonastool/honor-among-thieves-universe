@@ -1,27 +1,28 @@
 # Proposals from Crookhaven Couriers
 
-**Status: proposed. Nothing here is canon until Raul approves it.** The game is a repeatable session, so all of it can be ignored without breaking the game.
+**Free to use, not required.** This is one game's version of Crookhaven. Other games can borrow it, change it or ignore it.
 
 The complete text, sorted by character and place, is in [crookhaven-couriers-writing.json](crookhaven-couriers-writing.json).
 
-## For approval
+## Ideas to borrow
 
-| ID | Proposal | Builds on | Suggested answer |
+| ID | Proposal | Builds on | Suggested use |
 |---|---|---|---|
-| CC-01 | After the dungeon, Squeak runs a delivery business and Brick does the carrying. | Squeak's contracts; Brick carried everyone out, twice | Approve |
-| CC-02 | Brick and Squeak work together by choice: Squeak signs the contracts and supervises, Brick carries. | Their shipped voices. The Late Mr. Tuttle proposes the same friendship as `rel.squeak-brick`; use that one ID for both games | Approve together with that proposal |
-| CC-03 | The Daily Vine reports on small local events as well as treasure. | The established newspaper | Approve |
-| CC-04 | Squeak's clause one: "the crate goes on the red mat. The rest is commentary." It belongs to the delivery contract, not the party contract, where only clauses two and nine are known. | `doc.contract` | Approve as a separate contract |
-| CC-05 | Mags owns a second lute, "in case the first one gets tired." | Her lute | Approve as a running joke |
-| CC-06 | The temple has a very small chapel and prized herb beds. | `loc.temple` | Your choice |
-| CC-07 | Weekday regulars: the Spoon on Monday, Finch Tuesday, Nibbles Wednesday, Boom Thursday, Mags Friday, Pip Saturday, Velvet Sunday. | Nothing; new | Keep to this game |
-| CC-08 | The eight building exteriors and the small standing figures. | The draft town map and turnarounds | Review with those drafts |
+| CC-01 | After the dungeon, Squeak runs a delivery business and Brick does the carrying. | Squeak's contracts; Brick carried everyone out, twice | Any game |
+| CC-02 | Brick and Squeak work together by choice: Squeak signs the contracts and supervises, Brick carries. | Their shipped voices. The Late Mr. Tuttle proposes the same friendship as `rel.squeak-brick`; use that one ID for both games | Any game |
+| CC-03 | The Daily Vine reports on small local events as well as treasure. | The established newspaper | Any game |
+| CC-04 | Squeak's clause one: "the crate goes on the red mat. The rest is commentary." It belongs to the delivery contract, not the party contract, where only clauses two and nine are known. | `doc.contract` | Any game, as a separate contract |
+| CC-05 | Mags owns a second lute, "in case the first one gets tired." | Her lute | Any game, as a running joke |
+| CC-06 | The temple has a very small chapel and prized herb beds. | `loc.temple` | Any game |
+| CC-07 | Weekday regulars: the Spoon on Monday, Finch Tuesday, Nibbles Wednesday, Boom Thursday, Mags Friday, Pip Saturday, Velvet Sunday. | Nothing; new | Best kept to this game |
+| CC-08 | The eight building exteriors and the small standing figures. | The draft town map and turnarounds | Draft art; Raul still to approve the look |
 
-## Questions only Raul can answer
+## Settled
+Raul asked for an open-ended universe and the most fun answers. See [An open-ended universe](../OPEN_UNIVERSE.md).
 
-1. **Are the Old Ruins the dungeon?** The game has a place called the Old Ruins, drawn from the ruin gate on the town map. The files here link it to `loc.dungeon` for now. It could instead be a separate place, which would need its own ID.
-2. **Does Crookhaven use our weekday names?** `WORLD.json` says no calendar exists. The daily puzzle uses Monday to Sunday in its jokes. CC-07 avoids deciding this for the whole world.
-3. **How religious is the temple?** Some orders mention holy water, hymn sheets and blessings. The temple's faith is unknown, so these lines should stay in this game until you decide.
+- **The Old Ruins** are their own place, above a dungeon with many entrances.
+- **Weekday names** are in use. The year is disputed.
+- **The temple** is devoted to small kindnesses and paperwork. Nobody can find the form that says whose temple it is.
 
 ## Lines worth keeping
 

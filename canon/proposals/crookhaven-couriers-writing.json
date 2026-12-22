@@ -35,7 +35,7 @@
       "blurb": "Mind the books. And the stairs"
     },
     {
-      "id": "loc.dungeon",
+      "id": "loc.old-ruins",
       "name": "The Old Ruins",
       "blurb": "Older than the paperwork"
     }
@@ -151,7 +151,7 @@
     },
     {
       "title": "The Last of the Treasure",
-      "location": "loc.dungeon",
+      "location": "loc.old-ruins",
       "recipient": "Finch, at the Old Ruins",
       "contents": "Two crates of whatever is left. Two more to keep the gate polite.",
       "squeakClause": "Both brass paws at once. Nobody else has read this far.",
@@ -525,7 +525,7 @@
     },
     {
       "day": "Sunday",
-      "location": "loc.dungeon",
+      "location": "loc.old-ruins",
       "recipient": "Velvet, at the Old Ruins",
       "orders": [
         {
