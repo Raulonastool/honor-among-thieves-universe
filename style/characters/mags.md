@@ -28,3 +28,8 @@ Front: neutral standing, both feet visible; verify face/neck transition, stable 
 **Acting direction:** Musical metaphors, dramatic timing, playful vanity. Choosing loyalty over the perfect headline.
 
 **Acceptance:** same eyes, face, species, silhouette, clothing colors, equipment, proportions across views. Every expression should remain recognizable at phone portrait size. Any body concept is review-only until approved.
+
+## Full-body concept (draft)
+![Draft group lineup with mags](../../assets/masters/concepts/party-lineup-1-draft.png)
+
+The group image is not a final model sheet. See [lineup review and limitations](LINEUPS.md).

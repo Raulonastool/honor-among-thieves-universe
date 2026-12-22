@@ -28,3 +28,8 @@ Front: neutral standing, both feet visible; verify face/neck transition, stable 
 **Acting direction:** Clause numbers, exact wording and petty accounting. Accepting that rules cannot replace friendship.
 
 **Acceptance:** same eyes, face, species, silhouette, clothing colors, equipment, proportions across views. Every expression should remain recognizable at phone portrait size. Any body concept is review-only until approved.
+
+## Full-body concept (draft)
+![Draft group lineup with squeak](../../assets/masters/concepts/party-lineup-2-draft.png)
+
+The group image is not a final model sheet. See [lineup review and limitations](LINEUPS.md).

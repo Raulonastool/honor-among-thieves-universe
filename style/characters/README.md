@@ -12,3 +12,6 @@ These eight sheets use real shipped art. They lock visual features and provide d
 - [Squeak — The Quartermaster](squeak.md)
 
 ![Original four at the tavern](../../assets/web/art/title-sm.webp)
+
+## New concept lineups
+[View both draft full-body lineups](LINEUPS.md). The lineups extend the existing busts, but new costume anatomy and relative cross-sheet scale remain unapproved.

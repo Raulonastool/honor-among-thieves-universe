@@ -2,7 +2,7 @@
   "schema": "hat-universe/assets@1",
   "generated": "2026-12-22",
   "base": "Paths are relative to this file. live_path is relative to the running game.",
-  "count": 187,
+  "count": 189,
   "excluded": "Player records, room data, the developer key and friends' feedback screenshots were left out on purpose.",
   "sound_effects": "All effects are synthesized in source/public/sound.js; no audio files exist for them.",
   "vector_note": "Four legacy treasure SVGs had duplicate attributes removed so they open outside the game.",
@@ -3568,6 +3568,58 @@
       "items": [],
       "purpose": "Character portrait",
       "used_in_game": true
+    },
+    {
+      "id": "asset.party-lineup-1-draft",
+      "path": "assets/masters/concepts/party-lineup-1-draft.png",
+      "format": "png",
+      "bytes": 2970671,
+      "sha256": "17bfa9a797ee27d47c31261558ff44f8b95105c2b78719d61c892f0fd7a8f342",
+      "project_paths": [],
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "license": "Generated for owner project with ChatGPT; draft, not authorized for public reuse or production until reviewed.",
+      "provenance": "ChatGPT image generation on 2026-12-21 Central time using four existing web neutral portraits; see style/characters/lineup-generation.json.",
+      "characters": [
+        "char.finch",
+        "char.brick",
+        "char.mags",
+        "char.pip"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Draft full-body design lineup, concept review only",
+      "used_in_game": false,
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.party-lineup-2-draft",
+      "path": "assets/masters/concepts/party-lineup-2-draft.png",
+      "format": "png",
+      "bytes": 2969170,
+      "sha256": "5ce173b03af1fbf5ead26f76e2c6cc2afb22c8b0dbe6958eae3e5047dd08b860",
+      "project_paths": [],
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "license": "Generated for owner project with ChatGPT; draft, not authorized for public reuse or production until reviewed.",
+      "provenance": "ChatGPT image generation on 2026-12-21 Central time using four existing web neutral portraits; see style/characters/lineup-generation.json.",
+      "characters": [
+        "char.velvet",
+        "char.boom",
+        "char.nibbles",
+        "char.squeak"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Draft full-body design lineup, concept review only",
+      "used_in_game": false,
+      "approval_status": "draft",
+      "rights_status": "review-only"
     }
   ]
 }

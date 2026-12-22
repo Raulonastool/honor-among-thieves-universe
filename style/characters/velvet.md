@@ -28,3 +28,8 @@ Front: neutral standing, both feet visible; verify face/neck transition, stable 
 **Acting direction:** Refined, dry, deliberately restrained; darling not every sentence. Choosing vulnerability on her own terms.
 
 **Acceptance:** same eyes, face, species, silhouette, clothing colors, equipment, proportions across views. Every expression should remain recognizable at phone portrait size. Any body concept is review-only until approved.
+
+## Full-body concept (draft)
+![Draft group lineup with velvet](../../assets/masters/concepts/party-lineup-2-draft.png)
+
+The group image is not a final model sheet. See [lineup review and limitations](LINEUPS.md).

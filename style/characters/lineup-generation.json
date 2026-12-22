@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "generations": [
+    {
+      "assetId": "asset.party-lineup-1-draft",
+      "path": "assets/masters/concepts/party-lineup-1-draft.png",
+      "date": "2026-12-21",
+      "provider": "ChatGPT image generation",
+      "modelVersion": null,
+      "prompt": "Produce a professional animation-production character development lineup for the user's original Honor Among Thieves fantasy franchise. Four reference portraits attached in precise left-to-right order; rigorously preserve face, species, colors, costume, accessories, eye color and recognizable proportions. Draw exactly four full-body neutral standing characters side by side in same order, all feet visible with generous margins on a light muted warm parchment studio background. Character details: Finch lean orange fox with burgundy cloak and gold clasp, white shirt, leather boots; Brick broad stocky striped badger with kettle helmet, chainmail, burgundy tabard, steel pauldrons, tower shield; Mags slender black magpie with white cheek patches, beak, burgundy beret and long peach feather, gold hoop and pendant, cream puffy sleeves, purple burgundy doublet, lute; Pip smallest pale gray-white mouse with huge pink ears, gold spectacles, midnight blue star robe and floppy pointed hat, magnifying glass. This is a draft full-body model reference, not a new visual direction. Match the attached expressive hand-painted storybook animation aesthetic: soft textured shading, crisp restrained outlines, rich muted burgundy, green, midnight, warm gold, no photoreal fur or shiny 3D, no modern clothes. Keep characters separated, no touch or overlap, clear silhouettes, clean neutral evenly lit studio staging, no theatrical poses. Relative proportions based on their silhouettes, avoid numerical height standards. No text, no letters, no captions, no logos, no extra objects other than signature accessories. Wide landscape sheet, all four complete standing figures. Design lower-body details as plausible draft concepts, preserve original upper bodies precisely.",
+      "referenceImages": [
+        {
+          "path": "assets/web/portraits/finch-neutral.webp",
+          "sha256": "467218020b24d435ff337197c4ae34e88bd672db62266913243d803130fb9e36"
+        },
+        {
+          "path": "assets/web/portraits/brick-neutral.webp",
+          "sha256": "9943115cb4ef70081afc5df35fff3d43e977642c200aeb0fab238a5b6a971f3a"
+        },
+        {
+          "path": "assets/web/portraits/mags-neutral.webp",
+          "sha256": "d47c4df7cd87f70dd41f59e6988fb3706f0561a6c3cda5431a5157ea49242587"
+        },
+        {
+          "path": "assets/web/portraits/pip-neutral.webp",
+          "sha256": "6c77cd653d2a1cee6ba5c2866d2af5d8180eae2a4cb34b2b077e01362f548ed6"
+        }
+      ],
+      "parameters": {
+        "transparent_background": false
+      },
+      "sha256": "17bfa9a797ee27d47c31261558ff44f8b95105c2b78719d61c892f0fd7a8f342",
+      "approval": "draft",
+      "reviewNotes": "Faces and primary garments read correctly. Brick has new tabard and shield decoration (wreath), Finch's sword is absent, Pip has exposed tail and short robe, Mags has new boots and feather arrangement. These are provisional, not identity changes."
+    },
+    {
+      "assetId": "asset.party-lineup-2-draft",
+      "path": "assets/masters/concepts/party-lineup-2-draft.png",
+      "date": "2026-12-21",
+      "provider": "ChatGPT image generation",
+      "modelVersion": null,
+      "prompt": "Produce a professional animation-production character development lineup for the user's original Honor Among Thieves fantasy franchise. Four reference portraits attached in precise left-to-right order; rigorously preserve face, species, colors, costume, accessories, eye color and recognizable proportions. Draw exactly four full-body neutral standing characters side by side in same order, all feet visible with generous margins on a light muted warm parchment studio background. Character details: Velvet slender slate cat, cream muzzle/chest, green eyes, rose gemstone circlet, pearl necklace, plum dusty rose velvet gown with gold embroidery; Boom round olive green warty toad, pale yellow throat, brass goggles, scorched brown leather apron and colored tiny vials; Nibbles slim tan rabbit with long upright ears, cream cleric robes, deep evergreen stole, golden sun pendant; Squeak lean grey rat with pink ears and whiskers, brown felt hat green feather, leather jerkin with pockets and scroll, white quill. This is a draft full-body model reference, not a new visual direction. Match the attached expressive hand-painted storybook animation aesthetic: soft textured shading, crisp restrained outlines, rich muted burgundy, green, midnight, warm gold, no photoreal fur or shiny 3D, no modern clothes. Keep characters separated, no touch or overlap, clear silhouettes, clean neutral evenly lit studio staging, no theatrical poses. Relative proportions based on their silhouettes, avoid numerical height standards. No text, no letters, no captions, no logos, no extra objects other than signature accessories. Wide landscape sheet, all four complete standing figures. Design lower-body details as plausible draft concepts, preserve original upper bodies precisely.",
+      "referenceImages": [
+        {
+          "path": "assets/web/portraits/velvet-neutral.webp",
+          "sha256": "696b1a14e62e48bb76d2edbb3340a5c722b4785edc244ac1876fbd8a40b3dc89"
+        },
+        {
+          "path": "assets/web/portraits/boom-neutral.webp",
+          "sha256": "2b6c33ae5b302c423a105870c0ecf576709866268d8d225eda298a14e47fb762"
+        },
+        {
+          "path": "assets/web/portraits/nibbles-neutral.webp",
+          "sha256": "fd24779d56b286465bcbd8db50efe0358734bf5dc8d0b2aad80b71f0302b0fef"
+        },
+        {
+          "path": "assets/web/portraits/squeak-neutral.webp",
+          "sha256": "bf271bba297d564e274caa72dad5782aedf80b1161d61ebbaf8b389e27864d20"
+        }
+      ],
+      "parameters": {
+        "transparent_background": false
+      },
+      "sha256": "5ce173b03af1fbf5ead26f76e2c6cc2afb22c8b0dbe6958eae3e5047dd08b860",
+      "approval": "draft",
+      "reviewNotes": "Identity anchors mostly match. Lower bodies are entirely new; Velvet cuff and gown embroidery, Nibbles robe trim and bare feet, Boom's trousers, Squeak's tails/boots/feather and extra utility gear need review. Exact scale between lineups not established."
+    }
+  ]
+}
