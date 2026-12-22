@@ -1,0 +1,982 @@
+[
+ {
+  "ts": "2026-12-05T04:44:00.903Z",
+  "args": {
+   "prompt": "Square app icon logo emblem for a social heist game called \"Honor Among Thieves\". Central symbol: two furry animal paws shaking hands in a pact, while a small curved dagger is hidden behind the handshake, its blade peeking out. The handshake sits on a large gold coin with a thick dark ink rim. Background: deep midnight blue with a subtle radial glow. Palette strictly: mustard gold, deep burgundy, midnight blue, warm parchment cream, charcoal ink outlines. Style: bold hand-inked storybook illustration, thick confident outlines, flat shading with slight vintage print texture, like a woodcut tavern sign or a thieves' guild seal. Very simple, iconic silhouette, high contrast, readable at tiny sizes. Centered, fills the frame with small margin. No text, no letters, no words, no neon, no gradients like crypto logos, no glossy 3D.",
+   "model": "gemini-3-pro-image",
+   "n": 3,
+   "size": "1024x1024",
+   "filename_prefix": "hat-logo"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hcyh7t7nmx5qayc20wiad8f.png",
+   "https://user-uploads.bashcdn.com/agent-generated/03hcyh7t7npahp3kze6q9k5si.png",
+   "https://user-uploads.bashcdn.com/agent-generated/03hcyh7t7nwta1cr9l9jd7e32.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hcyh7t7nmx5qayc20wiad8f.png": [
+    "public/icon-alt2.png"
+   ],
+   "https://user-uploads.bashcdn.com/agent-generated/03hcyh7t7npahp3kze6q9k5si.png": [
+    "public/icon.png"
+   ],
+   "https://user-uploads.bashcdn.com/agent-generated/03hcyh7t7nwta1cr9l9jd7e32.png": [
+    "public/icon-alt3.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T15:57:01.591Z",
+  "args": {
+   "prompt": "Interior of a cozy, crooked adventurers' hideout tavern at night, painted like a page from an old illustrated storybook fantasy board game. Wide view of the back wall and room, NO people, NO animals, NO characters. Left: a stone fireplace with a crackling fire casting warm candle-gold light. Right: a small leaded-glass window with soft snow falling outside in midnight blue. Crooked wooden shelves holding odd dungeon artifacts: a dented helmet, potion bottles, a stuffed tentacle, scrolls, a lute, a skull wearing a tiny hat, sacks of coins. A worn tapestry, hanging lanterns, candles dripping wax, a slightly lopsided wooden ceiling beam. On the wall between fireplace and window, an EMPTY small dark picture frame. The lower-center floor area is dark warm wood and empty, softly shadowed. Palette: deep evergreen, burgundy, parchment cream, candlelight gold, dusty rose, midnight blue. Style: hand-inked confident linework, gouache and watercolor texture, slightly whimsical exaggerated proportions, warm vignette, strong contrast, readable shapes. Not photorealistic, no 3D render look, no text, no letters, no Christmas decorations.",
+   "model": "gemini-3-pro-image",
+   "size": "1024x768",
+   "n": 2,
+   "filename_prefix": "hat-tavern-wide"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhra53p8m2xbct1tdp9l3b.png",
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhra53pg5qpao2izlb7asi.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhra53p8m2xbct1tdp9l3b.png": [
+    "art-src/tavern-src2.png"
+   ],
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhra53pg5qpao2izlb7asi.png": [
+    "art-src/tavern-src1.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T15:58:10.384Z",
+  "args": {
+   "prompt": "A single fantasy treasure item illustration for a board game card: \"Crown of the Unqualified King\" \u2014 a slightly too-big, dented golden crown with one jewel missing and a paper label tag tied to it, sitting a little crooked. Centered, isolated object on a plain flat warm parchment cream background (#f1e4c6), soft small shadow beneath. Style: hand-inked confident black linework, gouache and watercolor texture, whimsical storybook illustration, slightly exaggerated proportions, palette of candle gold, burgundy, deep evergreen, dusty rose, midnight. No text, no letters on the tag, no border, no frame.",
+   "model": "gemini-3-pro-image",
+   "filename_prefix": "loot-crown"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhri7ikiucpxpdn67tcxil.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhri7ikiucpxpdn67tcxil.png": [
+    "art-src/crown.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T15:58:10.384Z",
+  "args": {
+   "prompt": "A single fantasy treasure item illustration for a board game card: \"The Honest Dagger\" \u2014 an ornate little dagger with a gold hilt shaped like a small sincere face with big innocent eyes, a halo-like glint on the blade. Centered, isolated object on a plain flat warm parchment cream background (#f1e4c6), soft small shadow beneath. Style: hand-inked confident black linework, gouache and watercolor texture, whimsical storybook illustration, slightly exaggerated proportions, palette of candle gold, burgundy, deep evergreen, dusty rose, midnight. No text, no letters, no border, no frame.",
+   "model": "gemini-3-pro-image",
+   "filename_prefix": "loot-dagger"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhri7zw020guh3zkfe3dpa.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhri7zw020guh3zkfe3dpa.png": [
+    "art-src/dagger.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T15:58:10.384Z",
+  "args": {
+   "prompt": "A single fantasy treasure item illustration for a board game card: \"Goblet of Poor Decisions\" \u2014 a jeweled golden goblet overflowing with fizzing purple liquid that bubbles up into small swirly question-mark-shaped wisps of steam. Centered, isolated object on a plain flat warm parchment cream background (#f1e4c6), soft small shadow beneath. Style: hand-inked confident black linework, gouache and watercolor texture, whimsical storybook illustration, palette of candle gold, burgundy, deep evergreen, dusty rose, midnight. No text, no letters, no border, no frame.",
+   "model": "gemini-3-pro-image",
+   "filename_prefix": "loot-goblet"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhri7fzjdpvifk8dlzbzzb.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhri7fzjdpvifk8dlzbzzb.png": [
+    "art-src/goblet.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T15:58:10.384Z",
+  "args": {
+   "prompt": "A single fantasy treasure item illustration for a board game card: \"Boots of Questionable Escape\" \u2014 a pair of worn leather adventurer boots with small feathered wings at the ankles, the two boots pointing in opposite directions as if they disagree, dust puffs at the heels. Centered, isolated object on a plain flat warm parchment cream background (#f1e4c6), soft small shadow beneath. Style: hand-inked confident black linework, gouache and watercolor texture, whimsical storybook illustration, palette of candle gold, burgundy, deep evergreen, dusty rose, midnight. No text, no letters, no border, no frame.",
+   "model": "gemini-3-pro-image",
+   "filename_prefix": "loot-boots"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhri7x03m5gcx8t7nvc395.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhri7x03m5gcx8t7nvc395.png": [
+    "art-src/boots.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T15:58:10.384Z",
+  "args": {
+   "prompt": "A single fantasy treasure item illustration for a board game card: \"An Inexplicably Valuable Rock\" \u2014 a completely ordinary grey lumpy rock resting on a plush burgundy velvet cushion with gold tassels, a few tiny reverent golden sparkles around it. Centered, isolated object on a plain flat warm parchment cream background (#f1e4c6), soft small shadow beneath. Style: hand-inked confident black linework, gouache and watercolor texture, whimsical storybook illustration, palette of candle gold, burgundy, deep evergreen, dusty rose, midnight. No text, no letters, no border, no frame.",
+   "model": "gemini-3-pro-image",
+   "filename_prefix": "loot-rock"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhri7o18nw6yc3hun8zzqd.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhri7o18nw6yc3hun8zzqd.png": [
+    "art-src/rock.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T15:58:10.384Z",
+  "args": {
+   "prompt": "A single fantasy treasure item illustration for a board game card: \"The Last Slice of Dungeon Bread\" \u2014 one thick slice of crusty ancient bread, very slightly mossy at one corner, glowing faintly gold as if sacred, on a small chipped wooden plate. Centered, isolated object on a plain flat warm parchment cream background (#f1e4c6), soft small shadow beneath. Style: hand-inked confident black linework, gouache and watercolor texture, whimsical storybook illustration, palette of candle gold, burgundy, deep evergreen, dusty rose, midnight. No text, no letters, no border, no frame.",
+   "model": "gemini-3-pro-image",
+   "filename_prefix": "loot-bread"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhri7rj5xj999kb9ctth43.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhri7rj5xj999kb9ctth43.png": [
+    "art-src/bread.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T15:58:10.384Z",
+  "args": {
+   "prompt": "A single fantasy treasure item illustration for a board game card: \"The Six-Second Hourglass\" \u2014 a small ornate brass-and-evergreen hourglass with glowing golden sand mid-fall, a faint looping swirl of magic around it. Centered, isolated object on a plain flat warm parchment cream background (#f1e4c6), soft small shadow beneath. Style: hand-inked confident black linework, gouache and watercolor texture, whimsical storybook illustration, palette of candle gold, burgundy, deep evergreen, dusty rose, midnight. No text, no numbers, no letters, no border, no frame.",
+   "model": "gemini-3-pro-image",
+   "filename_prefix": "loot-hourglass"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhri7llr99arfe56f51jap.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhri7llr99arfe56f51jap.png": [
+    "art-src/hourglass.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T15:58:10.384Z",
+  "args": {
+   "prompt": "A single fantasy treasure item illustration for a board game card: \"A Very Small Sword\" \u2014 a magnificent, heroic, legendary-looking jeweled sword with an ornate gold crossguard and a burgundy-wrapped grip, but comically tiny, about the size of a fork, resting next to a normal-size gold coin for scale. Centered, isolated object on a plain flat warm parchment cream background (#f1e4c6), soft small shadow beneath. Style: hand-inked confident black linework, gouache and watercolor texture, whimsical storybook illustration, palette of candle gold, burgundy, deep evergreen, dusty rose, midnight. No text, no letters, no border, no frame.",
+   "model": "gemini-3-pro-image",
+   "filename_prefix": "loot-sword"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhri7u9fj7tekzaze4pjmg.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhri7u9fj7tekzaze4pjmg.png": [
+    "art-src/sword.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:36:00.512Z",
+  "args": {
+   "prompt": "Character portrait in exactly the same painted storybook fantasy style as the reference image (warm candlelit tavern, rich painterly texture, clean expressive anime-influenced animal faces, glowing gold rim light). Subject: the same fox rogue from the reference \u2014 orange fox with white muzzle, deep burgundy-red hooded cloak with gold clasp, dark leather gloves, a small gold earring. Head-and-shoulders bust, facing the viewer at a slight three-quarter angle, centered, filling most of the frame, eyes half-lidded with a sly smug grin. Background: softly blurred warm tavern firelight with bokeh, dark at the edges. No text, no border, no frame, square composition.",
+   "input_references": [
+    "https://3000-03hcy2dskhl7j8nemngioypf1.proxy.onbash.tv/art/title-ref.png"
+   ],
+   "size": "1024x1024",
+   "filename_prefix": "finch-smug-test"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhywa4jhr84olhhr7x810x.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhywa4jhr84olhhr7x810x.png": [
+    "art-src/portraits/finch-smug-test.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:37:22.461Z",
+  "args": {
+   "prompt": "A character portrait that exactly matches the art style of the reference illustration: a polished animated-feature storybook look with clean confident ink outlines, cel-shading with soft painterly texture, simplified expressive cartoon animal faces with big readable eyes and eyebrows, warm golden candlelight rim lighting. Not photorealistic fur. Subject: the same orange fox rogue from the reference (white muzzle and chest, dark ear tips, burgundy-red hooded cloak with gold trim and a round gold clasp, white shirt collar). Head-and-shoulders bust, facing the viewer in slight three-quarter view, head centered in the frame with comfortable space around the ears so it can be cropped into a circle. Expression: neutral and confident, a calm faint smile. Background: soft out-of-focus warm tavern interior with a glowing fireplace, simple and dark toward the edges. No text, no border, square.",
+   "input_references": [
+    "https://3000-03hcy2dskhl7j8nemngioypf1.proxy.onbash.tv/art/ref-a.jpg"
+   ],
+   "size": "1024x1024",
+   "filename_prefix": "finch-neutral"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png": [
+    "art-src/portraits/finch-neutral.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:38:34.255Z",
+  "args": {
+   "prompt": "Character portrait in exactly the same art style, framing, lighting and background treatment as the first reference image (the fox portrait): animated-feature storybook look, clean ink outlines, cel-shading with soft painterly texture, simplified expressive cartoon animal face, warm candlelight rim light, soft blurred tavern fireplace background. Subject: the badger knight from the second reference image \u2014 black and white striped badger face, heavy-lidded tired eyes, wearing a dented round steel kettle helmet, chainmail coif and big steel plate pauldrons over a burgundy tabard. Gentle giant, grumpy but kind. Head-and-shoulders bust, slight three-quarter view, head centered with space around it so it can be cropped into a circle. Expression: neutral, calm and stoic, mouth closed. No text, no border, square.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png",
+    "https://3000-03hcy2dskhl7j8nemngioypf1.proxy.onbash.tv/art/ref-a.jpg"
+   ],
+   "size": "1024x1024",
+   "filename_prefix": "brick-neutral"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzeawc3bnobkwsy0mq71j.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzeawc3bnobkwsy0mq71j.png": [
+    "art-src/portraits/brick-neutral.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:38:34.255Z",
+  "args": {
+   "prompt": "Character portrait in exactly the same art style, framing, lighting and background treatment as the first reference image (the fox portrait): animated-feature storybook look, clean ink outlines, cel-shading with soft painterly texture, simplified expressive cartoon animal face, warm candlelight rim light, soft blurred tavern fireplace background. Subject: the magpie bard from the second reference image \u2014 glossy black magpie with white cheek patch and a short dark beak, wearing a burgundy beret with a long peach-colored feather plume, a gold hoop earring, a gold chain necklace with a coin pendant, a purple-and-burgundy bard doublet with puffy cream sleeves, the neck of a lute visible over one shoulder. Theatrical and vain. Head-and-shoulders bust, slight three-quarter view, head centered with space around it so it can be cropped into a circle. Expression: neutral, eyes open, a pleased little smile. No text, no border, square.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png",
+    "https://3000-03hcy2dskhl7j8nemngioypf1.proxy.onbash.tv/art/ref-b.jpg"
+   ],
+   "size": "1024x1024",
+   "filename_prefix": "mags-neutral"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzeb4dwgk3ohfkdatio66.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzeb4dwgk3ohfkdatio66.png": []
+  }
+ },
+ {
+  "ts": "2026-12-07T16:38:34.255Z",
+  "args": {
+   "prompt": "Character portrait in exactly the same art style, framing, lighting and background treatment as the first reference image (the fox portrait): animated-feature storybook look, clean ink outlines, cel-shading with soft painterly texture, simplified expressive cartoon animal face, warm candlelight rim light, soft blurred tavern fireplace background. Subject: the young mouse wizard from the second reference image \u2014 small pale grey-white mouse with very large round pink ears, round gold wire spectacles, wearing a tall floppy midnight-blue wizard hat covered in gold stars with gold trim and a matching starry midnight-blue robe. Eager, nerdy, a little anxious. Head-and-shoulders bust, slight three-quarter view, head and whole hat inside the frame with space around it so it can be cropped into a circle. Expression: neutral, curious, small mouth. No text, no border, square.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png",
+    "https://3000-03hcy2dskhl7j8nemngioypf1.proxy.onbash.tv/art/ref-b.jpg"
+   ],
+   "size": "1024x1024",
+   "filename_prefix": "pip-neutral"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzeaym5te5miprimpm9up.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzeaym5te5miprimpm9up.png": [
+    "art-src/portraits/pip-neutral.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:38:34.255Z",
+  "args": {
+   "prompt": "Character portrait in exactly the same art style, framing, lighting and background treatment as the reference image (the fox portrait): animated-feature storybook look, clean ink outlines, cel-shading with soft painterly texture, simplified expressive cartoon animal face, warm candlelight rim light, soft blurred tavern fireplace background. Subject: Velvet, an elegant enchantress cat \u2014 sleek dark slate-grey fur with a cream muzzle and chest, bright green eyes, a delicate gold circlet with a dusty-rose gem on her forehead, a strand of pearls, an off-shoulder plum and dusty-rose velvet gown with gold embroidery. Glamorous and charming. Head-and-shoulders bust, slight three-quarter view, head centered with space around the ears so it can be cropped into a circle. Expression: neutral, poised, half-lidded eyes, faint knowing smile. No text, no border, square.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png"
+   ],
+   "size": "1024x1024",
+   "filename_prefix": "velvet-neutral"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzeb9p5439w0184z1y5lf.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzeb9p5439w0184z1y5lf.png": [
+    "art-src/portraits/velvet-neutral.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:39:07.549Z",
+  "args": {
+   "prompt": "Character portrait in exactly the same art style, framing, lighting and background treatment as the reference image (the fox portrait): animated-feature storybook look, clean ink outlines, cel-shading with soft painterly texture, simplified expressive cartoon animal face, warm candlelight rim light, soft blurred tavern fireplace background. Subject: Boom, a cheerful toad alchemist \u2014 round olive-green warty toad with darker green spots and a pale yellow belly, wide grin, no eyebrows (singed off), brass goggles pushed up on his forehead, a little soot on his cheeks, a scorched brown leather apron and a bandolier of small glowing potion vials (purple, green, orange). Chaotic and delighted. Head-and-shoulders bust, slight three-quarter view, head centered with space around it so it can be cropped into a circle. Expression: neutral, content, mouth closed in a wide calm line. No text, no border, square.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png"
+   ],
+   "size": "1024x1024",
+   "filename_prefix": "boom-neutral"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7dkakshyjyff0rqnre.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7dkakshyjyff0rqnre.png": [
+    "art-src/portraits/boom-neutral.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:39:07.549Z",
+  "args": {
+   "prompt": "Character portrait in exactly the same art style, framing, lighting and background treatment as the reference image (the fox portrait): animated-feature storybook look, clean ink outlines, cel-shading with soft painterly texture, simplified expressive cartoon animal face, warm candlelight rim light, soft blurred tavern fireplace background. Subject: Nibbles, a polite rabbit cleric \u2014 soft warm tan rabbit with a cream muzzle, pink nose, two small front teeth, long upright ears, wearing a simple cream-white cleric robe with a deep evergreen stole over the shoulders and a gold sun-disc pendant on a cord. Earnest, rule-following, secretly sharp. Head-and-shoulders bust, slight three-quarter view, the head and full length of both ears inside the frame so it can be cropped into a circle. Expression: neutral, polite and attentive, mouth closed. No text, no border, square.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png"
+   ],
+   "size": "1024x1024",
+   "filename_prefix": "nibbles-neutral"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7fovomgj2w13chny2l.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7fovomgj2w13chny2l.png": [
+    "art-src/portraits/nibbles-neutral.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:39:07.549Z",
+  "args": {
+   "prompt": "Character portrait in exactly the same art style, framing, lighting and background treatment as the reference image (the fox portrait): animated-feature storybook look, clean ink outlines, cel-shading with soft painterly texture, simplified expressive cartoon animal face, warm candlelight rim light, soft blurred tavern fireplace background. Subject: Squeak, a fussy rat quartermaster \u2014 grey rat with pink ears and long whiskers, narrow beady eyes, wearing a dark brown felt hat with a small evergreen feather, a quill pen tucked behind one ear, a brown leather jerkin with lots of little buckled pouches and a rolled contract scroll tucked in the strap. Bookkeeper energy, suspicious. Head-and-shoulders bust, slight three-quarter view, head and hat centered with space around it so it can be cropped into a circle. Expression: neutral, appraising, mouth closed. No text, no border, square.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png"
+   ],
+   "size": "1024x1024",
+   "filename_prefix": "squeak-neutral"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7blbynm3fjr7gcaewj.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7blbynm3fjr7gcaewj.png": [
+    "art-src/portraits/squeak-neutral.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:40:15.022Z",
+  "args": {
+   "prompt": "Character portrait in exactly the same art style, square framing, lighting and full-bleed background as the first reference image (the fox portrait): animated-feature storybook look, clean ink outlines, cel-shading with soft painterly texture, simplified expressive cartoon animal face, warm candlelight rim light, and the same soft out-of-focus tavern fireplace background filling the entire square edge to edge. Subject: the magpie bard from the second reference image \u2014 glossy black magpie with white cheek patch and a short dark beak, burgundy beret with a long peach feather plume, gold hoop earring, gold chain necklace with a coin pendant, purple-and-burgundy bard doublet with puffy cream sleeves, lute neck visible over one shoulder. Head-and-shoulders bust, slight three-quarter view, centered. Expression: neutral, eyes open, a pleased little smile. Absolutely no white background, no circle, no vignette shape, no text, no border.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png",
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzeb4dwgk3ohfkdatio66.png"
+   ],
+   "size": "1024x1024",
+   "filename_prefix": "mags-neutral-2"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzq3yi2l3ny3cs2ddqvlo.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzq3yi2l3ny3cs2ddqvlo.png": [
+    "art-src/portraits/mags-neutral.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:40:53.241Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, art style, framing, pose, lighting and background identical. Change only the facial expression: utterly shocked and betrayed \u2014 eyes wide open with small pupils, eyebrows shot up high, ears flattened back, mouth wide open in a gasp.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png"
+   ],
+   "filename_prefix": "finch-shocked"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzul8wqncyfnzhygzh4y9.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzul8wqncyfnzhygzh4y9.png": [
+    "art-src/portraits/finch-shocked.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:41:35.105Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, art style, framing, pose, lighting and background identical. Change only the facial expression: smug and scheming \u2014 half-lidded eyes, one eyebrow raised, a wide sly toothy grin, like someone who just got away with it.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png"
+   ],
+   "filename_prefix": "finch-smug"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzzi1e0nua1e8aia0it92.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzzi1e0nua1e8aia0it92.png": [
+    "art-src/portraits/finch-smug.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:41:35.105Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, art style, framing, pose, lighting and background identical. Change only the facial expression: furious \u2014 eyebrows sharply angled down, eyes narrowed in a glare, teeth bared in a snarl, ears pinned back, cartoonishly angry.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png"
+   ],
+   "filename_prefix": "finch-angry"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzzi3tmqaw1v46ahniqkf.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzzi3tmqaw1v46ahniqkf.png": [
+    "art-src/portraits/finch-angry.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:41:35.105Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, helmet, art style, framing, pose, lighting and background identical. Change only the facial expression: smug and pleased with himself \u2014 half-lidded eyes, one eyebrow raised, a wide sly grin.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzeawc3bnobkwsy0mq71j.png"
+   ],
+   "filename_prefix": "brick-smug"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzzi6k0ueou6xgbzv53ov.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzzi6k0ueou6xgbzv53ov.png": [
+    "art-src/portraits/brick-smug.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:41:35.105Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, helmet, art style, framing, pose, lighting and background identical. Change only the facial expression: utterly shocked and betrayed \u2014 eyes wide open with small pupils, eyebrows shot up high, mouth wide open in a gasp.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzeawc3bnobkwsy0mq71j.png"
+   ],
+   "filename_prefix": "brick-shocked"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzzhy75mvu6wmc5xk8a47.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdhzzhy75mvu6wmc5xk8a47.png": [
+    "art-src/portraits/brick-shocked.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:42:06.100Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, helmet, art style, framing, pose, lighting and background identical. Change only the facial expression: furious \u2014 eyebrows sharply angled down, eyes narrowed in a glare, teeth bared in a snarl, cartoonishly angry.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzeawc3bnobkwsy0mq71j.png"
+   ],
+   "filename_prefix": "brick-angry"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi034sy1pbj84mp1dfni7b.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi034sy1pbj84mp1dfni7b.png": [
+    "art-src/portraits/brick-angry.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:42:06.100Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, beret, art style, framing, pose, lighting and background identical. Change only the facial expression: smug and scheming \u2014 half-lidded eyes, one eyebrow raised, beak curled in a sly self-satisfied smirk, like someone who just pocketed something.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzq3yi2l3ny3cs2ddqvlo.png"
+   ],
+   "filename_prefix": "mags-smug"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi034ou8vh4run6urvk0wt.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi034ou8vh4run6urvk0wt.png": [
+    "art-src/portraits/mags-smug.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:42:06.100Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, beret, art style, framing, pose, lighting and background identical. Change only the facial expression: utterly shocked and betrayed \u2014 eyes wide open with small pupils, feathers on the head ruffled up, beak wide open in a gasp.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzq3yi2l3ny3cs2ddqvlo.png"
+   ],
+   "filename_prefix": "mags-shocked"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi034qta70c7kfoim1falq.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi034qta70c7kfoim1falq.png": [
+    "art-src/portraits/mags-shocked.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:42:06.100Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, beret, art style, framing, pose, lighting and background identical. Change only the facial expression: furious \u2014 brows sharply angled down, eyes narrowed in a glare, beak open in an angry squawk, head feathers bristling, cartoonishly angry.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzq3yi2l3ny3cs2ddqvlo.png"
+   ],
+   "filename_prefix": "mags-angry"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi034x72smi2e52fvf4463.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi034x72smi2e52fvf4463.png": [
+    "art-src/portraits/mags-angry.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:42:35.888Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, wizard hat, glasses, art style, framing, pose, lighting and background identical. Change only the facial expression: smug and scheming \u2014 half-lidded eyes behind the glasses, one eyebrow raised, a sly self-satisfied grin.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzeaym5te5miprimpm9up.png"
+   ],
+   "filename_prefix": "pip-smug"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi06mid4cbwf1kpncftzlq.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi06mid4cbwf1kpncftzlq.png": [
+    "art-src/portraits/pip-smug.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:42:35.888Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, wizard hat, glasses, art style, framing, pose, lighting and background identical. Change only the facial expression: utterly shocked and betrayed \u2014 eyes huge behind the glasses with tiny pupils, eyebrows shot up, ears perked straight out, mouth wide open in a gasp.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzeaym5te5miprimpm9up.png"
+   ],
+   "filename_prefix": "pip-shocked"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi06nnj18q8k0h29r7upsb.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi06nnj18q8k0h29r7upsb.png": [
+    "art-src/portraits/pip-shocked.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:42:35.888Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, wizard hat, glasses, art style, framing, pose, lighting and background identical. Change only the facial expression: furious \u2014 eyebrows sharply angled down, eyes narrowed in a glare behind the glasses, teeth gritted, cheeks puffed, cartoonishly angry.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzeaym5te5miprimpm9up.png"
+   ],
+   "filename_prefix": "pip-angry"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi06mfbzt5caxihmoimg5g.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi06mfbzt5caxihmoimg5g.png": [
+    "art-src/portraits/pip-angry.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:42:35.888Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, circlet, art style, framing, pose, lighting and background identical. Change only the facial expression: smug and scheming \u2014 half-lidded green eyes, one eyebrow raised, a wide sly cat grin, like she just got away with it.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzeb9p5439w0184z1y5lf.png"
+   ],
+   "filename_prefix": "velvet-smug"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi06nl3k5cg1ekef3ygdds.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi06nl3k5cg1ekef3ygdds.png": [
+    "art-src/portraits/velvet-smug.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:43:54.742Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, circlet, art style, framing, pose, lighting and background identical. Change only the facial expression: utterly shocked and betrayed \u2014 green eyes wide open with tiny pupils, eyebrows shot up, ears flattened back, mouth wide open in a gasp.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzeb9p5439w0184z1y5lf.png"
+   ],
+   "filename_prefix": "velvet-shocked"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0fv997a30rj5gd9kj74p.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0fv997a30rj5gd9kj74p.png": [
+    "art-src/portraits/velvet-shocked.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:43:54.742Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, circlet, art style, framing, pose, lighting and background identical. Change only the facial expression: furious \u2014 eyebrows sharply angled down, eyes narrowed to slits, fangs bared in a hiss, ears pinned back, cartoonishly angry.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzeb9p5439w0184z1y5lf.png"
+   ],
+   "filename_prefix": "velvet-angry"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0fv4uodf083molzq2klm.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0fv4uodf083molzq2klm.png": [
+    "art-src/portraits/velvet-angry.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:43:54.742Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, goggles, art style, framing, pose, lighting and background identical. Change only the facial expression: smug and scheming \u2014 half-lidded eyes, a huge sly wide toad grin, like he just got away with it.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7dkakshyjyff0rqnre.png"
+   ],
+   "filename_prefix": "boom-smug"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0fve49j6afysy0445pel.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0fve49j6afysy0445pel.png": [
+    "art-src/portraits/boom-smug.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:43:54.742Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, goggles, art style, framing, pose, lighting and background identical. Change only the facial expression: utterly shocked and betrayed \u2014 bulging eyes wide open with tiny pupils, mouth wide open in a gasp, throat puffed.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7dkakshyjyff0rqnre.png"
+   ],
+   "filename_prefix": "boom-shocked"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0fv6tmlcodi8whbnpyqv.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0fv6tmlcodi8whbnpyqv.png": [
+    "art-src/portraits/boom-shocked.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:44:27.178Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, goggles, art style, framing, pose, lighting and background identical. Change only the facial expression: furious \u2014 heavy angry brow ridges angled down, eyes narrowed in a glare, wide mouth in a gritted-teeth grimace, cartoonishly angry.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7dkakshyjyff0rqnre.png"
+   ],
+   "filename_prefix": "boom-angry"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0jo26dbh7hj30dhqrk8p.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0jo26dbh7hj30dhqrk8p.png": [
+    "art-src/portraits/boom-angry.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:44:27.178Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, art style, framing, pose, lighting and background identical. Change only the facial expression: smug and scheming \u2014 half-lidded eyes, one eyebrow raised, a sly self-satisfied buck-toothed grin, like she just got away with it.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7fovomgj2w13chny2l.png"
+   ],
+   "filename_prefix": "nibbles-smug"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0jo4m06ds737u1zyhp0p.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0jo4m06ds737u1zyhp0p.png": [
+    "art-src/portraits/nibbles-smug.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:44:27.178Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, art style, framing, pose, lighting and background identical. Change only the facial expression: utterly shocked and betrayed \u2014 eyes wide open with tiny pupils, eyebrows shot up, long ears straight up and stiff, mouth wide open in a gasp showing the two front teeth.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7fovomgj2w13chny2l.png"
+   ],
+   "filename_prefix": "nibbles-shocked"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0jo719euy8u8mtay6s7m.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0jo719euy8u8mtay6s7m.png": [
+    "art-src/portraits/nibbles-shocked.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:44:27.178Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, art style, framing, pose, lighting and background identical. Change only the facial expression: furious \u2014 eyebrows sharply angled down, eyes narrowed in a glare, nose scrunched, teeth gritted, ears angled back, cartoonishly angry.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7fovomgj2w13chny2l.png"
+   ],
+   "filename_prefix": "nibbles-angry"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0jnzlhp116cj3qnynch2.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0jnzlhp116cj3qnynch2.png": [
+    "art-src/portraits/nibbles-angry.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:44:56.725Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, hat, art style, framing, pose, lighting and background identical. Change only the facial expression: smug and scheming \u2014 half-lidded beady eyes, one eyebrow raised, a sly toothy grin, like he just found a loophole in the contract.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7blbynm3fjr7gcaewj.png"
+   ],
+   "filename_prefix": "squeak-smug"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0n4qdsfdz14xv33gqqq6.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0n4qdsfdz14xv33gqqq6.png": [
+    "art-src/portraits/squeak-smug.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:44:56.725Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, hat, art style, framing, pose, lighting and background identical. Change only the facial expression: utterly shocked and betrayed \u2014 eyes wide open with tiny pupils, eyebrows shot up, whiskers sticking straight out, mouth wide open in a gasp.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7blbynm3fjr7gcaewj.png"
+   ],
+   "filename_prefix": "squeak-shocked"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0n4ok5rc9h45jnxiqqxk.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0n4ok5rc9h45jnxiqqxk.png": [
+    "art-src/portraits/squeak-shocked.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T16:44:56.725Z",
+  "args": {
+   "prompt": "Keep this exact character, outfit, hat, art style, framing, pose, lighting and background identical. Change only the facial expression: furious \u2014 eyebrows sharply angled down, eyes narrowed in a glare, teeth bared in a snarl, ears pinned back, cartoonishly angry.",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7blbynm3fjr7gcaewj.png"
+   ],
+   "filename_prefix": "squeak-angry"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0n4m4sh646vwapptufs9.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdi0n4m4sh646vwapptufs9.png": [
+    "art-src/portraits/squeak-angry.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T18:26:35.045Z",
+  "args": {
+   "prompt": "A loot item illustration in exactly the same style as the reference: hand-drawn ink outlines with watercolor and colored pencil shading on a plain warm parchment background, centered single object with a soft brown ground shadow. The object: a single enchanted crimson rose growing out of a small cracked stone with a tiny brass ring around its stem, its petals faintly glowing with a warm golden inner light, a few tiny floating golden motes and one fallen petal. Storybook fantasy treasure, no text, no border, nothing else in the scene.",
+   "input_references": [
+    "https://3000-03hcy2dskhl7j8nemngioypf1.proxy.onbash.tv/loot/goblet.webp",
+    "https://3000-03hcy2dskhl7j8nemngioypf1.proxy.onbash.tv/loot/crown.webp"
+   ],
+   "n": 2,
+   "filename_prefix": "everbloom"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdikhwalgae1i6elugngtk7.png",
+   "https://user-uploads.bashcdn.com/agent-generated/03hdikhwalhh7pvaxznmbna04.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdikhwalgae1i6elugngtk7.png": [
+    "art-src/rose-a.png"
+   ],
+   "https://user-uploads.bashcdn.com/agent-generated/03hdikhwalhh7pvaxznmbna04.png": [
+    "art-src/rose-b.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T23:20:05.721Z",
+  "args": {
+   "prompt": "A die-cut sticker-style game emblem for a storybook fantasy board game, hand-drawn ink outlines with watercolor and colored pencil shading matching the reference loot art. The emblem: a sturdy evergreen-green heraldic shield with a warm gold rim, two small paws clasped together in friendship on the shield, and a curling parchment ribbon banner across the bottom of the shield bearing the single word \"HELP\" in bold hand-lettered serif capitals, dark brown ink. Centered, the whole emblem fills about 80% of the frame, on a pure flat white background with no shadow, no other objects, no extra text.",
+   "model": "gemini-3-pro-image",
+   "input_references": [
+    "https://3000-03hcy2dskhl7j8nemngioypf1.proxy.onbash.tv/loot/crown.webp"
+   ],
+   "size": "1024x1024",
+   "filename_prefix": "emblem-help"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdk5tzvxfftaho9yb8ydrde.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdk5tzvxfftaho9yb8ydrde.png": [
+    "art-src/emblems/help.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T23:20:54.219Z",
+  "args": {
+   "prompt": "Same die-cut sticker emblem style as the reference image: identical ink-and-watercolor rendering, same thick white die-cut outline, same parchment ribbon banner and lettering style. This emblem: a deep burgundy heraldic shield with a gold rim, showing a sneaky gloved paw snatching a small leather coin purse with a few gold coins spilling out, and the parchment ribbon banner across the bottom bearing the single word \"STEAL\" in the same bold hand-lettered serif capitals, dark brown ink. Centered, same size and framing as the reference, pure flat white background, no other text.",
+   "model": "gemini-3-pro-image",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdk5tzvxfftaho9yb8ydrde.png"
+   ],
+   "size": "1024x1024",
+   "filename_prefix": "emblem-steal"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdk5zomr8r7jdcqv7uwgozy.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdk5zomr8r7jdcqv7uwgozy.png": [
+    "art-src/emblems/steal.png"
+   ]
+  }
+ },
+ {
+  "ts": "2026-12-07T23:20:54.219Z",
+  "args": {
+   "prompt": "Same die-cut sticker emblem style as the reference image: identical ink-and-watercolor rendering, same thick white die-cut outline, same parchment ribbon banner and lettering style. This emblem: a midnight-blue heraldic shield with a gold rim, showing a sturdy iron-banded treasure chest with a big brass padlock on the front, and the parchment ribbon banner across the bottom bearing the single word \"GUARD\" in the same bold hand-lettered serif capitals, dark brown ink. Centered, same size and framing as the reference, pure flat white background, no other text.",
+   "model": "gemini-3-pro-image",
+   "input_references": [
+    "https://user-uploads.bashcdn.com/agent-generated/03hdk5tzvxfftaho9yb8ydrde.png"
+   ],
+   "size": "1024x1024",
+   "filename_prefix": "emblem-guard"
+  },
+  "error": false,
+  "urls": [
+   "https://user-uploads.bashcdn.com/agent-generated/03hdk5zojf14yj27y16jcrc6i.png"
+  ],
+  "note": null,
+  "local_matches": {
+   "https://user-uploads.bashcdn.com/agent-generated/03hdk5zojf14yj27y16jcrc6i.png": [
+    "art-src/emblems/guard.png"
+   ]
+  }
+ }
+]

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#120d0a">
+<title>Honor Among Thieves</title>
+<meta name="description" content="The dungeon was the easy part. Now split the loot with your friends: make pacts, break them, and pocket their share. A quick party game for four.">
+<meta property="og:title" content="Honor Among Thieves">
+<meta property="og:description" content="The dungeon was the easy part. Now split the loot with your friends.">
+<meta property="og:image" content="thumbnail.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="fonts.css">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="preload" as="image" href="art/title.webp" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+<script src="https://bash.tv/bash/v1.js"></script>
+</head>
+<body>
+<div id="boot" class="boot" data-state="loading">
+  <div class="bart"><img id="bootimg" src="art/title.webp" alt="" fetchpriority="high" decoding="async"></div>
+  <div class="bglow"></div>
+  <div class="bembers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="bshade"></div>
+  <div class="btitle">
+    <div class="bkick">A game of loot &amp; lies for four</div>
+    <h1>Honor<span>among</span>Thieves</h1>
+    <div class="btag">The dungeon was the easy part.</div>
+  </div>
+  <div class="bfoot">
+    <div class="bload" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="btrack"><div class="bfill" id="bfill"></div></div><div class="btip" id="btip">Counting the coins&hellip;</div></div>
+    <button class="bstart" id="bstart" type="button"><span class="bcta" id="bcta">Tap to begin</span><span class="bsnd">Best with sound on</span></button>
+  </div>
+</div>
+<div id="app" aria-live="polite"></div>
+<div id="toast" role="status"></div>
+<script src="shared/engine.js"></script>
+<script src="shared/story.js"></script>
+<script src="sha256.js"></script>
+<script src="art.js"></script>
+<script src="sound.js"></script>
+<script src="paper.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

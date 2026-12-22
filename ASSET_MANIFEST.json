@@ -1,0 +1,3569 @@
+{
+  "schema": "hat-universe/assets@1",
+  "generated": "2026-12-22",
+  "base": "Paths are relative to this file. live_path is relative to the running game.",
+  "count": 187,
+  "excluded": "Player records, room data, the developer key and friends' feedback screenshots were left out on purpose.",
+  "sound_effects": "All effects are synthesized in source/public/sound.js; no audio files exist for them.",
+  "vector_note": "Four legacy treasure SVGs had duplicate attributes removed so they open outside the game.",
+  "assets": [
+    {
+      "id": "asset.licenses-ofl-alegreya-txt",
+      "path": "assets/licenses/OFL-alegreya.txt",
+      "format": "txt",
+      "bytes": 4395,
+      "sha256": "f6f60d5d4cf4f4b1fc4e41353c897a2f5a16e6396c0cd8fa8bdfd2f4586a9a68",
+      "project_paths": [],
+      "license": "Licence text",
+      "provenance": "google/fonts repository",
+      "characters": [],
+      "items": [],
+      "purpose": "Licence",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.licenses-ofl-caveat-txt",
+      "path": "assets/licenses/OFL-caveat.txt",
+      "format": "txt",
+      "bytes": 4385,
+      "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b",
+      "project_paths": [],
+      "license": "Licence text",
+      "provenance": "google/fonts repository",
+      "characters": [],
+      "items": [],
+      "purpose": "Licence",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.licenses-ofl-imfellenglish-txt",
+      "path": "assets/licenses/OFL-imfellenglish.txt",
+      "format": "txt",
+      "bytes": 4452,
+      "sha256": "2a3ca501fc4d5efcad9798531e3e06962b1e20c60e464f6cbd6c17630112c773",
+      "project_paths": [],
+      "license": "Licence text",
+      "provenance": "google/fonts repository",
+      "characters": [],
+      "items": [],
+      "purpose": "Licence",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.licenses-ofl-imfellenglishsc-txt",
+      "path": "assets/licenses/OFL-imfellenglishsc.txt",
+      "format": "txt",
+      "bytes": 4452,
+      "sha256": "2a3ca501fc4d5efcad9798531e3e06962b1e20c60e464f6cbd6c17630112c773",
+      "project_paths": [],
+      "license": "Licence text",
+      "provenance": "google/fonts repository",
+      "characters": [],
+      "items": [],
+      "purpose": "Licence",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.licenses-ofl-unifrakturmaguntia-txt",
+      "path": "assets/licenses/OFL-unifrakturmaguntia.txt",
+      "format": "txt",
+      "bytes": 4511,
+      "sha256": "96199bf9ff12dd471a66911dee95440737b437e7f5a6fd30e9e950c16d66e8df",
+      "project_paths": [],
+      "license": "Licence text",
+      "provenance": "google/fonts repository",
+      "characters": [],
+      "items": [],
+      "purpose": "Licence",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-icon-png",
+      "path": "assets/masters/icon.png",
+      "format": "png",
+      "bytes": 1496960,
+      "sha256": "b91a7ea82ed1b6408495b77a6e1829348b4e1d771e3bb49d305e1e3f9e6e0851",
+      "project_paths": [
+        "public/icon.png"
+      ],
+      "dimensions": "1024x1024",
+      "live_path": "/icon.png",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#0",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hcyh7t7npahp3kze6q9k5si.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [],
+      "items": [],
+      "purpose": "App icon (paw-shake over a coin)",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-itch-cover-png",
+      "path": "assets/masters/itch-cover.png",
+      "format": "png",
+      "bytes": 1711698,
+      "sha256": "751e5706517cd51f4737cd4847227dbdea4706ac9b34bf4b32bcf3a5d653d36e",
+      "project_paths": [],
+      "dimensions": "1260x1000",
+      "license": "Derived from the title art, whose origin is UNVERIFIED, plus project type",
+      "provenance": "Composed for this project",
+      "characters": [],
+      "items": [],
+      "purpose": "itch.io cover",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-thumbnail-png",
+      "path": "assets/masters/thumbnail.png",
+      "format": "png",
+      "bytes": 1599839,
+      "sha256": "898c2ef1f024a7273c7868cf631cf1b129e02954a2f43696e282b5149594c677",
+      "project_paths": [
+        "public/thumbnail.png"
+      ],
+      "dimensions": "1280x720",
+      "live_path": "/thumbnail.png",
+      "license": "Derived from the title art, whose origin is UNVERIFIED, plus project type",
+      "provenance": "Composed for this project",
+      "characters": [],
+      "items": [],
+      "purpose": "Link preview card",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-alternates-finch-smug-test-png",
+      "path": "assets/masters/alternates/finch-smug-test.png",
+      "format": "png",
+      "bytes": 2292842,
+      "sha256": "91c0195978ffecda8bff802a120f558e2321ae57a027244e1213b4e573e4bd3e",
+      "project_paths": [
+        "art-src/portraits/finch-smug-test.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#10",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhywa4jhr84olhhr7x810x.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "purpose": "Unused alternate",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-alternates-icon-alt2-png",
+      "path": "assets/masters/alternates/icon-alt2.png",
+      "format": "png",
+      "bytes": 1664378,
+      "sha256": "3509127856834330f2fce7a0c73e45afb6883c454c6c559d76e52854081a4ed1",
+      "project_paths": [
+        "public/icon-alt2.png"
+      ],
+      "dimensions": "1024x1024",
+      "live_path": "/icon-alt2.png",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#0",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hcyh7t7nmx5qayc20wiad8f.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [],
+      "items": [],
+      "purpose": "Unused alternate",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-alternates-icon-alt3-png",
+      "path": "assets/masters/alternates/icon-alt3.png",
+      "format": "png",
+      "bytes": 1695161,
+      "sha256": "5d5043d73526339a58793196bca397a5acd69ef7b6435a5b23e6aaaebb8973f1",
+      "project_paths": [
+        "public/icon-alt3.png"
+      ],
+      "dimensions": "1024x1024",
+      "live_path": "/icon-alt3.png",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#0",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hcyh7t7nwta1cr9l9jd7e32.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [],
+      "items": [],
+      "purpose": "Unused alternate",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-alternates-mags-neutral-first-attempt-png",
+      "path": "assets/masters/alternates/mags-neutral-first-attempt.png",
+      "format": "png",
+      "bytes": 1656258,
+      "sha256": "32a82b25ddd5bfb41e61cb1c6836473a206e4139e6e0434d603f64cc10e21d30",
+      "project_paths": [],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#13",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzeb4dwgk3ohfkdatio66.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "purpose": "Unused alternate",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-alternates-rose-b-png",
+      "path": "assets/masters/alternates/rose-b.png",
+      "format": "png",
+      "bytes": 863760,
+      "sha256": "5ce6b5d5eb55d7b0b4e152879ae80b84826e1d175f915683c45c6e03ac34a215",
+      "project_paths": [
+        "art-src/rose-b.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#44",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdikhwalhh7pvaxznmbna04.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [],
+      "items": [],
+      "purpose": "Unused alternate",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-emblems-guard-png",
+      "path": "assets/masters/emblems/guard.png",
+      "format": "png",
+      "bytes": 1119696,
+      "sha256": "a8ee9e83ebd2def8f7e35a307eb5c7a64c94636d76a2bd96c8c2c6d875a2e333",
+      "project_paths": [
+        "art-src/emblems/guard.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#47",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdk5zojf14yj27y16jcrc6i.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [],
+      "items": [],
+      "purpose": "Action emblem: guard",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-emblems-help-png",
+      "path": "assets/masters/emblems/help.png",
+      "format": "png",
+      "bytes": 1094894,
+      "sha256": "7bf552de2bd794d5ec8757b997040a65a2fcea3a5ff8f82e2c5a42b2df69bfd5",
+      "project_paths": [
+        "art-src/emblems/help.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#45",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdk5tzvxfftaho9yb8ydrde.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [],
+      "items": [],
+      "purpose": "Action emblem: help",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-emblems-steal-png",
+      "path": "assets/masters/emblems/steal.png",
+      "format": "png",
+      "bytes": 1095767,
+      "sha256": "6ebd99463c2148f50770233c72368fdb30a359410e0077c8133757de06eebb16",
+      "project_paths": [
+        "art-src/emblems/steal.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#46",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdk5zomr8r7jdcqv7uwgozy.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [],
+      "items": [],
+      "purpose": "Action emblem: steal",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-environments-tavern-1-png",
+      "path": "assets/masters/environments/tavern-1.png",
+      "format": "png",
+      "bytes": 2120428,
+      "sha256": "d45d8bff919c6da85f1f5364f76f47dc17ba6ac9da28e1eafb0c3d9df52462e6",
+      "project_paths": [
+        "art-src/tavern-src1.png"
+      ],
+      "dimensions": "1024x768",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#1",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhra53pg5qpao2izlb7asi.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon (inferred)"
+      ],
+      "purpose": "Scene background",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-environments-tavern-2-png",
+      "path": "assets/masters/environments/tavern-2.png",
+      "format": "png",
+      "bytes": 2038228,
+      "sha256": "bd4e2d22d5ff2711da586d038da357f5f7c02788cdb1eef8ef62a312fa5f12af",
+      "project_paths": [
+        "art-src/tavern-src2.png"
+      ],
+      "dimensions": "1024x768",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#1",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhra53p8m2xbct1tdp9l3b.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon (inferred)"
+      ],
+      "purpose": "Scene background",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-environments-title-png",
+      "path": "assets/masters/environments/title.png",
+      "format": "png",
+      "bytes": 3031163,
+      "sha256": "348354aeb32c7f838d1cc120218343db486b17ffa148c5f8b0b36400158fe6c1",
+      "project_paths": [
+        "art-src/title-src.png"
+      ],
+      "dimensions": "1672x941",
+      "license": "UNVERIFIED",
+      "provenance": "Uploaded by the owner on 2026-12-07 as image.png. How it was made is not recorded. Web files are conversions.",
+      "characters": [
+        "char.finch",
+        "char.brick",
+        "char.mags",
+        "char.pip"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon (inferred)"
+      ],
+      "purpose": "Scene background",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-boom-angry-png",
+      "path": "assets/masters/portraits/boom-angry.png",
+      "format": "png",
+      "bytes": 2101222,
+      "sha256": "50dcba3e4565ffec76735bb4997997dc53c3ef1ab5b23d234ecb60d11f0487e3",
+      "project_paths": [
+        "art-src/portraits/boom-angry.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#37",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0jo26dbh7hj30dhqrk8p.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-boom-neutral-png",
+      "path": "assets/masters/portraits/boom-neutral.png",
+      "format": "png",
+      "bytes": 2009589,
+      "sha256": "f6e72ed84fc04fd48c8c19dfefdcd12583f5950973d65153a5215f1954579ff8",
+      "project_paths": [
+        "art-src/portraits/boom-neutral.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#16",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7dkakshyjyff0rqnre.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-boom-shocked-png",
+      "path": "assets/masters/portraits/boom-shocked.png",
+      "format": "png",
+      "bytes": 2088186,
+      "sha256": "0ce500c66d99ec39c105701a7a6405ab5d1fd64c51bad9f9587025c9524e20db",
+      "project_paths": [
+        "art-src/portraits/boom-shocked.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#36",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0fv6tmlcodi8whbnpyqv.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-boom-smug-png",
+      "path": "assets/masters/portraits/boom-smug.png",
+      "format": "png",
+      "bytes": 2076074,
+      "sha256": "3632bd8b24315d282016ac3ce6b1498d71549e1b1a9ac7467817b5f2fde780b8",
+      "project_paths": [
+        "art-src/portraits/boom-smug.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#35",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0fve49j6afysy0445pel.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-brick-angry-png",
+      "path": "assets/masters/portraits/brick-angry.png",
+      "format": "png",
+      "bytes": 2095340,
+      "sha256": "351d5fc0e3bddae06baa28318ca4643bf41ba3e6d045a8aa3eb7142b9fd87b72",
+      "project_paths": [
+        "art-src/portraits/brick-angry.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#25",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi034sy1pbj84mp1dfni7b.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-brick-neutral-png",
+      "path": "assets/masters/portraits/brick-neutral.png",
+      "format": "png",
+      "bytes": 2052678,
+      "sha256": "11ac00a09a33f648729e35c6a6589c017bc41d7e8dee45d6ca1120c616c2462f",
+      "project_paths": [
+        "art-src/portraits/brick-neutral.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#12",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzeawc3bnobkwsy0mq71j.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-brick-shocked-png",
+      "path": "assets/masters/portraits/brick-shocked.png",
+      "format": "png",
+      "bytes": 2079115,
+      "sha256": "3a65fb953b2fade639b1afa0ca4910014b489b1e829d8a9e0ed20c56b6eb8d24",
+      "project_paths": [
+        "art-src/portraits/brick-shocked.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#24",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzzhy75mvu6wmc5xk8a47.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-brick-smug-png",
+      "path": "assets/masters/portraits/brick-smug.png",
+      "format": "png",
+      "bytes": 2079014,
+      "sha256": "d79428cd6ca2fd57f40f52e49d91f49a04e9e75b2b620080faad3feb199cfeff",
+      "project_paths": [
+        "art-src/portraits/brick-smug.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#23",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzzi6k0ueou6xgbzv53ov.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-finch-angry-png",
+      "path": "assets/masters/portraits/finch-angry.png",
+      "format": "png",
+      "bytes": 1943490,
+      "sha256": "ea78bf683be6f19e5732c2e1ff9abe6b4e69b5d4e6d01ad86b53ea8a9119140d",
+      "project_paths": [
+        "art-src/portraits/finch-angry.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#22",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzzi3tmqaw1v46ahniqkf.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-finch-neutral-png",
+      "path": "assets/masters/portraits/finch-neutral.png",
+      "format": "png",
+      "bytes": 1859664,
+      "sha256": "f8bb13730ec93066792f29c5cb9bdec90355574c7849294745960802f9b94567",
+      "project_paths": [
+        "art-src/portraits/finch-neutral.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#11",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-finch-shocked-png",
+      "path": "assets/masters/portraits/finch-shocked.png",
+      "format": "png",
+      "bytes": 1901419,
+      "sha256": "dc99cf0a204461e47ccd7a1f843bbcca2353d35b8d0fccaa6928c0733e925d24",
+      "project_paths": [
+        "art-src/portraits/finch-shocked.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#20",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzul8wqncyfnzhygzh4y9.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-finch-smug-png",
+      "path": "assets/masters/portraits/finch-smug.png",
+      "format": "png",
+      "bytes": 1944728,
+      "sha256": "07536991ebd669db160a81366f46ac1265d0a0557d59ea4e296585e6557e9ffd",
+      "project_paths": [
+        "art-src/portraits/finch-smug.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#21",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzzi1e0nua1e8aia0it92.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-mags-angry-png",
+      "path": "assets/masters/portraits/mags-angry.png",
+      "format": "png",
+      "bytes": 1855093,
+      "sha256": "f8889d15a17cc0103443a8b962e24cd178408cca8ef67160501609423e76bb8a",
+      "project_paths": [
+        "art-src/portraits/mags-angry.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#28",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi034x72smi2e52fvf4463.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-mags-neutral-png",
+      "path": "assets/masters/portraits/mags-neutral.png",
+      "format": "png",
+      "bytes": 1761589,
+      "sha256": "7b1e37591e8477cfc6bb653d6711076e5b0886584344c0f8367305337705de8c",
+      "project_paths": [
+        "art-src/portraits/mags-neutral.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#19",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzq3yi2l3ny3cs2ddqvlo.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-mags-shocked-png",
+      "path": "assets/masters/portraits/mags-shocked.png",
+      "format": "png",
+      "bytes": 1880412,
+      "sha256": "2dcd18ffe9e3314963ade24ee8ad88ce51c9bd22409f21b60c9f2d6d2c99f085",
+      "project_paths": [
+        "art-src/portraits/mags-shocked.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#27",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi034qta70c7kfoim1falq.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-mags-smug-png",
+      "path": "assets/masters/portraits/mags-smug.png",
+      "format": "png",
+      "bytes": 1837623,
+      "sha256": "e90e28993d3a8b44e07d3a47a5b7d32dd64dfd69c100385f146529d5a39a7465",
+      "project_paths": [
+        "art-src/portraits/mags-smug.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#26",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi034ou8vh4run6urvk0wt.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-nibbles-angry-png",
+      "path": "assets/masters/portraits/nibbles-angry.png",
+      "format": "png",
+      "bytes": 1897209,
+      "sha256": "fb9b5cf29e2bee178214b370b089de36797a7564cab46655103127dba179a5b8",
+      "project_paths": [
+        "art-src/portraits/nibbles-angry.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#40",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0jnzlhp116cj3qnynch2.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.nibbles"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-nibbles-neutral-png",
+      "path": "assets/masters/portraits/nibbles-neutral.png",
+      "format": "png",
+      "bytes": 1856221,
+      "sha256": "7d51fce53a973cedd94e3dd0d7b059f307b068072f943df020d3e3c9546d98ff",
+      "project_paths": [
+        "art-src/portraits/nibbles-neutral.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#17",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7fovomgj2w13chny2l.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.nibbles"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-nibbles-shocked-png",
+      "path": "assets/masters/portraits/nibbles-shocked.png",
+      "format": "png",
+      "bytes": 1936819,
+      "sha256": "c84cd82d9a58bd28a62893c3d8d14151bf9ade7b296ed04e53cd6eb1578848a4",
+      "project_paths": [
+        "art-src/portraits/nibbles-shocked.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#39",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0jo719euy8u8mtay6s7m.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.nibbles"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-nibbles-smug-png",
+      "path": "assets/masters/portraits/nibbles-smug.png",
+      "format": "png",
+      "bytes": 1918999,
+      "sha256": "fd4e477070f3334b47ee615bdfeeb1cc9de130a4d877ff98fd1efdebd333f738",
+      "project_paths": [
+        "art-src/portraits/nibbles-smug.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#38",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0jo4m06ds737u1zyhp0p.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.nibbles"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-pip-angry-png",
+      "path": "assets/masters/portraits/pip-angry.png",
+      "format": "png",
+      "bytes": 1978064,
+      "sha256": "61af421cecdf9d2e19c19b0aebb6f7c23cbbcce60c4383c4fcf64392d8b5264b",
+      "project_paths": [
+        "art-src/portraits/pip-angry.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#31",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi06mfbzt5caxihmoimg5g.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-pip-neutral-png",
+      "path": "assets/masters/portraits/pip-neutral.png",
+      "format": "png",
+      "bytes": 1916627,
+      "sha256": "46271afd85533eca8c5ccca893fe6bb79f2b9e49d0f7ea5311e2d9d22f382e26",
+      "project_paths": [
+        "art-src/portraits/pip-neutral.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#14",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzeaym5te5miprimpm9up.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-pip-shocked-png",
+      "path": "assets/masters/portraits/pip-shocked.png",
+      "format": "png",
+      "bytes": 1970691,
+      "sha256": "726c2191ffa74e85a662114f5964ed338519e24f56778a60b2f7058163fe328c",
+      "project_paths": [
+        "art-src/portraits/pip-shocked.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#30",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi06nnj18q8k0h29r7upsb.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-pip-smug-png",
+      "path": "assets/masters/portraits/pip-smug.png",
+      "format": "png",
+      "bytes": 1974138,
+      "sha256": "b938c19470dbee9d70348554614d0e453b3c1d70a568e2be70b36b0aa2a4ef17",
+      "project_paths": [
+        "art-src/portraits/pip-smug.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#29",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi06mid4cbwf1kpncftzlq.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-squeak-angry-png",
+      "path": "assets/masters/portraits/squeak-angry.png",
+      "format": "png",
+      "bytes": 2030886,
+      "sha256": "5f1f501fa10e2e91256664fd25670b0c93d25c26b7b55f4821661c5b4ca68002",
+      "project_paths": [
+        "art-src/portraits/squeak-angry.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#43",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0n4m4sh646vwapptufs9.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.squeak"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-squeak-neutral-png",
+      "path": "assets/masters/portraits/squeak-neutral.png",
+      "format": "png",
+      "bytes": 1970667,
+      "sha256": "d4fc4845502cb96189c1e7cf7be059eb8383f68a6cb14ec23fa2e0df9315fe8e",
+      "project_paths": [
+        "art-src/portraits/squeak-neutral.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#18",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7blbynm3fjr7gcaewj.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.squeak"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-squeak-shocked-png",
+      "path": "assets/masters/portraits/squeak-shocked.png",
+      "format": "png",
+      "bytes": 2020370,
+      "sha256": "d6f112bda351961307beec53abe7fef8149252e0fe07d6aec4704d42fe813c27",
+      "project_paths": [
+        "art-src/portraits/squeak-shocked.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#42",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0n4ok5rc9h45jnxiqqxk.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.squeak"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-squeak-smug-png",
+      "path": "assets/masters/portraits/squeak-smug.png",
+      "format": "png",
+      "bytes": 2011766,
+      "sha256": "a5918544a8fc016382a9b4a3852ad925b1604963908d7a033708223d21e33709",
+      "project_paths": [
+        "art-src/portraits/squeak-smug.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#41",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0n4qdsfdz14xv33gqqq6.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.squeak"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-velvet-angry-png",
+      "path": "assets/masters/portraits/velvet-angry.png",
+      "format": "png",
+      "bytes": 1986208,
+      "sha256": "7d9b598a807b08c83a4839e6a113ffcbb3732844452036af1b57272ad1dfe042",
+      "project_paths": [
+        "art-src/portraits/velvet-angry.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#34",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0fv4uodf083molzq2klm.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.velvet"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-velvet-neutral-png",
+      "path": "assets/masters/portraits/velvet-neutral.png",
+      "format": "png",
+      "bytes": 1924659,
+      "sha256": "965a58a7b2b5944e66045ca2de4700bca063fe9023bb7dc8a60cda9b566f0f0e",
+      "project_paths": [
+        "art-src/portraits/velvet-neutral.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#15",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzeb9p5439w0184z1y5lf.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.velvet"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-velvet-shocked-png",
+      "path": "assets/masters/portraits/velvet-shocked.png",
+      "format": "png",
+      "bytes": 1969776,
+      "sha256": "67f45ce7eb8b5a5dd2fd1baa5d8c73dd454b70a274e43d5245e146e2fa063b2b",
+      "project_paths": [
+        "art-src/portraits/velvet-shocked.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#33",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0fv997a30rj5gd9kj74p.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.velvet"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-portraits-velvet-smug-png",
+      "path": "assets/masters/portraits/velvet-smug.png",
+      "format": "png",
+      "bytes": 1981879,
+      "sha256": "ee4da31b646771906576f326c3dfd852658a12f83ae5a8df0a0b9afe581cbc34",
+      "project_paths": [
+        "art-src/portraits/velvet-smug.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#32",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi06nl3k5cg1ekef3ygdds.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [
+        "char.velvet"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-treasures-boots-png",
+      "path": "assets/masters/treasures/boots.png",
+      "format": "png",
+      "bytes": 1702265,
+      "sha256": "a671cba5315877db79a0c63d64b0f89800e821f284a2484b51449f0fbba0d226",
+      "project_paths": [
+        "art-src/boots.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#5",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhri7x03m5gcx8t7nvc395.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [],
+      "items": [
+        "item.boots"
+      ],
+      "purpose": "Treasure card art",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-treasures-bread-png",
+      "path": "assets/masters/treasures/bread.png",
+      "format": "png",
+      "bytes": 1699128,
+      "sha256": "dc7b828b6905774f0c2bc8e6762fd444276633c56eba700cdf3bcd462392eac3",
+      "project_paths": [
+        "art-src/bread.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#7",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhri7rj5xj999kb9ctth43.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [],
+      "items": [
+        "item.bread"
+      ],
+      "purpose": "Treasure card art",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-treasures-crown-png",
+      "path": "assets/masters/treasures/crown.png",
+      "format": "png",
+      "bytes": 1190463,
+      "sha256": "1e7a30e4710e478023f6787609a684857f10f6f0c904afac87936b6276018a91",
+      "project_paths": [
+        "art-src/crown.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#2",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhri7ikiucpxpdn67tcxil.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [],
+      "items": [
+        "item.crown"
+      ],
+      "purpose": "Treasure card art",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-treasures-dagger-png",
+      "path": "assets/masters/treasures/dagger.png",
+      "format": "png",
+      "bytes": 1435847,
+      "sha256": "d766fc68da7ec10e85303003580a561b122b7b310e3b3ded7162389ee78605ef",
+      "project_paths": [
+        "art-src/dagger.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#3",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhri7zw020guh3zkfe3dpa.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [],
+      "items": [
+        "item.dagger"
+      ],
+      "purpose": "Treasure card art",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-treasures-goblet-png",
+      "path": "assets/masters/treasures/goblet.png",
+      "format": "png",
+      "bytes": 1483936,
+      "sha256": "74042c7c9cacdd7363335eb2bcad02ee1fdd3b37e79bbea73b5c018f7db1871e",
+      "project_paths": [
+        "art-src/goblet.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#4",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhri7fzjdpvifk8dlzbzzb.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [],
+      "items": [
+        "item.goblet"
+      ],
+      "purpose": "Treasure card art",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-treasures-hourglass-png",
+      "path": "assets/masters/treasures/hourglass.png",
+      "format": "png",
+      "bytes": 1092002,
+      "sha256": "9b68b6576c1a69aab2479e139d6b8442ef8269a628f828caddea2f2221a930fe",
+      "project_paths": [
+        "art-src/hourglass.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#8",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhri7llr99arfe56f51jap.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [],
+      "items": [
+        "item.hourglass"
+      ],
+      "purpose": "Treasure card art",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-treasures-rock-png",
+      "path": "assets/masters/treasures/rock.png",
+      "format": "png",
+      "bytes": 1666000,
+      "sha256": "86702340f3669a3e6875d702b274ad21cd3559533854ce01b77184ff0862e10c",
+      "project_paths": [
+        "art-src/rock.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#6",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhri7o18nw6yc3hun8zzqd.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [],
+      "items": [
+        "item.rock"
+      ],
+      "purpose": "Treasure card art",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-treasures-rose-png",
+      "path": "assets/masters/treasures/rose.png",
+      "format": "png",
+      "bytes": 1082508,
+      "sha256": "9986fbbc7e17b2eca0e708dd3a5375345ecabf63e204c6d5a4ee7226e56bd0d0",
+      "project_paths": [
+        "art-src/rose-a.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#44",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdikhwalgae1i6elugngtk7.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [],
+      "items": [
+        "item.rose"
+      ],
+      "purpose": "Treasure card art",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.masters-treasures-sword-png",
+      "path": "assets/masters/treasures/sword.png",
+      "format": "png",
+      "bytes": 808770,
+      "sha256": "11bbc127119c29a2b6413e4a0eba0a4b1d65b9a899e0ef3d738062f68878d11d",
+      "project_paths": [
+        "art-src/sword.png"
+      ],
+      "dimensions": "1024x1024",
+      "provenance": "AI-generated for this project",
+      "prompt_record": "reference/image-prompts.json#9",
+      "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhri7u9fj7tekzaze4pjmg.png",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "characters": [],
+      "items": [
+        "item.sword"
+      ],
+      "purpose": "Treasure card art",
+      "used_in_game": null
+    },
+    {
+      "id": "asset.vector-characters-boom-angry-svg",
+      "path": "assets/vector/characters/boom-angry.svg",
+      "format": "svg",
+      "bytes": 5512,
+      "sha256": "45ad11ee7b831642f79556441df0053dcddb3b2e263924eb9121d40a59bc35c3",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-boom-happy-svg",
+      "path": "assets/vector/characters/boom-happy.svg",
+      "format": "svg",
+      "bytes": 5327,
+      "sha256": "9d4b51e0d4c67b0bcf8127e8aa05c1528a53a87a900ad36ee5624d9cf29f9d36",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-boom-neutral-svg",
+      "path": "assets/vector/characters/boom-neutral.svg",
+      "format": "svg",
+      "bytes": 5510,
+      "sha256": "00b22cf1abcc9d062d6aa58d45ba6cdc10d2bdc9c4b9e79728ec08cb6884a292",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-boom-sad-svg",
+      "path": "assets/vector/characters/boom-sad.svg",
+      "format": "svg",
+      "bytes": 5603,
+      "sha256": "2b374ca53696fa34aecc333a1d395e20d639ccd2fa6a31f6c026d3829058fc99",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-boom-shocked-svg",
+      "path": "assets/vector/characters/boom-shocked.svg",
+      "format": "svg",
+      "bytes": 5579,
+      "sha256": "53c377d442dd4e549e97f49bffe51bcc2d08f8d9176815be4f4b815b5a550bb1",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-boom-smug-svg",
+      "path": "assets/vector/characters/boom-smug.svg",
+      "format": "svg",
+      "bytes": 5700,
+      "sha256": "593deafe78fe858346531d8176df67e154fb5d07a926425b7323471c6be1ffe5",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-brick-angry-svg",
+      "path": "assets/vector/characters/brick-angry.svg",
+      "format": "svg",
+      "bytes": 5683,
+      "sha256": "dbe7e5c8a83fad971b85d33bb70948acde94907ec6a8b2f464b6c135e250ff90",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-brick-happy-svg",
+      "path": "assets/vector/characters/brick-happy.svg",
+      "format": "svg",
+      "bytes": 5468,
+      "sha256": "281728dc12fc3ef7bcf308b913486c86c0b2579bb3fa7a5e4e40dcbb3b540fb7",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-brick-neutral-svg",
+      "path": "assets/vector/characters/brick-neutral.svg",
+      "format": "svg",
+      "bytes": 5681,
+      "sha256": "9af04212c1196b76032ee4674cedf743dac86fb21de6fb2a6710d049e1397bd0",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-brick-sad-svg",
+      "path": "assets/vector/characters/brick-sad.svg",
+      "format": "svg",
+      "bytes": 5774,
+      "sha256": "1275858abee3229cb98e667a339eea015e35d1e8b339dd9d6fd5168c5ec02dda",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-brick-shocked-svg",
+      "path": "assets/vector/characters/brick-shocked.svg",
+      "format": "svg",
+      "bytes": 5685,
+      "sha256": "e5f5ef26107ca46eaf77f52d35abd85ce280cd28736f56e374fe626082dac629",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-brick-smug-svg",
+      "path": "assets/vector/characters/brick-smug.svg",
+      "format": "svg",
+      "bytes": 5881,
+      "sha256": "1a602aaf725b5fc7200cdf34df7e8c7805f88a2e5340e7e7a4344021e5fb8ab7",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-finch-angry-svg",
+      "path": "assets/vector/characters/finch-angry.svg",
+      "format": "svg",
+      "bytes": 5317,
+      "sha256": "9cf75bf6bf7b296b1869aa80865a45aab54da2ef1e3f4faa891f906aeefaa192",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-finch-happy-svg",
+      "path": "assets/vector/characters/finch-happy.svg",
+      "format": "svg",
+      "bytes": 5382,
+      "sha256": "b52d6a92bf2cd3378ab2bed1e1363623b1d3ba86d4de936b91092a0a30246d18",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-finch-neutral-svg",
+      "path": "assets/vector/characters/finch-neutral.svg",
+      "format": "svg",
+      "bytes": 5315,
+      "sha256": "70d792125eb3a6b68a89de226045c4fa3129ceee6351864cbd9e4c9015d5b0e4",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-finch-sad-svg",
+      "path": "assets/vector/characters/finch-sad.svg",
+      "format": "svg",
+      "bytes": 5408,
+      "sha256": "c8b22b9a7bf8eddd72aab43ffeeb8c38293e683bc3f75e27b544aae9851ec704",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-finch-shocked-svg",
+      "path": "assets/vector/characters/finch-shocked.svg",
+      "format": "svg",
+      "bytes": 5571,
+      "sha256": "d9ed4303b0435cf05d80ae6a612656d38c0dca1713d4c68cc0d5371fc9adcbb6",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-finch-smug-svg",
+      "path": "assets/vector/characters/finch-smug.svg",
+      "format": "svg",
+      "bytes": 5515,
+      "sha256": "f49e645adde426fea6fcf1fa38072403366258fa8388162811e6b2ffa0bbd62e",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-mags-angry-svg",
+      "path": "assets/vector/characters/mags-angry.svg",
+      "format": "svg",
+      "bytes": 5244,
+      "sha256": "4075abffc3988eb16d4e56e383cbccaa0bd3b22d5a1327ffdc9bd3dd4c5b0998",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-mags-happy-svg",
+      "path": "assets/vector/characters/mags-happy.svg",
+      "format": "svg",
+      "bytes": 5033,
+      "sha256": "a4db7dc154bf42076fd29fc2c12296859f6f99af9b0a43927f4dfc3e4aa901c0",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-mags-neutral-svg",
+      "path": "assets/vector/characters/mags-neutral.svg",
+      "format": "svg",
+      "bytes": 5204,
+      "sha256": "97bd2e2f757bd0a59fb579bf2bff6c649a51e34e2331bbdc4dc4ba788482a75e",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-mags-sad-svg",
+      "path": "assets/vector/characters/mags-sad.svg",
+      "format": "svg",
+      "bytes": 5330,
+      "sha256": "ca73d032358575f0418b238ea3684ecb1c67486790be787c7f6f2d4ed35ae4d9",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-mags-shocked-svg",
+      "path": "assets/vector/characters/mags-shocked.svg",
+      "format": "svg",
+      "bytes": 5291,
+      "sha256": "018f73ff13af85f6c127ff658b50d07b32d66ba7d49b0da55f43eccdaac872ee",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-mags-smug-svg",
+      "path": "assets/vector/characters/mags-smug.svg",
+      "format": "svg",
+      "bytes": 5402,
+      "sha256": "08e1aba5c494904243cc8acb4ec34f61e3f48f97551ca0caa50b6044fa50323f",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-nibbles-angry-svg",
+      "path": "assets/vector/characters/nibbles-angry.svg",
+      "format": "svg",
+      "bytes": 5205,
+      "sha256": "d54ff8d21daeb81948e92405ba302222be1393bc44e9b971a01f45bf78eefae2",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.nibbles"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-nibbles-happy-svg",
+      "path": "assets/vector/characters/nibbles-happy.svg",
+      "format": "svg",
+      "bytes": 4989,
+      "sha256": "3832c5525628ee34d8cb53d5a572b5d837d6f38aaa6f38701d49a02f6affac4c",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.nibbles"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-nibbles-neutral-svg",
+      "path": "assets/vector/characters/nibbles-neutral.svg",
+      "format": "svg",
+      "bytes": 5203,
+      "sha256": "139f648a346a0d649b07157d4488ea7d1c927974be7df8369db455ef72b04f31",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.nibbles"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-nibbles-sad-svg",
+      "path": "assets/vector/characters/nibbles-sad.svg",
+      "format": "svg",
+      "bytes": 5296,
+      "sha256": "5c274db98d32947c3b576e172283a9589b888a0627de27625f549997ae108f63",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.nibbles"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-nibbles-shocked-svg",
+      "path": "assets/vector/characters/nibbles-shocked.svg",
+      "format": "svg",
+      "bytes": 5167,
+      "sha256": "f53006790e2a88a2cae1a6094dfdfeab641efe836b7115d385a53d172e104f86",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.nibbles"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-nibbles-smug-svg",
+      "path": "assets/vector/characters/nibbles-smug.svg",
+      "format": "svg",
+      "bytes": 5404,
+      "sha256": "c963026e3828a74a00fc28f5957e2611a9d167938191c2dfc92239b1fa019099",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.nibbles"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-pip-angry-svg",
+      "path": "assets/vector/characters/pip-angry.svg",
+      "format": "svg",
+      "bytes": 5338,
+      "sha256": "8bdfd571f598bc095834c021d8df0848bc58dabb86f9e0d71286bf5a98fe0333",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-pip-happy-svg",
+      "path": "assets/vector/characters/pip-happy.svg",
+      "format": "svg",
+      "bytes": 5386,
+      "sha256": "51b5653da5b0ecf3329e86e8cac164e87cbd19371e13ddaf82f9764e8c937a6c",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-pip-neutral-svg",
+      "path": "assets/vector/characters/pip-neutral.svg",
+      "format": "svg",
+      "bytes": 5336,
+      "sha256": "d6a79ca66f5fad04aea8eee5ac61142d13eea768abc8f7acf6be0a3206e6782a",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-pip-sad-svg",
+      "path": "assets/vector/characters/pip-sad.svg",
+      "format": "svg",
+      "bytes": 5429,
+      "sha256": "c204a9537efdf4a0fd33b34a05225de72be5d4c69f8b844506144f0fdb1bceb8",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-pip-shocked-svg",
+      "path": "assets/vector/characters/pip-shocked.svg",
+      "format": "svg",
+      "bytes": 5588,
+      "sha256": "a5d683c2c282b937a35bd0a6002f26f44d832dac7e008a3b1e93dc427f5a8839",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-pip-smug-svg",
+      "path": "assets/vector/characters/pip-smug.svg",
+      "format": "svg",
+      "bytes": 5537,
+      "sha256": "b5ed76cbbb4739c8cd4e86dd506e2fe9da2c2fb4591f6bd27b77039c0839bbf1",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-squeak-angry-svg",
+      "path": "assets/vector/characters/squeak-angry.svg",
+      "format": "svg",
+      "bytes": 5586,
+      "sha256": "3841bec0667bda49d69d527ec3aefa763f5b5d2d14d6113ee585106e7e7c5ee0",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.squeak"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-squeak-happy-svg",
+      "path": "assets/vector/characters/squeak-happy.svg",
+      "format": "svg",
+      "bytes": 5760,
+      "sha256": "351c1614637e8e86611aea464b07cccd30228b7febcee8f6df2593f9f8194164",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.squeak"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-squeak-neutral-svg",
+      "path": "assets/vector/characters/squeak-neutral.svg",
+      "format": "svg",
+      "bytes": 5586,
+      "sha256": "db50f7840f2d3736a7a50ea7b13579a1f2be2c1fe3403d9ddaa2724d3406f9d5",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.squeak"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-squeak-sad-svg",
+      "path": "assets/vector/characters/squeak-sad.svg",
+      "format": "svg",
+      "bytes": 5673,
+      "sha256": "de10d25b9c85ab13f53ab82ff449692ac2cee78ccb591f91574a469a5871afe4",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.squeak"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-squeak-shocked-svg",
+      "path": "assets/vector/characters/squeak-shocked.svg",
+      "format": "svg",
+      "bytes": 5656,
+      "sha256": "2bc565f1446c212f59a0ab7ff2a988da553e87a2ae57e3ed2b65ac2db55318a1",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.squeak"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-squeak-smug-svg",
+      "path": "assets/vector/characters/squeak-smug.svg",
+      "format": "svg",
+      "bytes": 5780,
+      "sha256": "065093f32b3395dfa1a82213aa812a8901fd01da7d1259c5f1cded0226ef60b6",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.squeak"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-velvet-angry-svg",
+      "path": "assets/vector/characters/velvet-angry.svg",
+      "format": "svg",
+      "bytes": 5971,
+      "sha256": "e1ed5adcf1f3d8a5eed884ab00578486a6ab8701dde7d8115fd1c63bca8f7d78",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.velvet"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-velvet-happy-svg",
+      "path": "assets/vector/characters/velvet-happy.svg",
+      "format": "svg",
+      "bytes": 5879,
+      "sha256": "5e6ba46695f1b38cbea1dc546678cca32f18025b5dd1b618d7a590f04df28a57",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.velvet"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-velvet-neutral-svg",
+      "path": "assets/vector/characters/velvet-neutral.svg",
+      "format": "svg",
+      "bytes": 5969,
+      "sha256": "480792ea3777e322a7174af449b368ed5481034bed565f313e87e69c3ad31681",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.velvet"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-velvet-sad-svg",
+      "path": "assets/vector/characters/velvet-sad.svg",
+      "format": "svg",
+      "bytes": 6062,
+      "sha256": "48d43d62ba9c4d6642d8995b6f47155dfc7204086e334f91c23993e6ca69f221",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.velvet"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-velvet-shocked-svg",
+      "path": "assets/vector/characters/velvet-shocked.svg",
+      "format": "svg",
+      "bytes": 5971,
+      "sha256": "44e0a085a1c13f10a2964bfc33151e7ce8a4b24dbfe6bbbcbbee0c585367fd36",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.velvet"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-characters-velvet-smug-svg",
+      "path": "assets/vector/characters/velvet-smug.svg",
+      "format": "svg",
+      "bytes": 6150,
+      "sha256": "487c19077681e846aa1e13f2cd446854ca5e0a98b16804e53a7133384623cc9e",
+      "project_paths": [],
+      "viewBox": "0 0 120 122",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [
+        "char.velvet"
+      ],
+      "items": [],
+      "purpose": "Older drawn character, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-icons-coin-svg",
+      "path": "assets/vector/icons/coin.svg",
+      "format": "svg",
+      "bytes": 1299,
+      "sha256": "54b943e0999e9c616dd34eff4cf4e588a5cb11f515f085ce1e9476be1a1b7415",
+      "project_paths": [],
+      "viewBox": "0 0 64 64",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [],
+      "items": [],
+      "purpose": "Interface icon",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.vector-icons-forfeit-svg",
+      "path": "assets/vector/icons/forfeit.svg",
+      "format": "svg",
+      "bytes": 1269,
+      "sha256": "34d7818f1551663f3de165f44f4b593818c28d13a722c91606434ea7df383fc3",
+      "project_paths": [],
+      "viewBox": "0 0 64 64",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [],
+      "items": [],
+      "purpose": "Interface icon",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.vector-icons-guard-svg",
+      "path": "assets/vector/icons/guard.svg",
+      "format": "svg",
+      "bytes": 1673,
+      "sha256": "508db85f362b89497df9b1df107e214017538e407251388c58c26327bed1c750",
+      "project_paths": [],
+      "viewBox": "0 0 64 64",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [],
+      "items": [],
+      "purpose": "Interface icon",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.vector-icons-help-svg",
+      "path": "assets/vector/icons/help.svg",
+      "format": "svg",
+      "bytes": 1428,
+      "sha256": "303b979e4d3320e1eaf666c5cd4656cbbefb8674fa108f1f2c66b35665f6ea2d",
+      "project_paths": [],
+      "viewBox": "0 0 64 64",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [],
+      "items": [],
+      "purpose": "Interface icon",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.vector-icons-paw-svg",
+      "path": "assets/vector/icons/paw.svg",
+      "format": "svg",
+      "bytes": 1170,
+      "sha256": "35fcdcdae0f35092764c7ffe2925931f86b9ab7043e787efe5d74e9158a7fa44",
+      "project_paths": [],
+      "viewBox": "0 0 64 64",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [],
+      "items": [],
+      "purpose": "Interface icon",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.vector-icons-seal-svg",
+      "path": "assets/vector/icons/seal.svg",
+      "format": "svg",
+      "bytes": 1381,
+      "sha256": "bbf6b0f05d9569313a595ceaf5b0ffe0940a87f77ab5829f6cd2622d39f35bbb",
+      "project_paths": [],
+      "viewBox": "0 0 64 64",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [],
+      "items": [],
+      "purpose": "Interface icon",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.vector-icons-shield-svg",
+      "path": "assets/vector/icons/shield.svg",
+      "format": "svg",
+      "bytes": 1207,
+      "sha256": "01bfbf5027019494d06936624a4399483427fa2f8687107436485fd3b7f3c2c1",
+      "project_paths": [],
+      "viewBox": "0 0 64 64",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [],
+      "items": [],
+      "purpose": "Interface icon",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.vector-icons-sound-off-svg",
+      "path": "assets/vector/icons/sound_off.svg",
+      "format": "svg",
+      "bytes": 1199,
+      "sha256": "03c8294750d29c4c96193220f9294e8203ffa8d568da61f4cf1e04081b75261a",
+      "project_paths": [],
+      "viewBox": "0 0 64 64",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [],
+      "items": [],
+      "purpose": "Interface icon",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.vector-icons-sound-on-svg",
+      "path": "assets/vector/icons/sound_on.svg",
+      "format": "svg",
+      "bytes": 1221,
+      "sha256": "bfcb01e76b5c458ea0646d3d6fe80e31a65b82dab9eb9ae49ac0523dfbb646b7",
+      "project_paths": [],
+      "viewBox": "0 0 64 64",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [],
+      "items": [],
+      "purpose": "Interface icon",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.vector-icons-steal-svg",
+      "path": "assets/vector/icons/steal.svg",
+      "format": "svg",
+      "bytes": 1817,
+      "sha256": "8b568e27ff62ae805965ec09e9c944caa4bf71ccc0342b520a2ca36719a88a5a",
+      "project_paths": [],
+      "viewBox": "0 0 64 64",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [],
+      "items": [],
+      "purpose": "Interface icon",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.vector-treasures-legacy-bread-svg",
+      "path": "assets/vector/treasures-legacy/bread.svg",
+      "format": "svg",
+      "bytes": 2843,
+      "sha256": "15d8e6426c0ce265c882fc623e1dfc2c255bd123ae39986a55699adfbd9cea62",
+      "project_paths": [],
+      "viewBox": "0 0 160 120",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [],
+      "items": [],
+      "purpose": "Version 1 heist treasure, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-treasures-legacy-cheese-svg",
+      "path": "assets/vector/treasures-legacy/cheese.svg",
+      "format": "svg",
+      "bytes": 2639,
+      "sha256": "8e2caaffda6e201fe4a693bb767f4a0ab44cbf7f5a025ad2fd82681f61d217d0",
+      "project_paths": [],
+      "viewBox": "0 0 160 120",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [],
+      "items": [],
+      "purpose": "Version 1 heist treasure, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-treasures-legacy-flush-svg",
+      "path": "assets/vector/treasures-legacy/flush.svg",
+      "format": "svg",
+      "bytes": 2681,
+      "sha256": "71ea9b8d1c7d96bffd27ad6d7af7406763ef6e93703773877a86119fabc5b889",
+      "project_paths": [],
+      "viewBox": "0 0 160 120",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [],
+      "items": [],
+      "purpose": "Version 1 heist treasure, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-treasures-legacy-goose-svg",
+      "path": "assets/vector/treasures-legacy/goose.svg",
+      "format": "svg",
+      "bytes": 2568,
+      "sha256": "f1f5775cdd6ae3b0ae23f0f46119cd467c6e77b4a074f4e16e85fb3a7c78b07c",
+      "project_paths": [],
+      "viewBox": "0 0 160 120",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [],
+      "items": [],
+      "purpose": "Version 1 heist treasure, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-treasures-legacy-pants-svg",
+      "path": "assets/vector/treasures-legacy/pants.svg",
+      "format": "svg",
+      "bytes": 2572,
+      "sha256": "0c2944fa783227f4647f85c9c9da2a9bb645a9067bbef3a71099c0ea0ce9f909",
+      "project_paths": [],
+      "viewBox": "0 0 160 120",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [],
+      "items": [],
+      "purpose": "Version 1 heist treasure, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.vector-treasures-legacy-tub-svg",
+      "path": "assets/vector/treasures-legacy/tub.svg",
+      "format": "svg",
+      "bytes": 2981,
+      "sha256": "5fc62436024b7e4e4b5802a288d32f4a762ef8bf880f913bf1b72d22d25e3e53",
+      "project_paths": [],
+      "viewBox": "0 0 160 120",
+      "dimensions": "scalable",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Exported from public/art.js",
+      "characters": [],
+      "items": [],
+      "purpose": "Version 1 heist treasure, not shown in the game",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.web-emblem-webp",
+      "path": "assets/web/emblem.webp",
+      "format": "webp",
+      "bytes": 15886,
+      "sha256": "002b33ff0bb1c7aed8bc70cf2c97add60708da8ed736d3d7db0e84a8465bb6c2",
+      "project_paths": [
+        "public/emblem.webp"
+      ],
+      "dimensions": "256x256",
+      "live_path": "/emblem.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Appears to be a reduced version of the logo; conversion not recorded",
+      "characters": [],
+      "items": [],
+      "purpose": "Small logo, unused",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.web-favicon-svg",
+      "path": "assets/web/favicon.svg",
+      "format": "svg",
+      "bytes": 351,
+      "sha256": "a7229127cdf7b532b1a290d1d12928d8a5d52f5987fdd2a541ea11680cace312",
+      "project_paths": [
+        "public/favicon.svg"
+      ],
+      "viewBox": "0 0 64 64",
+      "dimensions": "scalable",
+      "live_path": "/favicon.svg",
+      "license": "Original code-drawn art for this project",
+      "provenance": "Hand-written SVG in the project",
+      "characters": [],
+      "items": [],
+      "purpose": "Old favicon, unused",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.web-fonts-css",
+      "path": "assets/web/fonts.css",
+      "format": "css",
+      "bytes": 5129,
+      "sha256": "13e7d947c945f09d3d955fc92f99fe49289425c5283987ffb8a47324e909a85e",
+      "project_paths": [
+        "public/fonts.css"
+      ],
+      "live_path": "/fonts.css",
+      "license": "SIL Open Font License 1.1; texts in assets/licenses/",
+      "provenance": "Google Fonts files, self-hosted",
+      "characters": [],
+      "items": [],
+      "purpose": "Font definitions",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-art-tavern-1-webp",
+      "path": "assets/web/art/tavern-1.webp",
+      "format": "webp",
+      "bytes": 225328,
+      "sha256": "c8a2d105deb35ce29be6c5370b6a56b45308f1d352ea0f7488224f318dd76fa3",
+      "project_paths": [
+        "public/art/tavern-1.webp"
+      ],
+      "dimensions": "1600x1255",
+      "live_path": "/art/tavern-1.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon (inferred)"
+      ],
+      "purpose": "Scene background",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-art-tavern-2-webp",
+      "path": "assets/web/art/tavern-2.webp",
+      "format": "webp",
+      "bytes": 138112,
+      "sha256": "6135d8c04b7f193e2ad1cc52c47cae02492a7acb6e0cbe988b0c7edd23320400",
+      "project_paths": [
+        "public/art/tavern-2.webp"
+      ],
+      "dimensions": "1024x768",
+      "live_path": "/art/tavern-2.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon (inferred)"
+      ],
+      "purpose": "Scene background",
+      "used_in_game": false
+    },
+    {
+      "id": "asset.web-art-title-sm-webp",
+      "path": "assets/web/art/title-sm.webp",
+      "format": "webp",
+      "bytes": 116942,
+      "sha256": "1eb035aac7bb9932a96262b2a37da4f5e9dae6058d54370626264cd70b3302f9",
+      "project_paths": [
+        "public/art/title-sm.webp"
+      ],
+      "dimensions": "1000x563",
+      "live_path": "/art/title-sm.webp",
+      "license": "UNVERIFIED",
+      "provenance": "Uploaded by the owner on 2026-12-07 as image.png. How it was made is not recorded. Web files are conversions.",
+      "characters": [
+        "char.finch",
+        "char.brick",
+        "char.mags",
+        "char.pip"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon (inferred)"
+      ],
+      "purpose": "Scene background",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-art-title-webp",
+      "path": "assets/web/art/title.webp",
+      "format": "webp",
+      "bytes": 330640,
+      "sha256": "7586fc0b7903d0a6fecfee76f164a6f4a50e677eeb44a4d1e0cb3c637350befb",
+      "project_paths": [
+        "public/art/title.webp"
+      ],
+      "dimensions": "1672x941",
+      "live_path": "/art/title.webp",
+      "license": "UNVERIFIED",
+      "provenance": "Uploaded by the owner on 2026-12-07 as image.png. How it was made is not recorded. Web files are conversions.",
+      "characters": [
+        "char.finch",
+        "char.brick",
+        "char.mags",
+        "char.pip"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon (inferred)"
+      ],
+      "purpose": "Scene background",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-audio-rogues-waltz-mp3",
+      "path": "assets/web/audio/rogues-waltz.mp3",
+      "format": "mp3",
+      "bytes": 3615802,
+      "sha256": "bc4f815447f81ba8c984a739f545caf30da883c750bdad6076f4c8a6cd114235",
+      "project_paths": [
+        "public/audio/rogues-waltz.mp3"
+      ],
+      "duration_seconds": 144.2,
+      "live_path": "/audio/rogues-waltz.mp3",
+      "license": "Owner-made with Suno. Rights depend on the Suno plan active on 2026-12-05: UNVERIFIED.",
+      "provenance": "Uploaded by raulonastool; file tag: made with suno",
+      "characters": [],
+      "items": [],
+      "purpose": "Main theme",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-blitmap-rose-1-svg",
+      "path": "assets/web/blitmap/rose-1.svg",
+      "format": "svg",
+      "bytes": 62982,
+      "sha256": "f4f15b07747e3ed75dd4afdd787972b8f1e76060b3dfd605e927640c90e06672",
+      "project_paths": [
+        "public/blitmap/rose-1.svg"
+      ],
+      "viewBox": "0 0 32 32",
+      "dimensions": "scalable",
+      "live_path": "/blitmap/rose-1.svg",
+      "license": "CC0 (recorded in project credits)",
+      "provenance": "Blitmap #1 \"Rose\" by dom; contract 0x8d04a8c79cEB0889Bdd12acdF3Fa9D207eD3Ff63, token 1",
+      "characters": [],
+      "items": [],
+      "purpose": "Tribute rose and dedication letter",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-emblems-guard-webp",
+      "path": "assets/web/emblems/guard.webp",
+      "format": "webp",
+      "bytes": 29168,
+      "sha256": "1352992e26ca007bb35d4f81e6fa361abbaaa5fe7276b5ff2d3eed8340dd4c32",
+      "project_paths": [
+        "public/emblems/guard.webp"
+      ],
+      "dimensions": "360x337",
+      "live_path": "/emblems/guard.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [],
+      "items": [],
+      "purpose": "Action emblem: guard",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-emblems-help-webp",
+      "path": "assets/web/emblems/help.webp",
+      "format": "webp",
+      "bytes": 27654,
+      "sha256": "5e2dad199259921356c83fce677ae9a83cd68886c7b3a2b5b13d828bf87cda6e",
+      "project_paths": [
+        "public/emblems/help.webp"
+      ],
+      "dimensions": "360x337",
+      "live_path": "/emblems/help.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [],
+      "items": [],
+      "purpose": "Action emblem: help",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-emblems-steal-webp",
+      "path": "assets/web/emblems/steal.webp",
+      "format": "webp",
+      "bytes": 27206,
+      "sha256": "bb031de33cdb6c76148ac6fb8177cfbc0b5169ed8e51897d8992e9023f8b8946",
+      "project_paths": [
+        "public/emblems/steal.webp"
+      ],
+      "dimensions": "360x336",
+      "live_path": "/emblems/steal.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [],
+      "items": [],
+      "purpose": "Action emblem: steal",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-fonts-alegreya-0ee75427-woff2",
+      "path": "assets/web/fonts/Alegreya-0ee75427.woff2",
+      "format": "woff2",
+      "bytes": 43420,
+      "sha256": "34d902fd33b23ea3205daf8dd7696e6c49b50165e70165655e361f243dd3e083",
+      "project_paths": [
+        "public/fonts/Alegreya-0ee75427.woff2"
+      ],
+      "live_path": "/fonts/Alegreya-0ee75427.woff2",
+      "license": "SIL Open Font License 1.1; texts in assets/licenses/",
+      "provenance": "Google Fonts files, self-hosted",
+      "characters": [],
+      "items": [],
+      "purpose": "Typeface",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-fonts-alegreya-7a9abc4d-woff2",
+      "path": "assets/web/fonts/Alegreya-7a9abc4d.woff2",
+      "format": "woff2",
+      "bytes": 20544,
+      "sha256": "e07594345b96976e472b098efa2f36141eac73056f71a7f6d69152b0f4895902",
+      "project_paths": [
+        "public/fonts/Alegreya-7a9abc4d.woff2"
+      ],
+      "live_path": "/fonts/Alegreya-7a9abc4d.woff2",
+      "license": "SIL Open Font License 1.1; texts in assets/licenses/",
+      "provenance": "Google Fonts files, self-hosted",
+      "characters": [],
+      "items": [],
+      "purpose": "Typeface",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-fonts-alegreya-b77f9030-woff2",
+      "path": "assets/web/fonts/Alegreya-b77f9030.woff2",
+      "format": "woff2",
+      "bytes": 23236,
+      "sha256": "2dd266b19ecf7611a63ac97d35b71b7cd1d8c042ecd51fdd11bcf45f23a8c93b",
+      "project_paths": [
+        "public/fonts/Alegreya-b77f9030.woff2"
+      ],
+      "live_path": "/fonts/Alegreya-b77f9030.woff2",
+      "license": "SIL Open Font License 1.1; texts in assets/licenses/",
+      "provenance": "Google Fonts files, self-hosted",
+      "characters": [],
+      "items": [],
+      "purpose": "Typeface",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-fonts-alegreya-c2482863-woff2",
+      "path": "assets/web/fonts/Alegreya-c2482863.woff2",
+      "format": "woff2",
+      "bytes": 38028,
+      "sha256": "aab1eaa177d60b215b4dfa6cbe75316c2b8d27fd785f9c3604a58b3c0166aac9",
+      "project_paths": [
+        "public/fonts/Alegreya-c2482863.woff2"
+      ],
+      "live_path": "/fonts/Alegreya-c2482863.woff2",
+      "license": "SIL Open Font License 1.1; texts in assets/licenses/",
+      "provenance": "Google Fonts files, self-hosted",
+      "characters": [],
+      "items": [],
+      "purpose": "Typeface",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-fonts-caveat-91c0cab6-woff2",
+      "path": "assets/web/fonts/Caveat-91c0cab6.woff2",
+      "format": "woff2",
+      "bytes": 51296,
+      "sha256": "1c591acdadd5ea398bad6aa21b36498dde59035ad366d1dbb05bbc0e537e7bc9",
+      "project_paths": [
+        "public/fonts/Caveat-91c0cab6.woff2"
+      ],
+      "live_path": "/fonts/Caveat-91c0cab6.woff2",
+      "license": "SIL Open Font License 1.1; texts in assets/licenses/",
+      "provenance": "Google Fonts files, self-hosted",
+      "characters": [],
+      "items": [],
+      "purpose": "Typeface",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-fonts-caveat-f3868b1a-woff2",
+      "path": "assets/web/fonts/Caveat-f3868b1a.woff2",
+      "format": "woff2",
+      "bytes": 19712,
+      "sha256": "a6d2b158d0cc1f01f8291291dc306afac7666083016841136a06404476984b96",
+      "project_paths": [
+        "public/fonts/Caveat-f3868b1a.woff2"
+      ],
+      "live_path": "/fonts/Caveat-f3868b1a.woff2",
+      "license": "SIL Open Font License 1.1; texts in assets/licenses/",
+      "provenance": "Google Fonts files, self-hosted",
+      "characters": [],
+      "items": [],
+      "purpose": "Typeface",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-fonts-imfellenglish-0b909da5-woff2",
+      "path": "assets/web/fonts/IMFellEnglish-0b909da5.woff2",
+      "format": "woff2",
+      "bytes": 57808,
+      "sha256": "8fc678575e83868f82ce5aa6e023f056ea68d480e16dd108b3e14bc375c8fdea",
+      "project_paths": [
+        "public/fonts/IMFellEnglish-0b909da5.woff2"
+      ],
+      "live_path": "/fonts/IMFellEnglish-0b909da5.woff2",
+      "license": "SIL Open Font License 1.1; texts in assets/licenses/",
+      "provenance": "Google Fonts files, self-hosted",
+      "characters": [],
+      "items": [],
+      "purpose": "Typeface",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-fonts-imfellenglish-fc2e7aa0-woff2",
+      "path": "assets/web/fonts/IMFellEnglish-fc2e7aa0.woff2",
+      "format": "woff2",
+      "bytes": 59880,
+      "sha256": "248300df1647bec49155a5cada1d65f719ae633ef48564d1f19b135a8a5b7f5f",
+      "project_paths": [
+        "public/fonts/IMFellEnglish-fc2e7aa0.woff2"
+      ],
+      "live_path": "/fonts/IMFellEnglish-fc2e7aa0.woff2",
+      "license": "SIL Open Font License 1.1; texts in assets/licenses/",
+      "provenance": "Google Fonts files, self-hosted",
+      "characters": [],
+      "items": [],
+      "purpose": "Typeface",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-fonts-imfellenglishsc-156088d1-woff2",
+      "path": "assets/web/fonts/IMFellEnglishSC-156088d1.woff2",
+      "format": "woff2",
+      "bytes": 56956,
+      "sha256": "f0f85c4edd2c3dc659db649e9fd0258951445d2fa0735eb43b44a1052ed3d2f5",
+      "project_paths": [
+        "public/fonts/IMFellEnglishSC-156088d1.woff2"
+      ],
+      "live_path": "/fonts/IMFellEnglishSC-156088d1.woff2",
+      "license": "SIL Open Font License 1.1; texts in assets/licenses/",
+      "provenance": "Google Fonts files, self-hosted",
+      "characters": [],
+      "items": [],
+      "purpose": "Typeface",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-fonts-unifrakturmaguntia-30531c89-woff2",
+      "path": "assets/web/fonts/UnifrakturMaguntia-30531c89.woff2",
+      "format": "woff2",
+      "bytes": 22372,
+      "sha256": "d98f10104192ccb3faa10f9b56d21ccc1ac88a7769e78a847926243fb018e216",
+      "project_paths": [
+        "public/fonts/UnifrakturMaguntia-30531c89.woff2"
+      ],
+      "live_path": "/fonts/UnifrakturMaguntia-30531c89.woff2",
+      "license": "SIL Open Font License 1.1; texts in assets/licenses/",
+      "provenance": "Google Fonts files, self-hosted",
+      "characters": [],
+      "items": [],
+      "purpose": "Typeface",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-loot-boots-webp",
+      "path": "assets/web/loot/boots.webp",
+      "format": "webp",
+      "bytes": 16760,
+      "sha256": "46162e863c3d227c1b2d3b34539689c9663dc22fd2cee8d516615d13ebadc3de",
+      "project_paths": [
+        "public/loot/boots.webp"
+      ],
+      "dimensions": "420x420",
+      "live_path": "/loot/boots.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [],
+      "items": [
+        "item.boots"
+      ],
+      "purpose": "Treasure card art",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-loot-bread-webp",
+      "path": "assets/web/loot/bread.webp",
+      "format": "webp",
+      "bytes": 15852,
+      "sha256": "3cc086b7be35e6a27500565ef6c85adc4981483dc094adc1dc73c5d4b83123df",
+      "project_paths": [
+        "public/loot/bread.webp"
+      ],
+      "dimensions": "420x420",
+      "live_path": "/loot/bread.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [],
+      "items": [
+        "item.bread"
+      ],
+      "purpose": "Treasure card art",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-loot-crown-webp",
+      "path": "assets/web/loot/crown.webp",
+      "format": "webp",
+      "bytes": 13880,
+      "sha256": "0d0a22ca8b0c66a98b6399f001c2ffa439ae25f1e8aa68243ac6e37fca0e655a",
+      "project_paths": [
+        "public/loot/crown.webp"
+      ],
+      "dimensions": "420x420",
+      "live_path": "/loot/crown.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [],
+      "items": [
+        "item.crown"
+      ],
+      "purpose": "Treasure card art",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-loot-dagger-webp",
+      "path": "assets/web/loot/dagger.webp",
+      "format": "webp",
+      "bytes": 11196,
+      "sha256": "4b3644595d5a4451cd1a375648dcc52c103c80c3fcc55a1a166ede4278d20096",
+      "project_paths": [
+        "public/loot/dagger.webp"
+      ],
+      "dimensions": "420x420",
+      "live_path": "/loot/dagger.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [],
+      "items": [
+        "item.dagger"
+      ],
+      "purpose": "Treasure card art",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-loot-goblet-webp",
+      "path": "assets/web/loot/goblet.webp",
+      "format": "webp",
+      "bytes": 14412,
+      "sha256": "4d5cc961706a0c10d01c96ec891dd8c99dc92da7f98c9ba59357d02ec1032a34",
+      "project_paths": [
+        "public/loot/goblet.webp"
+      ],
+      "dimensions": "420x420",
+      "live_path": "/loot/goblet.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [],
+      "items": [
+        "item.goblet"
+      ],
+      "purpose": "Treasure card art",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-loot-hourglass-webp",
+      "path": "assets/web/loot/hourglass.webp",
+      "format": "webp",
+      "bytes": 16802,
+      "sha256": "70345d4ef52bcbb05873d71191fc7fc6455dfa17a5b9b85faca679f62f4fb312",
+      "project_paths": [
+        "public/loot/hourglass.webp"
+      ],
+      "dimensions": "420x420",
+      "live_path": "/loot/hourglass.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [],
+      "items": [
+        "item.hourglass"
+      ],
+      "purpose": "Treasure card art",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-loot-rock-webp",
+      "path": "assets/web/loot/rock.webp",
+      "format": "webp",
+      "bytes": 14036,
+      "sha256": "0a968f1d3b47c1c55038d744e33c3d2e9cf5229c995e4911725201b31bddddac",
+      "project_paths": [
+        "public/loot/rock.webp"
+      ],
+      "dimensions": "420x420",
+      "live_path": "/loot/rock.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [],
+      "items": [
+        "item.rock"
+      ],
+      "purpose": "Treasure card art",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-loot-rose-webp",
+      "path": "assets/web/loot/rose.webp",
+      "format": "webp",
+      "bytes": 11896,
+      "sha256": "e486e6871d73792d8b2f3c04809231951e0f437f3b745538f13ef9607cd137a2",
+      "project_paths": [
+        "public/loot/rose.webp"
+      ],
+      "dimensions": "420x420",
+      "live_path": "/loot/rose.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [],
+      "items": [
+        "item.rose"
+      ],
+      "purpose": "Treasure card art",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-loot-sword-webp",
+      "path": "assets/web/loot/sword.webp",
+      "format": "webp",
+      "bytes": 9454,
+      "sha256": "787e97c8659ad9529118ed606cc7121d88b6c3559e0a0380ecda2b32e87f08fe",
+      "project_paths": [
+        "public/loot/sword.webp"
+      ],
+      "dimensions": "420x420",
+      "live_path": "/loot/sword.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [],
+      "items": [
+        "item.sword"
+      ],
+      "purpose": "Treasure card art",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-boom-angry-webp",
+      "path": "assets/web/portraits/boom-angry.webp",
+      "format": "webp",
+      "bytes": 16912,
+      "sha256": "5fa82019d70ec21d11fde1e434dd3b41a40e50ee4e32f8bdd4fdd79f5e3c7f45",
+      "project_paths": [
+        "public/portraits/boom-angry.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/boom-angry.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-boom-neutral-webp",
+      "path": "assets/web/portraits/boom-neutral.webp",
+      "format": "webp",
+      "bytes": 15628,
+      "sha256": "2b6c33ae5b302c423a105870c0ecf576709866268d8d225eda298a14e47fb762",
+      "project_paths": [
+        "public/portraits/boom-neutral.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/boom-neutral.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-boom-shocked-webp",
+      "path": "assets/web/portraits/boom-shocked.webp",
+      "format": "webp",
+      "bytes": 16384,
+      "sha256": "812e899a3e0f04b962a3d70f10f810e5470691499b8b81f7c5e6af52a9c2cb84",
+      "project_paths": [
+        "public/portraits/boom-shocked.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/boom-shocked.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-boom-smug-webp",
+      "path": "assets/web/portraits/boom-smug.webp",
+      "format": "webp",
+      "bytes": 16140,
+      "sha256": "381ccf76968b5e096dfcf4a9dce6ce07e072d1184b3349a8775073716ff4631d",
+      "project_paths": [
+        "public/portraits/boom-smug.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/boom-smug.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-brick-angry-webp",
+      "path": "assets/web/portraits/brick-angry.webp",
+      "format": "webp",
+      "bytes": 17216,
+      "sha256": "3deb84de31780661af1300b786371e7b1b240fef21caec77f7dafba403b819fb",
+      "project_paths": [
+        "public/portraits/brick-angry.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/brick-angry.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-brick-neutral-webp",
+      "path": "assets/web/portraits/brick-neutral.webp",
+      "format": "webp",
+      "bytes": 16482,
+      "sha256": "9943115cb4ef70081afc5df35fff3d43e977642c200aeb0fab238a5b6a971f3a",
+      "project_paths": [
+        "public/portraits/brick-neutral.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/brick-neutral.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-brick-shocked-webp",
+      "path": "assets/web/portraits/brick-shocked.webp",
+      "format": "webp",
+      "bytes": 16908,
+      "sha256": "02553bc19279d9e0cdeabc21e9d390ea69f0b28f70288ff31fb2e09079791e21",
+      "project_paths": [
+        "public/portraits/brick-shocked.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/brick-shocked.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-brick-smug-webp",
+      "path": "assets/web/portraits/brick-smug.webp",
+      "format": "webp",
+      "bytes": 16984,
+      "sha256": "aa54d489d721ea2a9b82e05918116ac535e32cad4129f43e9e989a881aac30b2",
+      "project_paths": [
+        "public/portraits/brick-smug.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/brick-smug.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-finch-angry-webp",
+      "path": "assets/web/portraits/finch-angry.webp",
+      "format": "webp",
+      "bytes": 15332,
+      "sha256": "9181b4182b8218ae076cabd0994d489ec6770e4591f02020d441c6d36e33359a",
+      "project_paths": [
+        "public/portraits/finch-angry.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/finch-angry.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-finch-neutral-webp",
+      "path": "assets/web/portraits/finch-neutral.webp",
+      "format": "webp",
+      "bytes": 15222,
+      "sha256": "467218020b24d435ff337197c4ae34e88bd672db62266913243d803130fb9e36",
+      "project_paths": [
+        "public/portraits/finch-neutral.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/finch-neutral.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-finch-shocked-webp",
+      "path": "assets/web/portraits/finch-shocked.webp",
+      "format": "webp",
+      "bytes": 14244,
+      "sha256": "d97189bea150cabe011c1a9be3f851b750de0651b36c74740284588af5b28922",
+      "project_paths": [
+        "public/portraits/finch-shocked.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/finch-shocked.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-finch-smug-webp",
+      "path": "assets/web/portraits/finch-smug.webp",
+      "format": "webp",
+      "bytes": 15386,
+      "sha256": "dad54c799984172399b1592ed4ba27081cb3dc288a67873848ebbf4a87e4384b",
+      "project_paths": [
+        "public/portraits/finch-smug.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/finch-smug.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-mags-angry-webp",
+      "path": "assets/web/portraits/mags-angry.webp",
+      "format": "webp",
+      "bytes": 12710,
+      "sha256": "741ee9ccd03454cca67ac323abd68e6ed290a0833ffa322cf760747fbf39ea70",
+      "project_paths": [
+        "public/portraits/mags-angry.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/mags-angry.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-mags-neutral-webp",
+      "path": "assets/web/portraits/mags-neutral.webp",
+      "format": "webp",
+      "bytes": 12444,
+      "sha256": "d47c4df7cd87f70dd41f59e6988fb3706f0561a6c3cda5431a5157ea49242587",
+      "project_paths": [
+        "public/portraits/mags-neutral.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/mags-neutral.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-mags-shocked-webp",
+      "path": "assets/web/portraits/mags-shocked.webp",
+      "format": "webp",
+      "bytes": 13132,
+      "sha256": "8c15f36092fea20f79cca7996ca31c53863e064061e4e6b4b306348d10ad4763",
+      "project_paths": [
+        "public/portraits/mags-shocked.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/mags-shocked.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-mags-smug-webp",
+      "path": "assets/web/portraits/mags-smug.webp",
+      "format": "webp",
+      "bytes": 12480,
+      "sha256": "0c420d0bcccabf920fea30d19d5bd166ccf0a19dc838341eb77650e1c9b8c485",
+      "project_paths": [
+        "public/portraits/mags-smug.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/mags-smug.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-nibbles-angry-webp",
+      "path": "assets/web/portraits/nibbles-angry.webp",
+      "format": "webp",
+      "bytes": 12084,
+      "sha256": "e038a601db2df3032075bc1665184218e49589efd78889a0409d83d80f8cb961",
+      "project_paths": [
+        "public/portraits/nibbles-angry.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/nibbles-angry.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.nibbles"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-nibbles-neutral-webp",
+      "path": "assets/web/portraits/nibbles-neutral.webp",
+      "format": "webp",
+      "bytes": 11980,
+      "sha256": "fd24779d56b286465bcbd8db50efe0358734bf5dc8d0b2aad80b71f0302b0fef",
+      "project_paths": [
+        "public/portraits/nibbles-neutral.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/nibbles-neutral.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.nibbles"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-nibbles-shocked-webp",
+      "path": "assets/web/portraits/nibbles-shocked.webp",
+      "format": "webp",
+      "bytes": 12640,
+      "sha256": "b0fe46c44d7683f8f3da686ae4712f925ae02436a75d2aa4606caff25efc0cef",
+      "project_paths": [
+        "public/portraits/nibbles-shocked.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/nibbles-shocked.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.nibbles"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-nibbles-smug-webp",
+      "path": "assets/web/portraits/nibbles-smug.webp",
+      "format": "webp",
+      "bytes": 12340,
+      "sha256": "197abf42711d8aea9b32fd4843c5b0de21820c1518c3309a0a0c45bda2c104d7",
+      "project_paths": [
+        "public/portraits/nibbles-smug.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/nibbles-smug.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.nibbles"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-pip-angry-webp",
+      "path": "assets/web/portraits/pip-angry.webp",
+      "format": "webp",
+      "bytes": 15018,
+      "sha256": "cd12df7d63a02e8e1edffac2e3d3d070539994818b613662cc82389206c20c12",
+      "project_paths": [
+        "public/portraits/pip-angry.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/pip-angry.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-pip-neutral-webp",
+      "path": "assets/web/portraits/pip-neutral.webp",
+      "format": "webp",
+      "bytes": 14960,
+      "sha256": "6c77cd653d2a1cee6ba5c2866d2af5d8180eae2a4cb34b2b077e01362f548ed6",
+      "project_paths": [
+        "public/portraits/pip-neutral.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/pip-neutral.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-pip-shocked-webp",
+      "path": "assets/web/portraits/pip-shocked.webp",
+      "format": "webp",
+      "bytes": 14850,
+      "sha256": "02a51fc5890eebef200f5dd8e5efa6b08a7a6ec8ed65527b5be366a97792426e",
+      "project_paths": [
+        "public/portraits/pip-shocked.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/pip-shocked.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-pip-smug-webp",
+      "path": "assets/web/portraits/pip-smug.webp",
+      "format": "webp",
+      "bytes": 15070,
+      "sha256": "7d5059062fe5d950adf373592e38c01ad19a8497532c2eae86a9b80e26f5b058",
+      "project_paths": [
+        "public/portraits/pip-smug.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/pip-smug.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-squeak-angry-webp",
+      "path": "assets/web/portraits/squeak-angry.webp",
+      "format": "webp",
+      "bytes": 16924,
+      "sha256": "061cc259643b4d410dbcfac1b4d87a1c7551509eb077b28bacbac5957576a7cf",
+      "project_paths": [
+        "public/portraits/squeak-angry.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/squeak-angry.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.squeak"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-squeak-neutral-webp",
+      "path": "assets/web/portraits/squeak-neutral.webp",
+      "format": "webp",
+      "bytes": 15774,
+      "sha256": "bf271bba297d564e274caa72dad5782aedf80b1161d61ebbaf8b389e27864d20",
+      "project_paths": [
+        "public/portraits/squeak-neutral.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/squeak-neutral.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.squeak"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-squeak-shocked-webp",
+      "path": "assets/web/portraits/squeak-shocked.webp",
+      "format": "webp",
+      "bytes": 16184,
+      "sha256": "b71ff7475d436dba90a3e4ef43310a855518cbbc4662ecd9fed45e475fd3aca3",
+      "project_paths": [
+        "public/portraits/squeak-shocked.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/squeak-shocked.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.squeak"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-squeak-smug-webp",
+      "path": "assets/web/portraits/squeak-smug.webp",
+      "format": "webp",
+      "bytes": 16422,
+      "sha256": "005f69c400c69360f1df40f0541d9b0aa71294bc7e2cdc1246ac67b2c0d28eaf",
+      "project_paths": [
+        "public/portraits/squeak-smug.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/squeak-smug.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.squeak"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-velvet-angry-webp",
+      "path": "assets/web/portraits/velvet-angry.webp",
+      "format": "webp",
+      "bytes": 15186,
+      "sha256": "61f69d708a31d84410e7e6f246504bac31637d4c407ed145186f9f11dfe32bd3",
+      "project_paths": [
+        "public/portraits/velvet-angry.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/velvet-angry.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.velvet"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-velvet-neutral-webp",
+      "path": "assets/web/portraits/velvet-neutral.webp",
+      "format": "webp",
+      "bytes": 15018,
+      "sha256": "696b1a14e62e48bb76d2edbb3340a5c722b4785edc244ac1876fbd8a40b3dc89",
+      "project_paths": [
+        "public/portraits/velvet-neutral.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/velvet-neutral.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.velvet"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-velvet-shocked-webp",
+      "path": "assets/web/portraits/velvet-shocked.webp",
+      "format": "webp",
+      "bytes": 14788,
+      "sha256": "38d35fa804d3a01a59d9fc5e161ea07d1d99938ccf0e5f91b0e345f750dcdde7",
+      "project_paths": [
+        "public/portraits/velvet-shocked.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/velvet-shocked.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.velvet"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    },
+    {
+      "id": "asset.web-portraits-velvet-smug-webp",
+      "path": "assets/web/portraits/velvet-smug.webp",
+      "format": "webp",
+      "bytes": 15244,
+      "sha256": "fabe42ebe239de7f35e972c3f3d1a707ddd4dc7f9cc3513a5487f9b6366216e2",
+      "project_paths": [
+        "public/portraits/velvet-smug.webp"
+      ],
+      "dimensions": "360x360",
+      "live_path": "/portraits/velvet-smug.webp",
+      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "provenance": "Web conversion of the matching file in assets/masters/",
+      "characters": [
+        "char.velvet"
+      ],
+      "items": [],
+      "purpose": "Character portrait",
+      "used_in_game": true
+    }
+  ]
+}

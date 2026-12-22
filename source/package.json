@@ -1,0 +1,10 @@
+{
+  "name": "honor-among-thieves",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/engine.test.js",
+    "sim": "node scripts/sim.js"
+  }
+}

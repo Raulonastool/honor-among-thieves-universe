@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Honor Among Thieves · Dev</title>
+<script src="https://bash.tv/bash/v1.js"></script>
+<style>
+body{font:15px/1.4 system-ui,sans-serif;background:#f3e7cc;color:#2b2420;margin:0;padding:16px;max-width:760px;margin:auto}
+h1{font-size:22px}h2{font-size:17px;margin-top:22px;border-bottom:1px solid #b9a57a}
+table{border-collapse:collapse;width:100%}td,th{padding:4px 6px;border-bottom:1px solid #d8c69c;text-align:left}
+input{font:inherit;padding:6px;width:100%;box-sizing:border-box}label{display:block;margin:6px 0}
+button{font:inherit;padding:8px 14px;margin-top:8px}.bad{color:#7d2a2e}.ok{color:#2f5a3e}code{background:#e8d8b2;padding:1px 4px}
+</style></head><body>
+<h1>Playtest dashboard</h1>
+<div id="out">Loading…</div>
+<h2>Balance config (applies to new matches)</h2>
+<form id="cfg"></form>
+<script>
+const KEYS={startingGold:'Starting gold per heist',stealAmount:'Theft amount',helpReward:'Help reward',caughtFine:'Caught-thief fine (0 = off)',pactBonus:'Mutual-help bonus (0 = off)',rounds:'Rounds',negotiationSeconds:'Negotiation seconds (incl. intro)',commitSeconds:'Decision deadline (s)',revealSeconds:'Reveal deadline (s)',resultsSeconds:'Results screen (s)'};
+const pct=(a,b)=>b?Math.round(a/b*100)+'%':'–';
+async function load(){
+  const d=await (await fetch('/api/dev/stats')).json(), a=d.analytics;
+  const started=a.multiplayerStarted, done=a.completed.multi, fb=a.feedback, fbt=fb.yes+fb.maybe+fb.no;
+  const pay=Object.entries(a.payoff).map(([k,v])=>`<tr><td>${k}</td><td>${a.actions.human[k]}</td><td>${a.actions.bot[k]}</td><td>${v.n?(v.sum/v.n).toFixed(2):'–'}</td></tr>`).join('');
+  const fa=a.firstActionMs.slice().sort((x,y)=>x-y), med=fa.length?Math.round(fa[fa.length>>1]/1000)+'s':'–';
+  const tot=Object.values(a.actions.human).reduce((x,y)=>x+y,0), dom=Object.entries(a.actions.human).find(([k,v])=>tot>=30&&v/tot>0.6);
+  document.getElementById('out').innerHTML=`
+  <h2>Hypotheses</h2><table>
+  <tr><td>Median time to first meaningful action (target &lt; 60s)</td><td>${med} (${fa.length} visits)</td></tr>
+  <tr><td>Invite joins (joins via link / total joins)</td><td>${a.joinsViaLink} / ${a.joins}</td></tr>
+  <tr><td>Multiplayer completion (target ≥ 80%)</td><td>${done} / ${started+a.rematches.multi} = ${pct(done,started+a.rematches.multi)}</td></tr>
+  <tr><td>Rematch rate (target ≥ 50%)</td><td>${a.rematches.multi} rematches / ${done} completed = ${pct(a.rematches.multi,done)}</td></tr>
+  <tr><td>Practice: started / completed / replays</td><td>${a.practiceStarted} / ${a.completed.practice} / ${a.rematches.practice}</td></tr>
+  <tr><td>"Play another heist with this crew?"</td><td>yes ${fb.yes} · maybe ${fb.maybe} · no ${fb.no} (${pct(fb.yes,fbt)} yes)</td></tr>
+  <tr><td>Newspapers shared</td><td>${a.shares}</td></tr>
+  <tr><td>Forfeits / absent decisions</td><td>${a.forfeits} / ${a.absents}</td></tr>
+  <tr><td>Dominant human action (&gt;60% of ≥30 picks)</td><td class="${dom?'bad':'ok'}">${dom?dom[0]+' '+pct(dom[1],tot):'none yet'}</td></tr>
+  </table>
+  <h2>Actions</h2><table><tr><th>Action</th><th>Human picks</th><th>Bot picks</th><th>Avg gold banked that round</th></tr>${pay}</table>
+  <p>Live rooms: ${d.rooms} ${JSON.stringify(d.roomsByPhase)}</p>`;
+  document.getElementById('cfg').innerHTML=Object.entries(KEYS).map(([k,l])=>`<label>${l} <small>(default ${d.defaults[k]})</small><input name="${k}" type="number" value="${d.config[k]}"></label>`).join('')+
+   `<label>Dev key <small>(in <code>data/dev-key.txt</code> on the server)</small><input name="key" type="password" autocomplete="off"></label><button>Save config</button> <span id="msg"></span>`;
+}
+document.getElementById('cfg').addEventListener('submit',async e=>{
+  e.preventDefault();const f=new FormData(e.target),config={};for(const k in KEYS)config[k]=Number(f.get(k));
+  const r=await fetch('/api/dev/config',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({key:f.get('key'),config})});
+  document.getElementById('msg').textContent=r.ok?'Saved. New matches use it.':'Wrong key.';
+});
+load();
+</script></body></html>

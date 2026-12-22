@@ -1,0 +1,1597 @@
+{
+  "schema": "hat-universe/characters@1",
+  "generated": "2026-12-22",
+  "id_rule": "char.<code_id>. IDs are permanent; never reuse one.",
+  "status_values": [
+    "established",
+    "conflicting",
+    "superseded",
+    "inferred"
+  ],
+  "group": {
+    "id": "party.the-party",
+    "name": "the party",
+    "status": "established",
+    "note": "No proper name exists. The text says \"party\"; version 1 said \"crew\". Whether all eight are one party is unresolved (CON-05)."
+  },
+  "playable": [
+    {
+      "id": "char.finch",
+      "code_id": "finch",
+      "name": "Finch",
+      "full_form": "Finch the Fox",
+      "aliases": [],
+      "species": "Fox",
+      "pronouns": "he/him",
+      "role": "The Self-Appointed Leader",
+      "status": "established",
+      "appearance": {
+        "species_look": "Orange fox, white muzzle and chest, dark-tipped ears, amber-brown eyes, long pointed snout.",
+        "proportions": "Lean; in the title scene he leans across the table with an open, presenting hand.",
+        "clothing": "Burgundy-red hooded cloak with gold trim and a round gold clasp over a white collared shirt; dark leather gloves and belt in the title scene.",
+        "props": "Sword at his side and a torn dungeon map with a red X in front of him (title scene).",
+        "vector": "Orange fox in a burgundy coat, green lining, gold earring, dagger hilt at the shoulder.",
+        "authority": "Painted portraits are what players see. \"vector\" describes the older drawn version, which is superseded.",
+        "body_reference": "title scene, seated"
+      },
+      "personality": {
+        "traits": [
+          "Charming",
+          "Self-important",
+          "Persuasive"
+        ],
+        "motivation": "Wants the biggest share and the credit.",
+        "flaw": "Cannot accept rejection (brief 1); takes credit for others' work.",
+        "speech": "Smooth, euphemistic, managerial: \"leadership fee\", \"trust exercise\", \"investment in me\".",
+        "basis": "Reading of the shipped quote, blurb and lines, plus brief 1 where stated."
+      },
+      "backstory": {
+        "established": "Drew the map, lost the map, took credit for the map.",
+        "origin_family_age": "not established"
+      },
+      "catchphrase": "I prefer the term 'leadership fee'.",
+      "blurb": "Drew the map, lost the map, took credit for the map. Has prepared a short speech on why he deserves the biggest share.",
+      "dialogue": {
+        "steal": "Leadership fee, collected.",
+        "fail": "That was a trust exercise. You passed.",
+        "robbed": "I am the one who robs people!",
+        "help": "Consider it an investment in me.",
+        "guard": "Nobody touches the cloak. Or the gold."
+      },
+      "title_scene_lines": [
+        "I drew the map, so technically it is all mine.",
+        "I have prepared a short speech about my share."
+      ],
+      "title_scene_note": null,
+      "possessions": [
+        "cloak",
+        "dungeon map (lost)"
+      ],
+      "gameplay_abilities": "none (all characters are cosmetic by design)",
+      "bot_behavior": {
+        "weights_help_steal_guard_per_1000": [
+          150,
+          600,
+          250
+        ],
+        "keeps_pacts_per_1000": 350,
+        "accepts_offers_per_1000": 950,
+        "offers_pacts_per_1000": 500,
+        "style": "opportunist",
+        "canon_note": "Tuning data. Useful as a personality hint, not stated to players as lore."
+      },
+      "relationships": [
+        {
+          "with": "party.the-party",
+          "type": "member",
+          "status": "established"
+        }
+      ],
+      "art": {
+        "portraits": {
+          "neutral": {
+            "master": "assets/masters/portraits/finch-neutral.png",
+            "web": "assets/web/portraits/finch-neutral.webp"
+          },
+          "smug": {
+            "master": "assets/masters/portraits/finch-smug.png",
+            "web": "assets/web/portraits/finch-smug.webp"
+          },
+          "shocked": {
+            "master": "assets/masters/portraits/finch-shocked.png",
+            "web": "assets/web/portraits/finch-shocked.webp"
+          },
+          "angry": {
+            "master": "assets/masters/portraits/finch-angry.png",
+            "web": "assets/web/portraits/finch-angry.webp"
+          }
+        },
+        "vector_legacy": [
+          "assets/vector/characters/finch-neutral.svg",
+          "assets/vector/characters/finch-happy.svg",
+          "assets/vector/characters/finch-shocked.svg",
+          "assets/vector/characters/finch-angry.svg",
+          "assets/vector/characters/finch-smug.svg",
+          "assets/vector/characters/finch-sad.svg"
+        ]
+      },
+      "original_prompts": {
+        "neutral": {
+          "record": "reference/image-prompts.json#11",
+          "prompt": "A character portrait that exactly matches the art style of the reference illustration: a polished animated-feature storybook look with clean confident ink outlines, cel-shading with soft painterly texture, simplified expressive cartoon animal faces with big readable eyes and eyebrows, warm golden candlelight rim lighting. Not photorealistic fur. Subject: the same orange fox rogue from the reference (white muzzle and chest, dark ear tips, burgundy-red hooded cloak with gold trim and a round gold clasp, white shirt collar). Head-and-shoulders bust, facing the viewer in slight three-quarter view, head centered in the frame with comfortable space around the ears so it can be cropped into a circle. Expression: neutral and confident, a calm faint smile. Background: soft out-of-focus warm tavern interior with a glowing fireplace, simple and dark toward the edges. No text, no border, square.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": "1024x1024",
+          "references": [
+            "https://3000-03hcy2dskhl7j8nemngioypf1.proxy.onbash.tv/art/ref-a.jpg"
+          ],
+          "timestamp": "2026-12-07T16:37:22.461Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png"
+          ]
+        },
+        "smug": {
+          "record": "reference/image-prompts.json#21",
+          "prompt": "Keep this exact character, outfit, art style, framing, pose, lighting and background identical. Change only the facial expression: smug and scheming — half-lidded eyes, one eyebrow raised, a wide sly toothy grin, like someone who just got away with it.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png"
+          ],
+          "timestamp": "2026-12-07T16:41:35.105Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzzi1e0nua1e8aia0it92.png"
+          ]
+        },
+        "shocked": {
+          "record": "reference/image-prompts.json#20",
+          "prompt": "Keep this exact character, outfit, art style, framing, pose, lighting and background identical. Change only the facial expression: utterly shocked and betrayed — eyes wide open with small pupils, eyebrows shot up high, ears flattened back, mouth wide open in a gasp.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png"
+          ],
+          "timestamp": "2026-12-07T16:40:53.241Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzul8wqncyfnzhygzh4y9.png"
+          ]
+        },
+        "angry": {
+          "record": "reference/image-prompts.json#22",
+          "prompt": "Keep this exact character, outfit, art style, framing, pose, lighting and background identical. Change only the facial expression: furious — eyebrows sharply angled down, eyes narrowed in a glare, teeth bared in a snarl, ears pinned back, cartoonishly angry.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png"
+          ],
+          "timestamp": "2026-12-07T16:41:35.105Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzzi3tmqaw1v46ahniqkf.png"
+          ]
+        }
+      },
+      "version_1": {
+        "role": "The Mastermind",
+        "quote": "I prefer the term redistribution.",
+        "blurb": "Charming, persuasive, burgundy coat. Cannot accept the word \"no\".",
+        "status": "superseded; source reference/story-v1-woodland-heist.js"
+      },
+      "inferred_not_canon": [],
+      "open_questions": [
+        "Where they come from",
+        "How they joined the party",
+        "Pairwise friendships and rivalries"
+      ],
+      "conflicts": [
+        "CON-12",
+        "CON-13"
+      ],
+      "sources": [
+        "source/shared/story.js",
+        "source/shared/bots.js",
+        "source/public/app.js",
+        "reference/brief-1-woodland-heist.md"
+      ]
+    },
+    {
+      "id": "char.brick",
+      "code_id": "brick",
+      "name": "Brick",
+      "full_form": "Brick the Badger",
+      "aliases": [],
+      "species": "Badger",
+      "pronouns": "he/him",
+      "role": "The Shield",
+      "status": "established",
+      "appearance": {
+        "species_look": "Badger with black-and-white striped face and heavy-lidded, tired eyes.",
+        "proportions": "The largest and broadest of the four painted together; arms around the coin pile.",
+        "clothing": "Dented round steel kettle helmet with a small knob, chainmail, large steel pauldrons, burgundy tabard; armored gauntlets in the title scene.",
+        "props": "Burgundy shield with a cream tower emblem behind him (title scene).",
+        "vector": "Grey badger, round helmet, steel shoulders, burgundy tabard with a small note or page on the chest.",
+        "authority": "Painted portraits are what players see. \"vector\" describes the older drawn version, which is superseded.",
+        "body_reference": "title scene, seated"
+      },
+      "personality": {
+        "traits": [
+          "Loyal",
+          "Weary",
+          "Sentimental"
+        ],
+        "motivation": "Keeps the party together and safe.",
+        "flaw": "Guilt; carries everyone's burdens.",
+        "speech": "Short, plain sentences. Apologetic when he steals.",
+        "basis": "Reading of the shipped quote, blurb and lines, plus brief 1 where stated."
+      },
+      "backstory": {
+        "established": "Carried the entire party out of the dungeon, twice. Wore the Boots of Questionable Escape in the dungeon and is still dizzy.",
+        "origin_family_age": "not established"
+      },
+      "catchphrase": "Nobody gets left behind. Again.",
+      "blurb": "Carried the entire party out of the dungeon. Twice. Writes sad poems about it in a very small notebook.",
+      "dialogue": {
+        "steal": "Sorry. I will write you a poem.",
+        "fail": "I was... just hugging the purse.",
+        "robbed": "This is going in the notebook.",
+        "help": "Behind the shield. Now.",
+        "guard": "Big shield. Small purse. Safe."
+      },
+      "title_scene_lines": [
+        "I carried everyone out. Twice.",
+        "Someone is counting the coins wrong. Again."
+      ],
+      "title_scene_note": null,
+      "possessions": [
+        "shield",
+        "very small notebook of sad poems"
+      ],
+      "gameplay_abilities": "none (all characters are cosmetic by design)",
+      "bot_behavior": {
+        "weights_help_steal_guard_per_1000": [
+          600,
+          120,
+          280
+        ],
+        "keeps_pacts_per_1000": 920,
+        "accepts_offers_per_1000": 850,
+        "offers_pacts_per_1000": 700,
+        "style": "protector",
+        "canon_note": "Tuning data. Useful as a personality hint, not stated to players as lore."
+      },
+      "relationships": [
+        {
+          "with": "party.the-party",
+          "type": "member",
+          "status": "established"
+        },
+        {
+          "with": "item.boots",
+          "type": "wore them in the dungeon",
+          "status": "established"
+        }
+      ],
+      "art": {
+        "portraits": {
+          "neutral": {
+            "master": "assets/masters/portraits/brick-neutral.png",
+            "web": "assets/web/portraits/brick-neutral.webp"
+          },
+          "smug": {
+            "master": "assets/masters/portraits/brick-smug.png",
+            "web": "assets/web/portraits/brick-smug.webp"
+          },
+          "shocked": {
+            "master": "assets/masters/portraits/brick-shocked.png",
+            "web": "assets/web/portraits/brick-shocked.webp"
+          },
+          "angry": {
+            "master": "assets/masters/portraits/brick-angry.png",
+            "web": "assets/web/portraits/brick-angry.webp"
+          }
+        },
+        "vector_legacy": [
+          "assets/vector/characters/brick-neutral.svg",
+          "assets/vector/characters/brick-happy.svg",
+          "assets/vector/characters/brick-shocked.svg",
+          "assets/vector/characters/brick-angry.svg",
+          "assets/vector/characters/brick-smug.svg",
+          "assets/vector/characters/brick-sad.svg"
+        ]
+      },
+      "original_prompts": {
+        "neutral": {
+          "record": "reference/image-prompts.json#12",
+          "prompt": "Character portrait in exactly the same art style, framing, lighting and background treatment as the first reference image (the fox portrait): animated-feature storybook look, clean ink outlines, cel-shading with soft painterly texture, simplified expressive cartoon animal face, warm candlelight rim light, soft blurred tavern fireplace background. Subject: the badger knight from the second reference image — black and white striped badger face, heavy-lidded tired eyes, wearing a dented round steel kettle helmet, chainmail coif and big steel plate pauldrons over a burgundy tabard. Gentle giant, grumpy but kind. Head-and-shoulders bust, slight three-quarter view, head centered with space around it so it can be cropped into a circle. Expression: neutral, calm and stoic, mouth closed. No text, no border, square.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": "1024x1024",
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png",
+            "https://3000-03hcy2dskhl7j8nemngioypf1.proxy.onbash.tv/art/ref-a.jpg"
+          ],
+          "timestamp": "2026-12-07T16:38:34.255Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzeawc3bnobkwsy0mq71j.png"
+          ]
+        },
+        "smug": {
+          "record": "reference/image-prompts.json#23",
+          "prompt": "Keep this exact character, outfit, helmet, art style, framing, pose, lighting and background identical. Change only the facial expression: smug and pleased with himself — half-lidded eyes, one eyebrow raised, a wide sly grin.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzeawc3bnobkwsy0mq71j.png"
+          ],
+          "timestamp": "2026-12-07T16:41:35.105Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzzi6k0ueou6xgbzv53ov.png"
+          ]
+        },
+        "shocked": {
+          "record": "reference/image-prompts.json#24",
+          "prompt": "Keep this exact character, outfit, helmet, art style, framing, pose, lighting and background identical. Change only the facial expression: utterly shocked and betrayed — eyes wide open with small pupils, eyebrows shot up high, mouth wide open in a gasp.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzeawc3bnobkwsy0mq71j.png"
+          ],
+          "timestamp": "2026-12-07T16:41:35.105Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzzhy75mvu6wmc5xk8a47.png"
+          ]
+        },
+        "angry": {
+          "record": "reference/image-prompts.json#25",
+          "prompt": "Keep this exact character, outfit, helmet, art style, framing, pose, lighting and background identical. Change only the facial expression: furious — eyebrows sharply angled down, eyes narrowed in a glare, teeth bared in a snarl, cartoonishly angry.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzeawc3bnobkwsy0mq71j.png"
+          ],
+          "timestamp": "2026-12-07T16:42:06.100Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi034sy1pbj84mp1dfni7b.png"
+          ]
+        }
+      },
+      "version_1": {
+        "role": "The Muscle",
+        "quote": "Nobody gets left behind. Again.",
+        "blurb": "Large, suspenders, intimidating. Writes poetry in a tiny notebook.",
+        "status": "superseded; source reference/story-v1-woodland-heist.js"
+      },
+      "inferred_not_canon": [
+        "The title art shows a tower on his shield. Nothing says what it represents."
+      ],
+      "open_questions": [
+        "Where they come from",
+        "How they joined the party",
+        "Pairwise friendships and rivalries"
+      ],
+      "conflicts": [
+        "CON-12",
+        "CON-13"
+      ],
+      "sources": [
+        "source/shared/story.js",
+        "source/shared/bots.js",
+        "source/public/app.js",
+        "reference/brief-1-woodland-heist.md"
+      ]
+    },
+    {
+      "id": "char.mags",
+      "code_id": "mags",
+      "name": "Mags",
+      "full_form": "Mags the Magpie",
+      "aliases": [],
+      "species": "Magpie",
+      "pronouns": "she/her",
+      "role": "The Bard",
+      "status": "established",
+      "appearance": {
+        "species_look": "Glossy black magpie, white cheek patch, short dark beak. Has hand-like feathered arms in the title scene.",
+        "proportions": "Slender and theatrical; head thrown back laughing in the title scene.",
+        "clothing": "Burgundy beret with a long peach plume, gold hoop earring, gold chain with a coin pendant, purple-and-burgundy doublet with puffy cream sleeves.",
+        "props": "Lute over the shoulder; holds up a red gem in the title scene.",
+        "vector": "Round black bird head, burgundy beret, blue-and-white body, necklace.",
+        "authority": "Painted portraits are what players see. \"vector\" describes the older drawn version, which is superseded.",
+        "body_reference": "title scene, seated"
+      },
+      "personality": {
+        "traits": [
+          "Theatrical",
+          "Vain",
+          "Distractible"
+        ],
+        "motivation": "Shiny things and being the hero of her own ballads.",
+        "flaw": "Pockets things; brief 1 says she sometimes steals without realizing.",
+        "speech": "Exclamations and song terms: verse, chorus, rhyme.",
+        "basis": "Reading of the shipped quote, blurb and lines, plus brief 1 where stated."
+      },
+      "backstory": {
+        "established": "Sings ballads of the party's heroism, mostly about herself.",
+        "origin_family_age": "not established"
+      },
+      "catchphrase": "Oh, was that yours? I wrote a song about it.",
+      "blurb": "Sings ballads of the party's heroism, mostly about herself. Appraises treasure by putting it in her pocket.",
+      "dialogue": {
+        "steal": "Ooh. Shiny. That's verse two.",
+        "fail": "I was only admiring it! Musically!",
+        "robbed": "Who took my shinies?! That rhymes with nothing!",
+        "help": "Nobody pecks my friends but me.",
+        "guard": "Mine. All mine. It's in the chorus."
+      },
+      "title_scene_lines": [
+        "La la la, nobody look in my pockets.",
+        "Verse three is about me finding all of this."
+      ],
+      "title_scene_note": null,
+      "possessions": [
+        "lute",
+        "shiny things in her pockets"
+      ],
+      "gameplay_abilities": "none (all characters are cosmetic by design)",
+      "bot_behavior": {
+        "weights_help_steal_guard_per_1000": [
+          333,
+          334,
+          333
+        ],
+        "keeps_pacts_per_1000": 500,
+        "accepts_offers_per_1000": 600,
+        "offers_pacts_per_1000": 400,
+        "style": "chaos",
+        "canon_note": "Tuning data. Useful as a personality hint, not stated to players as lore."
+      },
+      "relationships": [
+        {
+          "with": "party.the-party",
+          "type": "member",
+          "status": "established"
+        }
+      ],
+      "art": {
+        "portraits": {
+          "neutral": {
+            "master": "assets/masters/portraits/mags-neutral.png",
+            "web": "assets/web/portraits/mags-neutral.webp"
+          },
+          "smug": {
+            "master": "assets/masters/portraits/mags-smug.png",
+            "web": "assets/web/portraits/mags-smug.webp"
+          },
+          "shocked": {
+            "master": "assets/masters/portraits/mags-shocked.png",
+            "web": "assets/web/portraits/mags-shocked.webp"
+          },
+          "angry": {
+            "master": "assets/masters/portraits/mags-angry.png",
+            "web": "assets/web/portraits/mags-angry.webp"
+          }
+        },
+        "vector_legacy": [
+          "assets/vector/characters/mags-neutral.svg",
+          "assets/vector/characters/mags-happy.svg",
+          "assets/vector/characters/mags-shocked.svg",
+          "assets/vector/characters/mags-angry.svg",
+          "assets/vector/characters/mags-smug.svg",
+          "assets/vector/characters/mags-sad.svg"
+        ]
+      },
+      "original_prompts": {
+        "neutral": {
+          "record": "reference/image-prompts.json#19",
+          "prompt": "Character portrait in exactly the same art style, square framing, lighting and full-bleed background as the first reference image (the fox portrait): animated-feature storybook look, clean ink outlines, cel-shading with soft painterly texture, simplified expressive cartoon animal face, warm candlelight rim light, and the same soft out-of-focus tavern fireplace background filling the entire square edge to edge. Subject: the magpie bard from the second reference image — glossy black magpie with white cheek patch and a short dark beak, burgundy beret with a long peach feather plume, gold hoop earring, gold chain necklace with a coin pendant, purple-and-burgundy bard doublet with puffy cream sleeves, lute neck visible over one shoulder. Head-and-shoulders bust, slight three-quarter view, centered. Expression: neutral, eyes open, a pleased little smile. Absolutely no white background, no circle, no vignette shape, no text, no border.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": "1024x1024",
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png",
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzeb4dwgk3ohfkdatio66.png"
+          ],
+          "timestamp": "2026-12-07T16:40:15.022Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzq3yi2l3ny3cs2ddqvlo.png"
+          ]
+        },
+        "smug": {
+          "record": "reference/image-prompts.json#26",
+          "prompt": "Keep this exact character, outfit, beret, art style, framing, pose, lighting and background identical. Change only the facial expression: smug and scheming — half-lidded eyes, one eyebrow raised, beak curled in a sly self-satisfied smirk, like someone who just pocketed something.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzq3yi2l3ny3cs2ddqvlo.png"
+          ],
+          "timestamp": "2026-12-07T16:42:06.100Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi034ou8vh4run6urvk0wt.png"
+          ]
+        },
+        "shocked": {
+          "record": "reference/image-prompts.json#27",
+          "prompt": "Keep this exact character, outfit, beret, art style, framing, pose, lighting and background identical. Change only the facial expression: utterly shocked and betrayed — eyes wide open with small pupils, feathers on the head ruffled up, beak wide open in a gasp.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzq3yi2l3ny3cs2ddqvlo.png"
+          ],
+          "timestamp": "2026-12-07T16:42:06.100Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi034qta70c7kfoim1falq.png"
+          ]
+        },
+        "angry": {
+          "record": "reference/image-prompts.json#28",
+          "prompt": "Keep this exact character, outfit, beret, art style, framing, pose, lighting and background identical. Change only the facial expression: furious — brows sharply angled down, eyes narrowed in a glare, beak open in an angry squawk, head feathers bristling, cartoonishly angry.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzq3yi2l3ny3cs2ddqvlo.png"
+          ],
+          "timestamp": "2026-12-07T16:42:06.100Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi034x72smi2e52fvf4463.png"
+          ]
+        }
+      },
+      "version_1": {
+        "role": "The Pickpocket",
+        "quote": "Oh, was that yours?",
+        "blurb": "Fast hands, short attention span, collects anything shiny.",
+        "status": "superseded; source reference/story-v1-woodland-heist.js"
+      },
+      "inferred_not_canon": [
+        "Being \"The Bard\" plus the lute in art implies she plays it; no text names the instrument."
+      ],
+      "open_questions": [
+        "Where they come from",
+        "How they joined the party",
+        "Pairwise friendships and rivalries"
+      ],
+      "conflicts": [
+        "CON-12",
+        "CON-13"
+      ],
+      "sources": [
+        "source/shared/story.js",
+        "source/shared/bots.js",
+        "source/public/app.js",
+        "reference/brief-1-woodland-heist.md"
+      ]
+    },
+    {
+      "id": "char.pip",
+      "code_id": "pip",
+      "name": "Pip",
+      "full_form": "Pip the Mouse",
+      "aliases": [],
+      "species": "Mouse",
+      "pronouns": "they/them",
+      "role": "The Wizard (Third Year, Unfinished)",
+      "status": "established",
+      "appearance": {
+        "species_look": "Small pale grey-white mouse with very large round pink ears.",
+        "proportions": "The smallest of the four painted together; hat and ears make up much of the silhouette.",
+        "clothing": "Round gold wire spectacles; tall floppy midnight-blue wizard hat and matching robe with gold stars and trim.",
+        "props": "Magnifying glass and a stone carved with glowing runes (title scene).",
+        "vector": "Tan-grey mouse, starred blue hat, gold spectacles, a gold key at the collar.",
+        "authority": "Painted portraits are what players see. \"vector\" describes the older drawn version, which is superseded.",
+        "body_reference": "title scene, seated"
+      },
+      "personality": {
+        "traits": [
+          "Nerdy",
+          "Anxious",
+          "Over-prepared"
+        ],
+        "motivation": "Being ready for everything.",
+        "flaw": "Has a contingency for everything except success.",
+        "speech": "Clinical vocabulary: \"statistically\", \"calculated\", lettered plans.",
+        "basis": "Reading of the shipped quote, blurb and lines, plus brief 1 where stated."
+      },
+      "backstory": {
+        "established": "A third-year wizard who has not finished. Knows forty-seven spells; has cast two successfully.",
+        "origin_family_age": "not established"
+      },
+      "catchphrase": "Statistically, this is a terrible idea.",
+      "blurb": "Knows forty-seven spells and has successfully cast two. Has a contingency plan for everything except success.",
+      "dialogue": {
+        "steal": "Plan Q worked. Unbelievable.",
+        "fail": "Plan R, then.",
+        "robbed": "This was in none of my scrolls.",
+        "help": "I calculated you would need a ward.",
+        "guard": "Warded. Triple-warded. Quadruple."
+      },
+      "title_scene_lines": [
+        "I can explain the rock. I cannot explain the rock.",
+        "Technically that was a spell. A small one.",
+        "Forty-seven spells. Two worked. Both on purpose."
+      ],
+      "title_scene_note": null,
+      "possessions": [
+        "forty-seven spells",
+        "scrolls",
+        "wand (loading-screen tip)"
+      ],
+      "gameplay_abilities": "none (all characters are cosmetic by design)",
+      "bot_behavior": {
+        "weights_help_steal_guard_per_1000": [
+          200,
+          130,
+          670
+        ],
+        "keeps_pacts_per_1000": 800,
+        "accepts_offers_per_1000": 400,
+        "offers_pacts_per_1000": 150,
+        "style": "cautious",
+        "canon_note": "Tuning data. Useful as a personality hint, not stated to players as lore."
+      },
+      "relationships": [
+        {
+          "with": "party.the-party",
+          "type": "member",
+          "status": "established"
+        },
+        {
+          "with": "item.goblet",
+          "type": "drank from it (disputed, see CON-03)",
+          "status": "conflicting"
+        }
+      ],
+      "art": {
+        "portraits": {
+          "neutral": {
+            "master": "assets/masters/portraits/pip-neutral.png",
+            "web": "assets/web/portraits/pip-neutral.webp"
+          },
+          "smug": {
+            "master": "assets/masters/portraits/pip-smug.png",
+            "web": "assets/web/portraits/pip-smug.webp"
+          },
+          "shocked": {
+            "master": "assets/masters/portraits/pip-shocked.png",
+            "web": "assets/web/portraits/pip-shocked.webp"
+          },
+          "angry": {
+            "master": "assets/masters/portraits/pip-angry.png",
+            "web": "assets/web/portraits/pip-angry.webp"
+          }
+        },
+        "vector_legacy": [
+          "assets/vector/characters/pip-neutral.svg",
+          "assets/vector/characters/pip-happy.svg",
+          "assets/vector/characters/pip-shocked.svg",
+          "assets/vector/characters/pip-angry.svg",
+          "assets/vector/characters/pip-smug.svg",
+          "assets/vector/characters/pip-sad.svg"
+        ]
+      },
+      "original_prompts": {
+        "neutral": {
+          "record": "reference/image-prompts.json#14",
+          "prompt": "Character portrait in exactly the same art style, framing, lighting and background treatment as the first reference image (the fox portrait): animated-feature storybook look, clean ink outlines, cel-shading with soft painterly texture, simplified expressive cartoon animal face, warm candlelight rim light, soft blurred tavern fireplace background. Subject: the young mouse wizard from the second reference image — small pale grey-white mouse with very large round pink ears, round gold wire spectacles, wearing a tall floppy midnight-blue wizard hat covered in gold stars with gold trim and a matching starry midnight-blue robe. Eager, nerdy, a little anxious. Head-and-shoulders bust, slight three-quarter view, head and whole hat inside the frame with space around it so it can be cropped into a circle. Expression: neutral, curious, small mouth. No text, no border, square.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": "1024x1024",
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png",
+            "https://3000-03hcy2dskhl7j8nemngioypf1.proxy.onbash.tv/art/ref-b.jpg"
+          ],
+          "timestamp": "2026-12-07T16:38:34.255Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzeaym5te5miprimpm9up.png"
+          ]
+        },
+        "smug": {
+          "record": "reference/image-prompts.json#29",
+          "prompt": "Keep this exact character, outfit, wizard hat, glasses, art style, framing, pose, lighting and background identical. Change only the facial expression: smug and scheming — half-lidded eyes behind the glasses, one eyebrow raised, a sly self-satisfied grin.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzeaym5te5miprimpm9up.png"
+          ],
+          "timestamp": "2026-12-07T16:42:35.888Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi06mid4cbwf1kpncftzlq.png"
+          ]
+        },
+        "shocked": {
+          "record": "reference/image-prompts.json#30",
+          "prompt": "Keep this exact character, outfit, wizard hat, glasses, art style, framing, pose, lighting and background identical. Change only the facial expression: utterly shocked and betrayed — eyes huge behind the glasses with tiny pupils, eyebrows shot up, ears perked straight out, mouth wide open in a gasp.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzeaym5te5miprimpm9up.png"
+          ],
+          "timestamp": "2026-12-07T16:42:35.888Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi06nnj18q8k0h29r7upsb.png"
+          ]
+        },
+        "angry": {
+          "record": "reference/image-prompts.json#31",
+          "prompt": "Keep this exact character, outfit, wizard hat, glasses, art style, framing, pose, lighting and background identical. Change only the facial expression: furious — eyebrows sharply angled down, eyes narrowed in a glare behind the glasses, teeth gritted, cheeks puffed, cartoonishly angry.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzeaym5te5miprimpm9up.png"
+          ],
+          "timestamp": "2026-12-07T16:42:35.888Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi06mfbzt5caxihmoimg5g.png"
+          ]
+        }
+      },
+      "version_1": {
+        "role": "The Locksmith",
+        "quote": "Statistically, this is a terrible idea.",
+        "blurb": "Tiny, enormous spectacles, forty-seven contingency plans.",
+        "status": "superseded; source reference/story-v1-woodland-heist.js"
+      },
+      "inferred_not_canon": [],
+      "open_questions": [
+        "Where they come from",
+        "How they joined the party",
+        "Pairwise friendships and rivalries"
+      ],
+      "conflicts": [
+        "CON-03",
+        "CON-07",
+        "CON-12",
+        "CON-13"
+      ],
+      "sources": [
+        "source/shared/story.js",
+        "source/shared/bots.js",
+        "source/public/app.js",
+        "reference/brief-1-woodland-heist.md"
+      ]
+    },
+    {
+      "id": "char.velvet",
+      "code_id": "velvet",
+      "name": "Velvet",
+      "full_form": "Velvet the Cat",
+      "aliases": [],
+      "species": "Cat",
+      "pronouns": "she/her",
+      "role": "The Enchantress",
+      "status": "established",
+      "appearance": {
+        "species_look": "Dark slate-grey cat, cream muzzle and chest, bright green eyes.",
+        "proportions": "Slim and upright; bust only. No full-body art exists.",
+        "clothing": "Gold circlet with a dusty-rose gem, pearl necklace, off-shoulder plum and dusty-rose velvet gown with gold embroidery.",
+        "props": "None shown.",
+        "vector": "Purple-grey cat, YELLOW eyes, circlet with rose gem, pearls, burgundy dress.",
+        "authority": "Painted portraits are what players see. \"vector\" describes the older drawn version, which is superseded.",
+        "body_reference": "none; bust portraits only"
+      },
+      "personality": {
+        "traits": [
+          "Elegant",
+          "Flirtatious",
+          "Guarded"
+        ],
+        "motivation": "Secretly wants someone she can trust.",
+        "flaw": "Treats trust as weakness while craving it.",
+        "speech": "Says \"darling\". Refined disapproval: \"How vulgar\".",
+        "basis": "Reading of the shipped quote, blurb and lines, plus brief 1 where stated."
+      },
+      "backstory": {
+        "established": "Charmed a dragon into a nap and took its hoard.",
+        "origin_family_age": "not established"
+      },
+      "catchphrase": "Darling, trust is such an expensive habit.",
+      "blurb": "Charmed a dragon into a nap and its hoard into her purse. Secretly hopes someone will charm her back.",
+      "dialogue": {
+        "steal": "Darling, you looked so trusting.",
+        "fail": "How rude of you to be prepared.",
+        "robbed": "From ME? How vulgar.",
+        "help": "See? I can be lovely.",
+        "guard": "Paws off the pearls, darling."
+      },
+      "title_scene_lines": [
+        "Darling, I would never.",
+        "Trust me. Everyone else does. Briefly."
+      ],
+      "title_scene_note": "Lines exist in code but the character has no tap area on the title art, so players never see them.",
+      "possessions": [
+        "pearls",
+        "a dragon's hoard (in her purse)"
+      ],
+      "gameplay_abilities": "none (all characters are cosmetic by design)",
+      "bot_behavior": {
+        "weights_help_steal_guard_per_1000": [
+          300,
+          350,
+          350
+        ],
+        "keeps_pacts_per_1000": 650,
+        "accepts_offers_per_1000": 700,
+        "offers_pacts_per_1000": 500,
+        "style": "adaptive",
+        "canon_note": "Tuning data. Useful as a personality hint, not stated to players as lore."
+      },
+      "relationships": [
+        {
+          "with": "party.the-party",
+          "type": "member",
+          "status": "established"
+        }
+      ],
+      "art": {
+        "portraits": {
+          "neutral": {
+            "master": "assets/masters/portraits/velvet-neutral.png",
+            "web": "assets/web/portraits/velvet-neutral.webp"
+          },
+          "smug": {
+            "master": "assets/masters/portraits/velvet-smug.png",
+            "web": "assets/web/portraits/velvet-smug.webp"
+          },
+          "shocked": {
+            "master": "assets/masters/portraits/velvet-shocked.png",
+            "web": "assets/web/portraits/velvet-shocked.webp"
+          },
+          "angry": {
+            "master": "assets/masters/portraits/velvet-angry.png",
+            "web": "assets/web/portraits/velvet-angry.webp"
+          }
+        },
+        "vector_legacy": [
+          "assets/vector/characters/velvet-neutral.svg",
+          "assets/vector/characters/velvet-happy.svg",
+          "assets/vector/characters/velvet-shocked.svg",
+          "assets/vector/characters/velvet-angry.svg",
+          "assets/vector/characters/velvet-smug.svg",
+          "assets/vector/characters/velvet-sad.svg"
+        ]
+      },
+      "original_prompts": {
+        "neutral": {
+          "record": "reference/image-prompts.json#15",
+          "prompt": "Character portrait in exactly the same art style, framing, lighting and background treatment as the reference image (the fox portrait): animated-feature storybook look, clean ink outlines, cel-shading with soft painterly texture, simplified expressive cartoon animal face, warm candlelight rim light, soft blurred tavern fireplace background. Subject: Velvet, an elegant enchantress cat — sleek dark slate-grey fur with a cream muzzle and chest, bright green eyes, a delicate gold circlet with a dusty-rose gem on her forehead, a strand of pearls, an off-shoulder plum and dusty-rose velvet gown with gold embroidery. Glamorous and charming. Head-and-shoulders bust, slight three-quarter view, head centered with space around the ears so it can be cropped into a circle. Expression: neutral, poised, half-lidded eyes, faint knowing smile. No text, no border, square.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": "1024x1024",
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png"
+          ],
+          "timestamp": "2026-12-07T16:38:34.255Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzeb9p5439w0184z1y5lf.png"
+          ]
+        },
+        "smug": {
+          "record": "reference/image-prompts.json#32",
+          "prompt": "Keep this exact character, outfit, circlet, art style, framing, pose, lighting and background identical. Change only the facial expression: smug and scheming — half-lidded green eyes, one eyebrow raised, a wide sly cat grin, like she just got away with it.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzeb9p5439w0184z1y5lf.png"
+          ],
+          "timestamp": "2026-12-07T16:42:35.888Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi06nl3k5cg1ekef3ygdds.png"
+          ]
+        },
+        "shocked": {
+          "record": "reference/image-prompts.json#33",
+          "prompt": "Keep this exact character, outfit, circlet, art style, framing, pose, lighting and background identical. Change only the facial expression: utterly shocked and betrayed — green eyes wide open with tiny pupils, eyebrows shot up, ears flattened back, mouth wide open in a gasp.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzeb9p5439w0184z1y5lf.png"
+          ],
+          "timestamp": "2026-12-07T16:43:54.742Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi0fv997a30rj5gd9kj74p.png"
+          ]
+        },
+        "angry": {
+          "record": "reference/image-prompts.json#34",
+          "prompt": "Keep this exact character, outfit, circlet, art style, framing, pose, lighting and background identical. Change only the facial expression: furious — eyebrows sharply angled down, eyes narrowed to slits, fangs bared in a hiss, ears pinned back, cartoonishly angry.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzeb9p5439w0184z1y5lf.png"
+          ],
+          "timestamp": "2026-12-07T16:43:54.742Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi0fv4uodf083molzq2klm.png"
+          ]
+        }
+      },
+      "version_1": {
+        "role": "The Con Artist",
+        "quote": "Darling, trust is such an expensive habit.",
+        "blurb": "Elegant, pearls, velvet stole. Secretly wants someone to trust.",
+        "status": "superseded; source reference/story-v1-woodland-heist.js"
+      },
+      "inferred_not_canon": [],
+      "open_questions": [
+        "Where they come from",
+        "How they joined the party",
+        "Pairwise friendships and rivalries"
+      ],
+      "conflicts": [
+        "CON-08",
+        "CON-12",
+        "CON-13"
+      ],
+      "sources": [
+        "source/shared/story.js",
+        "source/shared/bots.js",
+        "source/public/app.js",
+        "reference/brief-1-woodland-heist.md"
+      ]
+    },
+    {
+      "id": "char.boom",
+      "code_id": "boom",
+      "name": "Boom",
+      "full_form": "Boom the Toad",
+      "aliases": [],
+      "species": "Toad",
+      "pronouns": "he/him",
+      "role": "The Alchemist",
+      "status": "established",
+      "appearance": {
+        "species_look": "Round olive-green warty toad, darker spots, pale yellow belly and throat, soot smudges, no eyebrow hair.",
+        "proportions": "Wide head with almost no neck, heavy arms; bust only.",
+        "clothing": "Brass goggles pushed up on the forehead, scorched brown leather apron.",
+        "props": "Bandolier of small glowing potion vials (purple, green, orange).",
+        "vector": "Flat wide green toad, goggles, brown apron with hanging vials.",
+        "authority": "Painted portraits are what players see. \"vector\" describes the older drawn version, which is superseded.",
+        "body_reference": "none; bust portraits only"
+      },
+      "personality": {
+        "traits": [
+          "Cheerful",
+          "Chaotic",
+          "Enthusiastic"
+        ],
+        "motivation": "Opening things, preferably loudly.",
+        "flaw": "No sense of proportion.",
+        "speech": "\"Good news!\" / \"Bad news!\" constructions.",
+        "basis": "Reading of the shipped quote, blurb and lines, plus brief 1 where stated."
+      },
+      "backstory": {
+        "established": "Opened every locked door in the dungeon, and several walls.",
+        "origin_family_age": "not established"
+      },
+      "catchphrase": "Good news! There's no longer a door.",
+      "blurb": "Opened every locked door in the dungeon, and several walls. Eyebrows sold separately.",
+      "dialogue": {
+        "steal": "Good news! Your purse is lighter!",
+        "fail": "Huh. It did not go boom.",
+        "robbed": "Bad news! It was me who got robbed!",
+        "help": "I am your door now. A big door.",
+        "guard": "I rigged my purse. Kidding. Mostly."
+      },
+      "title_scene_lines": [],
+      "title_scene_note": null,
+      "possessions": [
+        "goggles",
+        "potions (art and prompt only)"
+      ],
+      "gameplay_abilities": "none (all characters are cosmetic by design)",
+      "bot_behavior": {
+        "weights_help_steal_guard_per_1000": [
+          200,
+          550,
+          250
+        ],
+        "keeps_pacts_per_1000": 550,
+        "accepts_offers_per_1000": 800,
+        "offers_pacts_per_1000": 300,
+        "style": "chaos",
+        "canon_note": "Tuning data. Useful as a personality hint, not stated to players as lore."
+      },
+      "relationships": [
+        {
+          "with": "party.the-party",
+          "type": "member",
+          "status": "established"
+        }
+      ],
+      "art": {
+        "portraits": {
+          "neutral": {
+            "master": "assets/masters/portraits/boom-neutral.png",
+            "web": "assets/web/portraits/boom-neutral.webp"
+          },
+          "smug": {
+            "master": "assets/masters/portraits/boom-smug.png",
+            "web": "assets/web/portraits/boom-smug.webp"
+          },
+          "shocked": {
+            "master": "assets/masters/portraits/boom-shocked.png",
+            "web": "assets/web/portraits/boom-shocked.webp"
+          },
+          "angry": {
+            "master": "assets/masters/portraits/boom-angry.png",
+            "web": "assets/web/portraits/boom-angry.webp"
+          }
+        },
+        "vector_legacy": [
+          "assets/vector/characters/boom-neutral.svg",
+          "assets/vector/characters/boom-happy.svg",
+          "assets/vector/characters/boom-shocked.svg",
+          "assets/vector/characters/boom-angry.svg",
+          "assets/vector/characters/boom-smug.svg",
+          "assets/vector/characters/boom-sad.svg"
+        ]
+      },
+      "original_prompts": {
+        "neutral": {
+          "record": "reference/image-prompts.json#16",
+          "prompt": "Character portrait in exactly the same art style, framing, lighting and background treatment as the reference image (the fox portrait): animated-feature storybook look, clean ink outlines, cel-shading with soft painterly texture, simplified expressive cartoon animal face, warm candlelight rim light, soft blurred tavern fireplace background. Subject: Boom, a cheerful toad alchemist — round olive-green warty toad with darker green spots and a pale yellow belly, wide grin, no eyebrows (singed off), brass goggles pushed up on his forehead, a little soot on his cheeks, a scorched brown leather apron and a bandolier of small glowing potion vials (purple, green, orange). Chaotic and delighted. Head-and-shoulders bust, slight three-quarter view, head centered with space around it so it can be cropped into a circle. Expression: neutral, content, mouth closed in a wide calm line. No text, no border, square.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": "1024x1024",
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png"
+          ],
+          "timestamp": "2026-12-07T16:39:07.549Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7dkakshyjyff0rqnre.png"
+          ]
+        },
+        "smug": {
+          "record": "reference/image-prompts.json#35",
+          "prompt": "Keep this exact character, outfit, goggles, art style, framing, pose, lighting and background identical. Change only the facial expression: smug and scheming — half-lidded eyes, a huge sly wide toad grin, like he just got away with it.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7dkakshyjyff0rqnre.png"
+          ],
+          "timestamp": "2026-12-07T16:43:54.742Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi0fve49j6afysy0445pel.png"
+          ]
+        },
+        "shocked": {
+          "record": "reference/image-prompts.json#36",
+          "prompt": "Keep this exact character, outfit, goggles, art style, framing, pose, lighting and background identical. Change only the facial expression: utterly shocked and betrayed — bulging eyes wide open with tiny pupils, mouth wide open in a gasp, throat puffed.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7dkakshyjyff0rqnre.png"
+          ],
+          "timestamp": "2026-12-07T16:43:54.742Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi0fv6tmlcodi8whbnpyqv.png"
+          ]
+        },
+        "angry": {
+          "record": "reference/image-prompts.json#37",
+          "prompt": "Keep this exact character, outfit, goggles, art style, framing, pose, lighting and background identical. Change only the facial expression: furious — heavy angry brow ridges angled down, eyes narrowed in a glare, wide mouth in a gritted-teeth grimace, cartoonishly angry.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7dkakshyjyff0rqnre.png"
+          ],
+          "timestamp": "2026-12-07T16:44:27.178Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi0jo26dbh7hj30dhqrk8p.png"
+          ]
+        }
+      },
+      "version_1": {
+        "role": "The Demolitionist",
+        "quote": "Good news! There's no longer a door.",
+        "blurb": "Cheerful, goggles, permanently sooty. Solves locks with enthusiasm.",
+        "status": "superseded; source reference/story-v1-woodland-heist.js"
+      },
+      "inferred_not_canon": [],
+      "open_questions": [
+        "Where they come from",
+        "How they joined the party",
+        "Pairwise friendships and rivalries"
+      ],
+      "conflicts": [
+        "CON-08",
+        "CON-12",
+        "CON-13"
+      ],
+      "sources": [
+        "source/shared/story.js",
+        "source/shared/bots.js",
+        "source/public/app.js",
+        "reference/brief-1-woodland-heist.md"
+      ]
+    },
+    {
+      "id": "char.nibbles",
+      "code_id": "nibbles",
+      "name": "Nibbles",
+      "full_form": "Nibbles the Rabbit",
+      "aliases": [],
+      "species": "Rabbit",
+      "pronouns": "they/them",
+      "role": "The Cleric",
+      "status": "established",
+      "appearance": {
+        "species_look": "Warm tan rabbit, cream muzzle, pink nose, two visible front teeth, long upright ears.",
+        "proportions": "Slim; ears add roughly a head of height; bust only.",
+        "clothing": "High-collared cream cleric robe, deep evergreen stole.",
+        "props": "Gold sun-disc pendant on a cord.",
+        "vector": "Paler rabbit with a cream-and-gold headband that is NOT in the painting; green stole, sun emblem.",
+        "authority": "Painted portraits are what players see. \"vector\" describes the older drawn version, which is superseded.",
+        "body_reference": "none; bust portraits only"
+      },
+      "personality": {
+        "traits": [
+          "Polite",
+          "Rule-bound",
+          "Quietly mercenary"
+        ],
+        "motivation": "Doing everything by the Holy Handbook.",
+        "flaw": "Invoices for kindness.",
+        "speech": "Citations, paperwork and blessings with a price.",
+        "basis": "Reading of the shipped quote, blurb and lines, plus brief 1 where stated."
+      },
+      "backstory": {
+        "established": "Heals anyone who asks and invoices for bandages (two gold).",
+        "origin_family_age": "not established"
+      },
+      "catchphrase": "We're adventurers, not animals.",
+      "blurb": "Heals anyone who asks, follows every rule in the Holy Handbook, and invoices for bandages.",
+      "dialogue": {
+        "steal": "Robbed you, strictly by the book.",
+        "fail": "The Handbook forbids it, apparently.",
+        "robbed": "Please file a complaint with the temple.",
+        "help": "Bless you. That will be two gold.",
+        "guard": "Sanctuary. Page twelve."
+      },
+      "title_scene_lines": [],
+      "title_scene_note": null,
+      "possessions": [
+        "Holy Handbook",
+        "blessed bandages"
+      ],
+      "gameplay_abilities": "none (all characters are cosmetic by design)",
+      "bot_behavior": {
+        "weights_help_steal_guard_per_1000": [
+          450,
+          150,
+          400
+        ],
+        "keeps_pacts_per_1000": 850,
+        "accepts_offers_per_1000": 700,
+        "offers_pacts_per_1000": 450,
+        "style": "protector",
+        "canon_note": "Tuning data. Useful as a personality hint, not stated to players as lore."
+      },
+      "relationships": [
+        {
+          "with": "party.the-party",
+          "type": "member",
+          "status": "established"
+        }
+      ],
+      "art": {
+        "portraits": {
+          "neutral": {
+            "master": "assets/masters/portraits/nibbles-neutral.png",
+            "web": "assets/web/portraits/nibbles-neutral.webp"
+          },
+          "smug": {
+            "master": "assets/masters/portraits/nibbles-smug.png",
+            "web": "assets/web/portraits/nibbles-smug.webp"
+          },
+          "shocked": {
+            "master": "assets/masters/portraits/nibbles-shocked.png",
+            "web": "assets/web/portraits/nibbles-shocked.webp"
+          },
+          "angry": {
+            "master": "assets/masters/portraits/nibbles-angry.png",
+            "web": "assets/web/portraits/nibbles-angry.webp"
+          }
+        },
+        "vector_legacy": [
+          "assets/vector/characters/nibbles-neutral.svg",
+          "assets/vector/characters/nibbles-happy.svg",
+          "assets/vector/characters/nibbles-shocked.svg",
+          "assets/vector/characters/nibbles-angry.svg",
+          "assets/vector/characters/nibbles-smug.svg",
+          "assets/vector/characters/nibbles-sad.svg"
+        ]
+      },
+      "original_prompts": {
+        "neutral": {
+          "record": "reference/image-prompts.json#17",
+          "prompt": "Character portrait in exactly the same art style, framing, lighting and background treatment as the reference image (the fox portrait): animated-feature storybook look, clean ink outlines, cel-shading with soft painterly texture, simplified expressive cartoon animal face, warm candlelight rim light, soft blurred tavern fireplace background. Subject: Nibbles, a polite rabbit cleric — soft warm tan rabbit with a cream muzzle, pink nose, two small front teeth, long upright ears, wearing a simple cream-white cleric robe with a deep evergreen stole over the shoulders and a gold sun-disc pendant on a cord. Earnest, rule-following, secretly sharp. Head-and-shoulders bust, slight three-quarter view, the head and full length of both ears inside the frame so it can be cropped into a circle. Expression: neutral, polite and attentive, mouth closed. No text, no border, square.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": "1024x1024",
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png"
+          ],
+          "timestamp": "2026-12-07T16:39:07.549Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7fovomgj2w13chny2l.png"
+          ]
+        },
+        "smug": {
+          "record": "reference/image-prompts.json#38",
+          "prompt": "Keep this exact character, outfit, art style, framing, pose, lighting and background identical. Change only the facial expression: smug and scheming — half-lidded eyes, one eyebrow raised, a sly self-satisfied buck-toothed grin, like she just got away with it.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7fovomgj2w13chny2l.png"
+          ],
+          "timestamp": "2026-12-07T16:44:27.178Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi0jo4m06ds737u1zyhp0p.png"
+          ]
+        },
+        "shocked": {
+          "record": "reference/image-prompts.json#39",
+          "prompt": "Keep this exact character, outfit, art style, framing, pose, lighting and background identical. Change only the facial expression: utterly shocked and betrayed — eyes wide open with tiny pupils, eyebrows shot up, long ears straight up and stiff, mouth wide open in a gasp showing the two front teeth.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7fovomgj2w13chny2l.png"
+          ],
+          "timestamp": "2026-12-07T16:44:27.178Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi0jo719euy8u8mtay6s7m.png"
+          ]
+        },
+        "angry": {
+          "record": "reference/image-prompts.json#40",
+          "prompt": "Keep this exact character, outfit, art style, framing, pose, lighting and background identical. Change only the facial expression: furious — eyebrows sharply angled down, eyes narrowed in a glare, nose scrunched, teeth gritted, ears angled back, cartoonishly angry.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7fovomgj2w13chny2l.png"
+          ],
+          "timestamp": "2026-12-07T16:44:27.178Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi0jnzlhp116cj3qnynch2.png"
+          ]
+        }
+      },
+      "version_1": {
+        "role": "The Getaway Driver",
+        "quote": "We're criminals, not animals.",
+        "blurb": "Drives the getaway cart. Always signals. Never speeds.",
+        "status": "superseded; source reference/story-v1-woodland-heist.js"
+      },
+      "inferred_not_canon": [],
+      "open_questions": [
+        "Where they come from",
+        "How they joined the party",
+        "Pairwise friendships and rivalries"
+      ],
+      "conflicts": [
+        "CON-04",
+        "CON-08",
+        "CON-12",
+        "CON-13"
+      ],
+      "sources": [
+        "source/shared/story.js",
+        "source/shared/bots.js",
+        "source/public/app.js",
+        "reference/brief-1-woodland-heist.md"
+      ]
+    },
+    {
+      "id": "char.squeak",
+      "code_id": "squeak",
+      "name": "Squeak",
+      "full_form": "Squeak the Rat",
+      "aliases": [],
+      "species": "Rat",
+      "pronouns": "he/him",
+      "role": "The Quartermaster",
+      "status": "established",
+      "appearance": {
+        "species_look": "Grey rat, pink ears, long whiskers, narrow beady eyes.",
+        "proportions": "Lean narrow face; bust only.",
+        "clothing": "Dark brown felt hat with an evergreen feather, brown leather jerkin covered in buckled pouches.",
+        "props": "White quill behind the ear, rolled scroll strapped to the chest.",
+        "vector": "Grey rat, brown hat with green feather and a paper note tucked in the band, orange-brown coat.",
+        "authority": "Painted portraits are what players see. \"vector\" describes the older drawn version, which is superseded.",
+        "body_reference": "none; bust portraits only"
+      },
+      "personality": {
+        "traits": [
+          "Pedantic",
+          "Suspicious",
+          "Bookish"
+        ],
+        "motivation": "Winning through the contract.",
+        "flaw": "Over-relies on small print. (In version 1 he could not keep a secret.)",
+        "speech": "Clause numbers and ledger language.",
+        "basis": "Reading of the shipped quote, blurb and lines, plus brief 1 where stated."
+      },
+      "backstory": {
+        "established": "Wrote the party contract, which nobody else read. Read it twelve times.",
+        "origin_family_age": "not established"
+      },
+      "catchphrase": "You didn't read the small print. Nobody does.",
+      "blurb": "Wrote the party contract. Nobody read it. He read it twelve times, especially the part about shares.",
+      "dialogue": {
+        "steal": "Clause nine. Look it up.",
+        "fail": "Someone read the contract. Unprecedented.",
+        "robbed": "This violates at least four clauses!",
+        "help": "Psst. You are covered. Clause two.",
+        "guard": "Inventory locked. Ledger balanced."
+      },
+      "title_scene_lines": [],
+      "title_scene_note": null,
+      "possessions": [
+        "party contract",
+        "ledger",
+        "inventory"
+      ],
+      "gameplay_abilities": "none (all characters are cosmetic by design)",
+      "bot_behavior": {
+        "weights_help_steal_guard_per_1000": [
+          300,
+          400,
+          300
+        ],
+        "keeps_pacts_per_1000": 500,
+        "accepts_offers_per_1000": 650,
+        "offers_pacts_per_1000": 350,
+        "style": "opportunist",
+        "canon_note": "Tuning data. Useful as a personality hint, not stated to players as lore."
+      },
+      "relationships": [
+        {
+          "with": "party.the-party",
+          "type": "member",
+          "status": "established"
+        }
+      ],
+      "art": {
+        "portraits": {
+          "neutral": {
+            "master": "assets/masters/portraits/squeak-neutral.png",
+            "web": "assets/web/portraits/squeak-neutral.webp"
+          },
+          "smug": {
+            "master": "assets/masters/portraits/squeak-smug.png",
+            "web": "assets/web/portraits/squeak-smug.webp"
+          },
+          "shocked": {
+            "master": "assets/masters/portraits/squeak-shocked.png",
+            "web": "assets/web/portraits/squeak-shocked.webp"
+          },
+          "angry": {
+            "master": "assets/masters/portraits/squeak-angry.png",
+            "web": "assets/web/portraits/squeak-angry.webp"
+          }
+        },
+        "vector_legacy": [
+          "assets/vector/characters/squeak-neutral.svg",
+          "assets/vector/characters/squeak-happy.svg",
+          "assets/vector/characters/squeak-shocked.svg",
+          "assets/vector/characters/squeak-angry.svg",
+          "assets/vector/characters/squeak-smug.svg",
+          "assets/vector/characters/squeak-sad.svg"
+        ]
+      },
+      "original_prompts": {
+        "neutral": {
+          "record": "reference/image-prompts.json#18",
+          "prompt": "Character portrait in exactly the same art style, framing, lighting and background treatment as the reference image (the fox portrait): animated-feature storybook look, clean ink outlines, cel-shading with soft painterly texture, simplified expressive cartoon animal face, warm candlelight rim light, soft blurred tavern fireplace background. Subject: Squeak, a fussy rat quartermaster — grey rat with pink ears and long whiskers, narrow beady eyes, wearing a dark brown felt hat with a small evergreen feather, a quill pen tucked behind one ear, a brown leather jerkin with lots of little buckled pouches and a rolled contract scroll tucked in the strap. Bookkeeper energy, suspicious. Head-and-shoulders bust, slight three-quarter view, head and hat centered with space around it so it can be cropped into a circle. Expression: neutral, appraising, mouth closed. No text, no border, square.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": "1024x1024",
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png"
+          ],
+          "timestamp": "2026-12-07T16:39:07.549Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7blbynm3fjr7gcaewj.png"
+          ]
+        },
+        "smug": {
+          "record": "reference/image-prompts.json#41",
+          "prompt": "Keep this exact character, outfit, hat, art style, framing, pose, lighting and background identical. Change only the facial expression: smug and scheming — half-lidded beady eyes, one eyebrow raised, a sly toothy grin, like he just found a loophole in the contract.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7blbynm3fjr7gcaewj.png"
+          ],
+          "timestamp": "2026-12-07T16:44:56.725Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi0n4qdsfdz14xv33gqqq6.png"
+          ]
+        },
+        "shocked": {
+          "record": "reference/image-prompts.json#42",
+          "prompt": "Keep this exact character, outfit, hat, art style, framing, pose, lighting and background identical. Change only the facial expression: utterly shocked and betrayed — eyes wide open with tiny pupils, eyebrows shot up, whiskers sticking straight out, mouth wide open in a gasp.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7blbynm3fjr7gcaewj.png"
+          ],
+          "timestamp": "2026-12-07T16:44:56.725Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi0n4ok5rc9h45jnxiqqxk.png"
+          ]
+        },
+        "angry": {
+          "record": "reference/image-prompts.json#43",
+          "prompt": "Keep this exact character, outfit, hat, art style, framing, pose, lighting and background identical. Change only the facial expression: furious — eyebrows sharply angled down, eyes narrowed in a glare, teeth bared in a snarl, ears pinned back, cartoonishly angry.",
+          "model": "not recorded (call relied on the tool default)",
+          "size": null,
+          "references": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7blbynm3fjr7gcaewj.png"
+          ],
+          "timestamp": "2026-12-07T16:44:56.725Z",
+          "output_urls": [
+            "https://user-uploads.bashcdn.com/agent-generated/03hdi0n4m4sh646vwapptufs9.png"
+          ]
+        }
+      },
+      "version_1": {
+        "role": "The Informant",
+        "quote": "You didn't hear it from me. Probably.",
+        "blurb": "Knows everything. Tells everyone. Hat full of notes.",
+        "status": "superseded; source reference/story-v1-woodland-heist.js"
+      },
+      "inferred_not_canon": [],
+      "open_questions": [
+        "Where they come from",
+        "How they joined the party",
+        "Pairwise friendships and rivalries"
+      ],
+      "conflicts": [
+        "CON-08",
+        "CON-12",
+        "CON-13"
+      ],
+      "sources": [
+        "source/shared/story.js",
+        "source/shared/bots.js",
+        "source/public/app.js",
+        "reference/brief-1-woodland-heist.md"
+      ]
+    }
+  ],
+  "mentioned_only": [
+    {
+      "id": "npc.unqualified-king",
+      "name": "The Unqualified King",
+      "known_facts": "Former owner of the crown; \"by every account, not qualified\". Says he will \"just wear a hat\".",
+      "linked_to": "item.crown",
+      "appearance": "none exists",
+      "status": "established as a passing mention only"
+    },
+    {
+      "id": "npc.tavern-keeper",
+      "name": "The tavern keeper",
+      "known_facts": "Runs or minds the tavern; suspicious when nobody steals. Never named or shown.",
+      "linked_to": "loc.crooked-spoon",
+      "appearance": "none exists",
+      "status": "established as a passing mention only"
+    },
+    {
+      "id": "npc.dragon",
+      "name": "The dragon",
+      "known_facts": "Charmed into a nap by Velvet, who took its hoard. Commentary also says the party met \"a real one\".",
+      "linked_to": "char.velvet",
+      "appearance": "none exists",
+      "status": "established as a passing mention only"
+    },
+    {
+      "id": "npc.three-trolls",
+      "name": "Three trolls",
+      "known_facts": "Guarded the rock, along with a riddle.",
+      "linked_to": "item.rock",
+      "appearance": "none exists",
+      "status": "established as a passing mention only"
+    },
+    {
+      "id": "npc.appraiser",
+      "name": "The appraiser",
+      "known_facts": "Fainted on seeing the rock.",
+      "linked_to": "item.rock",
+      "appearance": "none exists",
+      "status": "established as a passing mention only"
+    },
+    {
+      "id": "npc.fence",
+      "name": "The fence",
+      "known_facts": "Buys the crown and pays in gold.",
+      "linked_to": "item.crown",
+      "appearance": "none exists",
+      "status": "established as a passing mention only"
+    },
+    {
+      "id": "npc.great-smith",
+      "name": "The greatest smith of the age",
+      "known_facts": "Forged the very small sword; female; dead; reasons unknown.",
+      "linked_to": "item.sword",
+      "appearance": "none exists",
+      "status": "established as a passing mention only"
+    },
+    {
+      "id": "npc.goblin-mentor",
+      "name": "A goblin mentor",
+      "known_facts": "A joke: weeps when nobody steals.",
+      "linked_to": null,
+      "appearance": "none exists",
+      "status": "established as a passing mention only"
+    },
+    {
+      "id": "npc.first-pit-adventurer",
+      "name": "The one who fell in the first pit",
+      "known_facts": "Unnamed unsuccessful adventurer named in a paper story.",
+      "linked_to": null,
+      "appearance": "none exists",
+      "status": "established as a passing mention only"
+    },
+    {
+      "id": "npc.dungeon-guides",
+      "name": "Dungeon guides",
+      "known_facts": "Publish recommendations; also advertised for in the classifieds.",
+      "linked_to": "loc.dungeon",
+      "appearance": "none exists",
+      "status": "established as a passing mention only"
+    },
+    {
+      "id": "npc.the-moth",
+      "name": "A moth",
+      "known_facts": "The only thing that tried anything while someone stood watch.",
+      "linked_to": null,
+      "appearance": "none exists",
+      "status": "established as a passing mention only"
+    },
+    {
+      "id": "npc.boot-teacher",
+      "name": "Whoever taught the boots to argue",
+      "known_facts": "Wanted in the paper.",
+      "linked_to": "item.boots",
+      "appearance": "none exists",
+      "status": "established as a passing mention only"
+    }
+  ],
+  "player_name_suggestions": {
+    "note": "Random names offered to players. These are not characters.",
+    "names": [
+      "Two-Purse Tess",
+      "Lightfinger Lou",
+      "Sir Loots-a-Lot",
+      "Dungeon Dave",
+      "Mossy Meg",
+      "Coinflip Cora",
+      "Grabwick",
+      "Ser Pockets",
+      "Bramble Bo",
+      "Sticky Steve",
+      "Lady Loophole",
+      "Fennick Fibs",
+      "Quiet Quinn",
+      "Butterknife Bo",
+      "Owes-You Olga"
+    ]
+  },
+  "superseded_version_1_only": [
+    {
+      "id": "legacy-npc.king",
+      "name": "The King",
+      "facts": "owner of the gold toilet and lucky underpants; due to marry",
+      "status": "superseded"
+    },
+    {
+      "id": "legacy-npc.duchess",
+      "name": "The Duchess",
+      "facts": "owner of the golden bathtub",
+      "status": "superseded"
+    },
+    {
+      "id": "legacy-npc.royal-goose",
+      "name": "The royal goose",
+      "facts": "lays golden eggs; bites; answers to \"Your Grace\"",
+      "status": "superseded"
+    },
+    {
+      "id": "legacy-npc.mayor",
+      "name": "The mayor",
+      "facts": "stole the election, the town hall and the previous mayor; owns the priceless loaf",
+      "status": "superseded"
+    }
+  ]
+}

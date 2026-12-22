@@ -1,0 +1,510 @@
+{
+  "schema": "hat-universe/world@1",
+  "generated": "2026-12-22",
+  "premise": "A party has survived a dungeon and must split the treasure at a tavern table. \"The dungeon was the easy part.\"",
+  "locations": [
+    {
+      "id": "loc.crooked-spoon",
+      "name": "The Crooked Spoon",
+      "type": "tavern",
+      "status": "established",
+      "facts": [
+        "Shown as the lobby name and in the newspaper masthead",
+        "Its Lost & Found was stolen \"again\"",
+        "Has a keeper who is never named"
+      ],
+      "depicted": "Stone fireplace, leaded windows with snow, crooked shelves of dungeon finds, lanterns, compass-and-beasts map hanging, framed rose",
+      "art": [
+        "assets/masters/environments/title.png",
+        "assets/masters/environments/tavern-1.png"
+      ],
+      "origin": "Name first appears in the bot's code on 2026-12-05, not in either brief. Never objected to.",
+      "inferred": "That the painted room is the Crooked Spoon. No text labels the art."
+    },
+    {
+      "id": "loc.dungeon",
+      "name": "the dungeon",
+      "type": "dungeon",
+      "status": "established, unnamed",
+      "facts": [
+        "Younger than the dungeon bread, which was \"baked before the dungeon was built\"",
+        "Has pits, locked doors, trolls, a riddle, at least one king and a room \"nobody remembers entering\"",
+        "The party lived on the bread for nine days"
+      ],
+      "art": []
+    },
+    {
+      "id": "loc.temple",
+      "name": "the temple",
+      "type": "institution",
+      "status": "mentioned once",
+      "facts": [
+        "Nibbles tells robbery victims to file a complaint there"
+      ],
+      "art": []
+    },
+    {
+      "id": "loc.realm",
+      "name": "the realm",
+      "type": "region",
+      "status": "mentioned once, unnamed",
+      "facts": [],
+      "art": []
+    },
+    {
+      "id": "loc.crookhaven",
+      "name": "Crookhaven",
+      "type": "city",
+      "status": "superseded or dormant; owner decision needed (CON-01)",
+      "facts": [
+        "\"A crooked little city populated by anthropomorphic animals\"",
+        "Everyone is a thief: bakers steal flour, priests steal donations",
+        "Sacred rule: never steal from your friends"
+      ],
+      "source": "reference/brief-1-woodland-heist.md and reference/story-v1-woodland-heist.js; absent from the current game",
+      "art": []
+    }
+  ],
+  "factions": [
+    {
+      "id": "fac.party",
+      "name": "the party",
+      "status": "established"
+    },
+    {
+      "id": "fac.guild",
+      "name": "The Adventurers' Guild",
+      "status": "established by mentions in the paper",
+      "facts": [
+        "Called an emergency meeting when a pact was honored",
+        "Reviews the membership of thieves who refuse to steal"
+      ],
+      "unknown": "Leader, seat, rules, emblem"
+    },
+    {
+      "id": "fac.vine",
+      "name": "The Daily Vine",
+      "type": "newspaper",
+      "status": "established",
+      "facts": [
+        "Motto: Heard it through the grapevine",
+        "Price: one stolen coin",
+        "Datelined \"The Crooked Spoon, closing time\"",
+        "Formerly The Daily Crook"
+      ],
+      "unknown": "Editor, reporters"
+    },
+    {
+      "id": "fac.crookhaven-underground",
+      "name": "Crookhaven's underground community of thieves",
+      "status": "superseded or dormant"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc.contract",
+      "name": "The party contract",
+      "facts": [
+        "By Squeak",
+        "Clause two: cover",
+        "Clause nine: cited when he steals"
+      ]
+    },
+    {
+      "id": "doc.handbook",
+      "name": "The Holy Handbook",
+      "facts": [
+        "Followed by Nibbles",
+        "Page twelve: sanctuary",
+        "Sets the bandage price at two gold"
+      ]
+    },
+    {
+      "id": "doc.map",
+      "name": "The dungeon map",
+      "facts": [
+        "Drawn and lost by Finch"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "item.crown",
+      "code_id": "crown",
+      "name": "Crown of the Unqualified King",
+      "short_name": "a slightly dented crown",
+      "story": "Taken from a king who was, by every account, not qualified. It does not fit anyone. Everyone wants to try it on. The fence pays in gold, and the gold is on the table.",
+      "paper_headline": "CROWN OF UNQUALIFIED KING SPLIT FOUR WAYS; KING 'STILL NOT QUALIFIED'",
+      "paper_notice": "Lost: one crown, dented, price tag still attached. King says he will \"just wear a hat\".",
+      "stamp": "ALL HAIL!",
+      "effect": "sparks",
+      "depicted_as": "Dented gold crown, one jewel missing, paper tag tied on.",
+      "rarity": "standard pool of 8",
+      "gameplay_power": "none",
+      "monetary_value": "set by round (100, 200, 300 gold), not by item",
+      "art": {
+        "master": "assets/masters/treasures/crown.png",
+        "web": "assets/web/loot/crown.webp"
+      },
+      "prompt": {
+        "record": "reference/image-prompts.json#2",
+        "prompt": "A single fantasy treasure item illustration for a board game card: \"Crown of the Unqualified King\" — a slightly too-big, dented golden crown with one jewel missing and a paper label tag tied to it, sitting a little crooked. Centered, isolated object on a plain flat warm parchment cream background (#f1e4c6), soft small shadow beneath. Style: hand-inked confident black linework, gouache and watercolor texture, whimsical storybook illustration, slightly exaggerated proportions, palette of candle gold, burgundy, deep evergreen, dusty rose, midnight. No text, no letters on the tag, no border, no frame.",
+        "model": "gemini-3-pro-image",
+        "size": null,
+        "references": null,
+        "timestamp": "2026-12-07T15:58:10.384Z",
+        "output_urls": [
+          "https://user-uploads.bashcdn.com/agent-generated/03hdhri7ikiucpxpdn67tcxil.png"
+        ]
+      },
+      "status": "established",
+      "conflicts": []
+    },
+    {
+      "id": "item.dagger",
+      "code_id": "dagger",
+      "name": "The Honest Dagger",
+      "short_name": "a dagger that cannot lie",
+      "story": "A dagger that has never once stabbed anyone in the back. It is waiting for the right moment. It may be tonight.",
+      "paper_headline": "HONEST DAGGER SEES THINGS IT CANNOT UNSEE",
+      "paper_notice": "Found: one dagger, honest. Has opinions about everyone at the table. Will not say them aloud.",
+      "stamp": "SHINK!",
+      "effect": "sparks",
+      "depicted_as": "Gold hilt shaped like an innocent face with a halo; burgundy and blue blade.",
+      "rarity": "standard pool of 8",
+      "gameplay_power": "none",
+      "monetary_value": "set by round (100, 200, 300 gold), not by item",
+      "art": {
+        "master": "assets/masters/treasures/dagger.png",
+        "web": "assets/web/loot/dagger.webp"
+      },
+      "prompt": {
+        "record": "reference/image-prompts.json#3",
+        "prompt": "A single fantasy treasure item illustration for a board game card: \"The Honest Dagger\" — an ornate little dagger with a gold hilt shaped like a small sincere face with big innocent eyes, a halo-like glint on the blade. Centered, isolated object on a plain flat warm parchment cream background (#f1e4c6), soft small shadow beneath. Style: hand-inked confident black linework, gouache and watercolor texture, whimsical storybook illustration, slightly exaggerated proportions, palette of candle gold, burgundy, deep evergreen, dusty rose, midnight. No text, no letters, no border, no frame.",
+        "model": "gemini-3-pro-image",
+        "size": null,
+        "references": null,
+        "timestamp": "2026-12-07T15:58:10.384Z",
+        "output_urls": [
+          "https://user-uploads.bashcdn.com/agent-generated/03hdhri7zw020guh3zkfe3dpa.png"
+        ]
+      },
+      "status": "established",
+      "conflicts": []
+    },
+    {
+      "id": "item.goblet",
+      "code_id": "goblet",
+      "name": "Goblet of Poor Decisions",
+      "short_name": "a goblet of poor decisions",
+      "story": "One sip and you will make a poor decision. Nobody has sipped it. Somehow everyone is about to make one anyway.",
+      "paper_headline": "GOBLET OF POOR DECISIONS UNTOUCHED; POOR DECISIONS MADE REGARDLESS",
+      "paper_notice": "Missing: one goblet, fizzing. Do not drink. Do not sniff. Do not make eye contact.",
+      "stamp": "GLUG!",
+      "effect": "bubbles",
+      "depicted_as": "Jeweled gold goblet, purple foam, question-mark steam.",
+      "rarity": "standard pool of 8",
+      "gameplay_power": "none",
+      "monetary_value": "set by round (100, 200, 300 gold), not by item",
+      "art": {
+        "master": "assets/masters/treasures/goblet.png",
+        "web": "assets/web/loot/goblet.webp"
+      },
+      "prompt": {
+        "record": "reference/image-prompts.json#4",
+        "prompt": "A single fantasy treasure item illustration for a board game card: \"Goblet of Poor Decisions\" — a jeweled golden goblet overflowing with fizzing purple liquid that bubbles up into small swirly question-mark-shaped wisps of steam. Centered, isolated object on a plain flat warm parchment cream background (#f1e4c6), soft small shadow beneath. Style: hand-inked confident black linework, gouache and watercolor texture, whimsical storybook illustration, palette of candle gold, burgundy, deep evergreen, dusty rose, midnight. No text, no letters, no border, no frame.",
+        "model": "gemini-3-pro-image",
+        "size": null,
+        "references": null,
+        "timestamp": "2026-12-07T15:58:10.384Z",
+        "output_urls": [
+          "https://user-uploads.bashcdn.com/agent-generated/03hdhri7fzjdpvifk8dlzbzzb.png"
+        ]
+      },
+      "status": "established",
+      "conflicts": [
+        "CON-03"
+      ]
+    },
+    {
+      "id": "item.boots",
+      "code_id": "boots",
+      "name": "Boots of Questionable Escape",
+      "short_name": "a pair of boots that disagree",
+      "story": "They grant incredible speed, in two different directions at once. Brick wore them in the dungeon. Brick is still dizzy.",
+      "paper_headline": "BOOTS OF QUESTIONABLE ESCAPE FLEE TAVERN; LEFT BOOT RETURNS, RIGHT BOOT 'NEEDS SPACE'",
+      "paper_notice": "Wanted: whoever taught the boots to argue. They will not stop.",
+      "stamp": "WHOOSH!",
+      "effect": "feathers",
+      "depicted_as": "Mismatched winged boots, one burgundy and green, one navy.",
+      "rarity": "standard pool of 8",
+      "gameplay_power": "none",
+      "monetary_value": "set by round (100, 200, 300 gold), not by item",
+      "art": {
+        "master": "assets/masters/treasures/boots.png",
+        "web": "assets/web/loot/boots.webp"
+      },
+      "prompt": {
+        "record": "reference/image-prompts.json#5",
+        "prompt": "A single fantasy treasure item illustration for a board game card: \"Boots of Questionable Escape\" — a pair of worn leather adventurer boots with small feathered wings at the ankles, the two boots pointing in opposite directions as if they disagree, dust puffs at the heels. Centered, isolated object on a plain flat warm parchment cream background (#f1e4c6), soft small shadow beneath. Style: hand-inked confident black linework, gouache and watercolor texture, whimsical storybook illustration, palette of candle gold, burgundy, deep evergreen, dusty rose, midnight. No text, no letters, no border, no frame.",
+        "model": "gemini-3-pro-image",
+        "size": null,
+        "references": null,
+        "timestamp": "2026-12-07T15:58:10.384Z",
+        "output_urls": [
+          "https://user-uploads.bashcdn.com/agent-generated/03hdhri7x03m5gcx8t7nvc395.png"
+        ]
+      },
+      "status": "established",
+      "conflicts": []
+    },
+    {
+      "id": "item.rock",
+      "code_id": "rock",
+      "name": "An Inexplicably Valuable Rock",
+      "short_name": "an inexplicably valuable rock",
+      "story": "It was guarded by three trolls and a riddle. It is a rock. The appraiser fainted. Nobody knows why it is worth so much, and nobody is going to ask.",
+      "paper_headline": "ROCK REMAINS VALUABLE; EXPERTS 'DO NOT WANT TO TALK ABOUT IT'",
+      "paper_notice": "Lost: one rock. Grey. Lumpy. Priceless. If found, please do not explain it.",
+      "stamp": "ROCK!",
+      "effect": "sparks",
+      "depicted_as": "Plain grey rock on a burgundy tasselled cushion.",
+      "rarity": "standard pool of 8",
+      "gameplay_power": "none",
+      "monetary_value": "set by round (100, 200, 300 gold), not by item",
+      "art": {
+        "master": "assets/masters/treasures/rock.png",
+        "web": "assets/web/loot/rock.webp"
+      },
+      "prompt": {
+        "record": "reference/image-prompts.json#6",
+        "prompt": "A single fantasy treasure item illustration for a board game card: \"An Inexplicably Valuable Rock\" — a completely ordinary grey lumpy rock resting on a plush burgundy velvet cushion with gold tassels, a few tiny reverent golden sparkles around it. Centered, isolated object on a plain flat warm parchment cream background (#f1e4c6), soft small shadow beneath. Style: hand-inked confident black linework, gouache and watercolor texture, whimsical storybook illustration, palette of candle gold, burgundy, deep evergreen, dusty rose, midnight. No text, no letters, no border, no frame.",
+        "model": "gemini-3-pro-image",
+        "size": null,
+        "references": null,
+        "timestamp": "2026-12-07T15:58:10.384Z",
+        "output_urls": [
+          "https://user-uploads.bashcdn.com/agent-generated/03hdhri7o18nw6yc3hun8zzqd.png"
+        ]
+      },
+      "status": "established",
+      "conflicts": [
+        "CON-07"
+      ]
+    },
+    {
+      "id": "item.bread",
+      "code_id": "bread",
+      "name": "The Last Loaf of Dungeon Bread",
+      "short_name": "the last loaf of dungeon bread",
+      "story": "Baked before the dungeon was built. Slightly mossy. It glows. The party survived on it for nine days, and now it is worth a fortune. Do not eat the profits.",
+      "paper_headline": "LAST LOAF OF DUNGEON BREAD SOLD; ADVENTURERS 'STILL HUNGRY, NOW RICH'",
+      "paper_notice": "Missing: one loaf, ancient, sacred, a bit green. Last seen rising.",
+      "stamp": "CRUNCH!",
+      "effect": "crumbs",
+      "depicted_as": "Cut loaf on a wooden board with glowing moss.",
+      "rarity": "standard pool of 8",
+      "gameplay_power": "none",
+      "monetary_value": "set by round (100, 200, 300 gold), not by item",
+      "art": {
+        "master": "assets/masters/treasures/bread.png",
+        "web": "assets/web/loot/bread.webp"
+      },
+      "prompt": {
+        "record": "reference/image-prompts.json#7",
+        "prompt": "A single fantasy treasure item illustration for a board game card: \"The Last Slice of Dungeon Bread\" — one thick slice of crusty ancient bread, very slightly mossy at one corner, glowing faintly gold as if sacred, on a small chipped wooden plate. Centered, isolated object on a plain flat warm parchment cream background (#f1e4c6), soft small shadow beneath. Style: hand-inked confident black linework, gouache and watercolor texture, whimsical storybook illustration, palette of candle gold, burgundy, deep evergreen, dusty rose, midnight. No text, no letters, no border, no frame.",
+        "model": "gemini-3-pro-image",
+        "size": null,
+        "references": null,
+        "timestamp": "2026-12-07T15:58:10.384Z",
+        "output_urls": [
+          "https://user-uploads.bashcdn.com/agent-generated/03hdhri7rj5xj999kb9ctth43.png"
+        ]
+      },
+      "status": "established",
+      "conflicts": [
+        "CON-06"
+      ]
+    },
+    {
+      "id": "item.hourglass",
+      "code_id": "hourglass",
+      "name": "The Six-Second Hourglass",
+      "short_name": "an hourglass that loops forever",
+      "story": "It runs for exactly six seconds, flips itself, and starts again. Forever. Watching it is strangely hard to stop.",
+      "paper_headline": "SIX-SECOND HOURGLASS DIVIDED; PARTY 'WATCHED IT FOR THREE HOURS'",
+      "paper_notice": "Found: one hourglass. Six seconds. Then six seconds. Then six seconds. Then",
+      "stamp": "LOOP!",
+      "effect": "sparks",
+      "depicted_as": "Brass and evergreen hourglass circled by a looping swirl.",
+      "rarity": "standard pool of 8",
+      "gameplay_power": "none",
+      "monetary_value": "set by round (100, 200, 300 gold), not by item",
+      "art": {
+        "master": "assets/masters/treasures/hourglass.png",
+        "web": "assets/web/loot/hourglass.webp"
+      },
+      "prompt": {
+        "record": "reference/image-prompts.json#8",
+        "prompt": "A single fantasy treasure item illustration for a board game card: \"The Six-Second Hourglass\" — a small ornate brass-and-evergreen hourglass with glowing golden sand mid-fall, a faint looping swirl of magic around it. Centered, isolated object on a plain flat warm parchment cream background (#f1e4c6), soft small shadow beneath. Style: hand-inked confident black linework, gouache and watercolor texture, whimsical storybook illustration, palette of candle gold, burgundy, deep evergreen, dusty rose, midnight. No text, no numbers, no letters, no border, no frame.",
+        "model": "gemini-3-pro-image",
+        "size": null,
+        "references": null,
+        "timestamp": "2026-12-07T15:58:10.384Z",
+        "output_urls": [
+          "https://user-uploads.bashcdn.com/agent-generated/03hdhri7llr99arfe56f51jap.png"
+        ]
+      },
+      "status": "established",
+      "conflicts": []
+    },
+    {
+      "id": "item.sword",
+      "code_id": "sword",
+      "name": "A Very Small Sword",
+      "short_name": "a very small sword",
+      "story": "Forged by the greatest smith of the age, for reasons she took to her grave, at the size of a fork. It is legendary. It is tiny. It is extremely sharp.",
+      "paper_headline": "LEGENDARY TINY SWORD CHANGES HANDS; HANDS 'FINE, MOSTLY'",
+      "paper_notice": "Lost: one sword, legendary, fork-sized. Please check your soup.",
+      "stamp": "TINK!",
+      "effect": "sparks",
+      "depicted_as": "Jeweled sword beside a coin for scale.",
+      "rarity": "standard pool of 8",
+      "gameplay_power": "none",
+      "monetary_value": "set by round (100, 200, 300 gold), not by item",
+      "art": {
+        "master": "assets/masters/treasures/sword.png",
+        "web": "assets/web/loot/sword.webp"
+      },
+      "prompt": {
+        "record": "reference/image-prompts.json#9",
+        "prompt": "A single fantasy treasure item illustration for a board game card: \"A Very Small Sword\" — a magnificent, heroic, legendary-looking jeweled sword with an ornate gold crossguard and a burgundy-wrapped grip, but comically tiny, about the size of a fork, resting next to a normal-size gold coin for scale. Centered, isolated object on a plain flat warm parchment cream background (#f1e4c6), soft small shadow beneath. Style: hand-inked confident black linework, gouache and watercolor texture, whimsical storybook illustration, palette of candle gold, burgundy, deep evergreen, dusty rose, midnight. No text, no letters, no border, no frame.",
+        "model": "gemini-3-pro-image",
+        "size": null,
+        "references": null,
+        "timestamp": "2026-12-07T15:58:10.384Z",
+        "output_urls": [
+          "https://user-uploads.bashcdn.com/agent-generated/03hdhri7u9fj7tekzaze4pjmg.png"
+        ]
+      },
+      "status": "established",
+      "conflicts": []
+    },
+    {
+      "id": "item.rose",
+      "code_id": "rose",
+      "name": "The Everbloom Rose",
+      "short_name": "a rose that never wilts",
+      "story": "At the very bottom of the dungeon, in a room nobody remembers entering, a single rose was growing out of solid stone. It has never wilted. They say it never will, as long as the ones who share it keep their word.",
+      "paper_headline": "PARTY SPLITS ROSE THAT NEVER WILTS; SEVERAL PROMISES DO",
+      "paper_notice": "Found: one rose, grown in stone, still blooming. Please water with honesty.",
+      "stamp": "PRICELESS",
+      "effect": "petals",
+      "depicted_as": "Crimson rose growing from cracked stone, small brass ring on the stem, one fallen petal.",
+      "rarity": "last treasure in about 1 game in 10",
+      "gameplay_power": "none",
+      "monetary_value": "set by round (100, 200, 300 gold), not by item",
+      "art": {
+        "master": "assets/masters/treasures/rose.png",
+        "web": "assets/web/loot/rose.webp"
+      },
+      "prompt": {
+        "record": "reference/image-prompts.json#44",
+        "prompt": "A loot item illustration in exactly the same style as the reference: hand-drawn ink outlines with watercolor and colored pencil shading on a plain warm parchment background, centered single object with a soft brown ground shadow. The object: a single enchanted crimson rose growing out of a small cracked stone with a tiny brass ring around its stem, its petals faintly glowing with a warm golden inner light, a few tiny floating golden motes and one fallen petal. Storybook fantasy treasure, no text, no border, nothing else in the scene.",
+        "model": "not recorded (call relied on the tool default)",
+        "size": null,
+        "references": [
+          "https://3000-03hcy2dskhl7j8nemngioypf1.proxy.onbash.tv/loot/goblet.webp",
+          "https://3000-03hcy2dskhl7j8nemngioypf1.proxy.onbash.tv/loot/crown.webp"
+        ],
+        "timestamp": "2026-12-07T18:26:35.045Z",
+        "output_urls": [
+          "https://user-uploads.bashcdn.com/agent-generated/03hdikhwalgae1i6elugngtk7.png",
+          "https://user-uploads.bashcdn.com/agent-generated/03hdikhwalhh7pvaxznmbna04.png"
+        ]
+      },
+      "status": "established",
+      "conflicts": []
+    }
+  ],
+  "bag_items": {
+    "note": "Flavor names in the end-of-game pack. Eight slots: weapon, chest, head, waist, foot, hand, neck, ring. Several are the suggested nods to Loot in brief 2.",
+    "source": "source/shared/story.js, adventurerBag()"
+  },
+  "superseded_items": [
+    {
+      "id": "legacy-item.flush",
+      "name": "The Royal Flush: gold toilet",
+      "art": "assets/vector/treasures-legacy/flush.svg"
+    },
+    {
+      "id": "legacy-item.tub",
+      "name": "Rub-a-Dub Robbery: gold bathtub",
+      "art": "assets/vector/treasures-legacy/tub.svg"
+    },
+    {
+      "id": "legacy-item.cheese",
+      "name": "The Big Cheese",
+      "art": "assets/vector/treasures-legacy/cheese.svg"
+    },
+    {
+      "id": "legacy-item.goose",
+      "name": "Goose on the Loose",
+      "art": "assets/vector/treasures-legacy/goose.svg"
+    },
+    {
+      "id": "legacy-item.pants",
+      "name": "Royal Underwear",
+      "art": "assets/vector/treasures-legacy/pants.svg"
+    },
+    {
+      "id": "legacy-item.bread",
+      "name": "The Great Bread Escape: the mayor's loaf",
+      "art": "assets/vector/treasures-legacy/bread.svg"
+    }
+  ],
+  "rules_of_the_world": {
+    "established": [
+      "Animals are people",
+      "Pacts are made by shaking paws and are not enforced",
+      "Magic exists: spells, charms, wards, potions, enchanted objects",
+      "Objects may have opinions",
+      "Money is gold"
+    ],
+    "pact_reward": "Keeping a mutual promise pays both sides. In play: +5, +10, +15 by round.",
+    "rose_rule": "\"They say\" the Everbloom Rose never wilts while those who share it keep their word. Framed as hearsay."
+  },
+  "technology": "Medieval tavern fantasy with a printed newspaper and invoices. No guns, electricity or modern devices appear in current text or art.",
+  "economy": {
+    "treasure_values": [
+      100,
+      200,
+      300
+    ],
+    "stake_per_player": [
+      25,
+      50,
+      75
+    ],
+    "known_prices": {
+      "bandages": "two gold",
+      "newspaper": "one stolen coin"
+    }
+  },
+  "time": "Night, snow outside. No calendar, year or season name exists.",
+  "conflict": "Trust against greed among friends. No villain, war or political conflict exists.",
+  "timeline": [
+    "Before: the bread is baked; later the dungeon is built",
+    "Nine days or more in the dungeon",
+    "Tonight: the split"
+  ],
+  "unexplored": [
+    "The dungeon itself",
+    "The Guild",
+    "The temple and its faith",
+    "How the eight met",
+    "The room where the Everbloom Rose grew",
+    "What the paper reports on other nights"
+  ],
+  "story_dna": "Keep it funny and light: brief 2 says not \"overly serious, sentimental, or lore-heavy\"."
+}
