@@ -1,8 +1,10 @@
 # Crookhaven art kit
 
-**Draft art from Crookhaven Couriers, awaiting Raul's approval.** **The pictures are not CC0;** see [what the license covers](../../LICENSE.md). They are prepared for games in this franchise: the pieces have clear backgrounds and share one ink-and-watercolor style (tier B).
+**Art from Crookhaven Couriers, approved by Raul on 22 December 2026.** **The pictures are not CC0;** see [what the license covers](../../LICENSE.md). They are prepared for games in this franchise: the pieces have clear backgrounds and share one ink-and-watercolor style (tier B).
 
 [Prompts and references](generation.json) • [Proposals](../../canon/proposals/crookhaven-couriers.md) • Full-size originals in `assets/masters/crookhaven/`
+
+Some file names still say "draft". They were kept so existing links work. On the sheet that includes Pip, only Pip is approved.
 
 ## Night delivery
 ![Brick carries a tower of crates while Squeak reads the contract](../../assets/web/crookhaven/scenes/title-wide.webp)

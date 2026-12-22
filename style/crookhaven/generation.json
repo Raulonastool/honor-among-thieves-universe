@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewStatus": "draft",
+  "reviewStatus": "approved",
   "generations": [
     {
       "assetId": "asset.crookhaven-brick-sprites-master",
