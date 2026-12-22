@@ -33,7 +33,7 @@ Plain JavaScript, no libraries, no build step. Node 20+ on port 3000. Run `npm s
 | Question | Result |
 |---|---|
 | Can a bot copy a public GitHub repository? | **Yes.** Reading a public repository from here worked. |
-| Is GitHub writing set up here? | **No.** No GitHub key is attached to this space. The owner can add one under **API keys** in settings. |
+| Is GitHub writing set up here? | **Partly.** The owner added a key (expires 2027-01-21). It signs in, but it was refused permission to create a repository. Saving to an existing repository is not yet tested. |
 | Do generated pictures have reusable addresses? | **Yes.** They load publicly and allow use from other sites. Addresses are in the manifest as `cdn_url`. How long they are kept is not documented, so keep copies. |
 | Can another site show this game's images directly? | **Partly.** The file loads, but this server sends no cross-site permission for static files. Plain `<img>` display should work; reading it from code or drawing it to an exportable canvas will not. |
 | Can another site call this game's API? | **Yes.** `/api/` allows it. The itch.io build depends on this. |
