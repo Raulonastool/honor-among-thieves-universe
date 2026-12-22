@@ -1,10 +1,10 @@
 # Guidelines for a bot building in this universe
 
-**This is an [open-ended universe](canon/OPEN_UNIVERSE.md).** Keep the characters recognizable, then choose whatever is the most fun.
-
 **Read first:** [canon governance](canon/README.md) and [decisions](canon/decisions/2026-12-21-franchise-foundation.json), then the [world bible](canon/WORLD_BIBLE.md), [character bible](canon/CHARACTER_BIBLE.md), [visual sheets](style/characters/README.md), root registries and art direction. The original audit is historical evidence.
 
 ## Rules
+**This is an [open-ended universe](canon/OPEN_UNIVERSE.md).** Keep the characters recognizable, then choose whatever is the most fun.
+
 1. **Invent freely inside your game.** When adding an idea to this kit, name the game it came from and label it `proposed`, meaning "free to use, not required".
 2. **Contradictions are fine.** Pick the version that is the most fun for your game. Ask only about the fixed core, the tributes or rights.
 3. **Keep IDs forever.** Use `char.finch`, `item.boots`, `loc.crooked-spoon`. Add, never rename.
