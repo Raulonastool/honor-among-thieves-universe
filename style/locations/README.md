@@ -36,3 +36,6 @@ Each location eventually gets an exterior, an establishing interior with layers,
 5. Tavern definitive floor plan before a navigable hub.
 
 Preserve existing title scene and two historical tavern backgrounds. Do not reuse the tribute Blitmap Rose elsewhere.
+
+## Map concept
+[View the illustrated Crookhaven map with legend](MAP.md).

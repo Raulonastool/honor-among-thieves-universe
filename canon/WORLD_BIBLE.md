@@ -44,5 +44,5 @@ Use relative eras: before expedition, dungeon expedition, tavern split, next mor
 
 ## Development resources
 - [Chronicles: proposed episodes](CHRONICLES.md)
-- [Crookhaven location kit and architecture](../style/locations/README.md)
+- [Illustrated Crookhaven map](../style/locations/MAP.md) and [location architecture](../style/locations/README.md)
 - [Prop backlog](../style/props/README.md)

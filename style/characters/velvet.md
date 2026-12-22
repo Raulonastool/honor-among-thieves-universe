@@ -33,3 +33,9 @@ Front: neutral standing, both feet visible; verify face/neck transition, stable 
 ![Draft group lineup with velvet](../../assets/masters/concepts/party-lineup-2-draft.png)
 
 The group image is not a final model sheet. See [lineup review and limitations](LINEUPS.md).
+
+## Four-view model sheet v1 (review draft)
+
+![velvet front, side, rear and three-quarter turnaround](../../assets/masters/concepts/turnarounds/velvet-turnaround-v1-draft.png)
+
+**Review:** Four views present, green eyes, circlet, pearls and gown consistent. Dark paws visible; dress/trim and hidden tail treatment not established. This drawing expands the prior lineup; original painted portrait remains face/costume identity authority. [Model sheet standard](MODEL_SHEET_STANDARD.md) and [generation log](../visual-development-v2-generation.json).

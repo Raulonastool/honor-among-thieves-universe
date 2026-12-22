@@ -33,3 +33,9 @@ Front: neutral standing, both feet visible; verify face/neck transition, stable 
 ![Draft group lineup with pip](../../assets/masters/concepts/party-lineup-1-draft.png)
 
 The group image is not a final model sheet. See [lineup review and limitations](LINEUPS.md).
+
+## Four-view model sheet v1 (review draft)
+
+![pip front, side, rear and three-quarter turnaround](../../assets/masters/concepts/turnarounds/pip-turnaround-v1-draft.png)
+
+**Review:** Four views present, oversized ears and spectacles, hat and robe preserved. Star placement and magnifier orientation vary slightly; tail opening and exact height remain draft. This drawing expands the prior lineup; original painted portrait remains face/costume identity authority. [Model sheet standard](MODEL_SHEET_STANDARD.md) and [generation log](../visual-development-v2-generation.json).
