@@ -1,12 +1,14 @@
 # Guidelines for a bot building in this universe
 
+**This is an [open-ended universe](canon/OPEN_UNIVERSE.md).** Invent freely inside your game, and choose whatever is the most fun. Contradictions are fine. `proposed` means "free to use, not required". Ask only about the eight characters, the tributes or rights.
+
 **Read first:** [canon governance](canon/README.md) and [decisions](canon/decisions/2026-12-21-franchise-foundation.json), then the [world bible](canon/WORLD_BIBLE.md), [character bible](canon/CHARACTER_BIBLE.md), [visual sheets](style/characters/README.md), root registries and art direction. The original audit is historical evidence.
 
 ## Rules
-1. **Do not invent canon silently.** Label new facts `proposed`. Proposed lore is optional: use it, change it or skip it. See [how something becomes canon](canon/README.md#how-something-becomes-canon).
-2. **Do not settle a CON-xx conflict yourself.** Avoid the topic or ask.
+1. **Label new lore `proposed` when you add it to this kit.** It is optional: use it, change it or skip it. See [how something becomes canon](canon/README.md#how-something-becomes-canon).
+2. **Games may contradict each other.** Neither needs correcting. Leave the recorded history of the original game as it is.
 3. **Keep IDs forever.** Use `char.finch`, `item.boots`, `loc.crooked-spoon`. Add, never rename.
-4. **Canon hierarchy:** explicit approved owner decision > approved bible and masters > released-game evidence > earlier briefs > prompts/alternates. Proposed development material remains reviewable; shipped facts remain historical facts.
+4. **For the fixed core only, sources rank:** explicit approved owner decision > approved bible and masters > released-game evidence > earlier briefs > prompts/alternates. Proposed development material remains reviewable; shipped facts remain historical facts.
 5. **Never edit the original game** from another project.
 6. **No** tokens, NFTs, wagering, or claims of being trustless or onchain.
 7. Never copy player records or keys between projects.
@@ -32,6 +34,8 @@ Use the `speech` and `dialogue` fields. Quick test: hide the name; can you still
 | Nibbles | "Sanctuary. Page twelve." | Free favors |
 | Squeak | "Clause nine. Look it up." | Vagueness |
 
+**Pronouns:** check `CHARACTERS.json` before writing about anyone. Pip and Nibbles are they/them (CON-04).
+
 **Tone:** warm, dry, brief. Mock the behavior, not the person. No gore, cruelty or modern slang. A joke about an event must match what happened.
 
 ## Making art
@@ -50,4 +54,4 @@ Always attach a master from `assets/masters/`. Never prompt a known character fr
 > Build a new game in the Honor Among Thieves universe. First read UNIVERSE_AUDIT.md, AGENT_GUIDELINES.md, ART_DIRECTION.md and CHARACTERS.json from the attached kit. Treat "established" facts as fixed, list any conflict that affects this game before building, and label new lore as proposed. The game is: [idea].
 
 ## New game handoff
-Pin an approved kit release/commit and record required character, item and asset IDs in a game manifest. Copy approved assets into the build. Keep game code and user data separate. Propose new canon via a review branch, including evidence and visual provenance; no live game changes from this kit. Do not treat a proposed relationship or body drawing as fixed history. Use `node tools/validate-universe.mjs` in a full checkout. See [roadmap](games/ROADMAP.md).
+Pin an approved kit release/commit and record required character, item and asset IDs in a game manifest. Copy approved assets into the build. Keep game code and user data separate. Share new ideas via a review branch, including evidence and visual provenance; no live game changes from this kit. Do not treat a proposed relationship or body drawing as fixed history. Use `node tools/validate-universe.mjs` in a full checkout. See [roadmap](games/ROADMAP.md).

@@ -1,0 +1,676 @@
+{
+  "schema": 1,
+  "status": "proposed",
+  "game": "game.crookhaven-couriers",
+  "note": "Written for a repeatable game. None of it records a fixed event.",
+  "locations": [
+    {
+      "id": "loc.crooked-spoon",
+      "name": "The Crooked Spoon",
+      "blurb": "Where all of this was agreed to"
+    },
+    {
+      "id": "loc.market",
+      "name": "The Marketplace",
+      "blurb": "Narrow stalls, wide opinions"
+    },
+    {
+      "id": "loc.temple",
+      "name": "The Temple",
+      "blurb": "Quiet, please. Invoices at the door"
+    },
+    {
+      "id": "loc.boom-workshop",
+      "name": "Boom’s Workshop",
+      "blurb": "Recently repaired. Again"
+    },
+    {
+      "id": "loc.guildhall",
+      "name": "The Guildhall",
+      "blurb": "A form for every occasion"
+    },
+    {
+      "id": "loc.pips-attic",
+      "name": "Pip’s Attic",
+      "blurb": "Mind the books. And the stairs"
+    },
+    {
+      "id": "loc.old-ruins",
+      "name": "The Old Ruins",
+      "blurb": "Older than the paperwork"
+    }
+  ],
+  "contracts": [
+    {
+      "title": "A Modest Delivery",
+      "location": "loc.crooked-spoon",
+      "recipient": "The Crooked Spoon",
+      "contents": "One crate of spoons. All crooked. That is the point.",
+      "squeakClause": "Clause one: the crate goes on the red mat. The rest is commentary.",
+      "reply": {
+        "character": "char.brick",
+        "expression": "neutral",
+        "line": "One crate. I can manage one crate."
+      }
+    },
+    {
+      "title": "The Understudy",
+      "location": "loc.crooked-spoon",
+      "recipient": "Mags",
+      "contents": "One spare lute, in case the first one gets tired.",
+      "squeakClause": "The barrels were here first. The courier goes round.",
+      "reply": {
+        "character": "char.mags",
+        "expression": "smug",
+        "line": "My second lute! The first was getting all the attention."
+      }
+    },
+    {
+      "title": "Maps, Slightly Lost",
+      "location": "loc.market",
+      "recipient": "Finch",
+      "contents": "Two crates of maps. Directions to Finch not included.",
+      "squeakClause": "If the map and the street disagree, follow the street.",
+      "reply": {
+        "character": "char.finch",
+        "expression": "smug",
+        "line": "Splendid. I shall take credit for the route."
+      }
+    },
+    {
+      "title": "An Entirely Ordinary Parcel",
+      "location": "loc.market",
+      "recipient": "Velvet",
+      "contents": "Three parcels. Two are decoys. None of your business.",
+      "squeakClause": "Three crates, three mats. Which one matters? I did not ask.",
+      "reply": {
+        "character": "char.velvet",
+        "expression": "smug",
+        "line": "Darling, you saw nothing. You carried it beautifully."
+      }
+    },
+    {
+      "title": "Temple Supplies",
+      "location": "loc.temple",
+      "recipient": "Nibbles",
+      "contents": "Two crates of bandages. Invoice enclosed. Two gold, as ever.",
+      "squeakClause": "Mind the herb beds. They are itemized.",
+      "reply": {
+        "character": "char.nibbles",
+        "expression": "neutral",
+        "line": "Excellent. Bandages received. Please sign here. And here."
+      }
+    },
+    {
+      "title": "The Garden Path",
+      "location": "loc.temple",
+      "recipient": "Nibbles",
+      "contents": "Three crates of candles, for a very small chapel.",
+      "squeakClause": "The scenic route is not billable.",
+      "reply": {
+        "character": "char.nibbles",
+        "expression": "smug",
+        "line": "The Handbook permits you a short sit-down. I have checked."
+      }
+    },
+    {
+      "title": "Handle With Moderate Care",
+      "location": "loc.boom-workshop",
+      "recipient": "Boom",
+      "contents": "Three crates marked “Probably Stable.”",
+      "squeakClause": "The courier may not ask why one of them is humming.",
+      "reply": {
+        "character": "char.boom",
+        "expression": "smug",
+        "line": "Good news! It didn’t explode. Bad news: I had made time for it."
+      }
+    },
+    {
+      "title": "A Form to Open a Gate",
+      "location": "loc.guildhall",
+      "recipient": "The Guildhall, care of Squeak",
+      "contents": "One crate of forms. The second crate is the duplicate.",
+      "squeakClause": "The gate stays up while something heavy sits on the brass paw.",
+      "reply": {
+        "character": "char.squeak",
+        "expression": "smug",
+        "line": "Delivered successfully. I am pleasantly surprised."
+      }
+    },
+    {
+      "title": "Four Crates of Spellbooks",
+      "location": "loc.pips-attic",
+      "recipient": "Pip",
+      "contents": "Four crates of spellbooks. Pip has read most of the covers.",
+      "squeakClause": "This is the long one. I have brought a chair.",
+      "reply": {
+        "character": "char.pip",
+        "expression": "shocked",
+        "line": "All four? Statistically, I had planned for three."
+      }
+    },
+    {
+      "title": "The Last of the Treasure",
+      "location": "loc.old-ruins",
+      "recipient": "Finch, at the Old Ruins",
+      "contents": "Two crates of whatever is left. Two more to keep the gate polite.",
+      "squeakClause": "Both brass paws at once. Nobody else has read this far.",
+      "reply": {
+        "character": "char.brick",
+        "expression": "smug",
+        "line": "That’s everything. I’m sitting down now."
+      }
+    }
+  ],
+  "weekdayRegulars": [
+    {
+      "day": "Monday",
+      "location": "loc.crooked-spoon",
+      "recipient": "The Crooked Spoon",
+      "orders": [
+        {
+          "title": "Monday’s Bread",
+          "contents": "Loaves. Fresh, unlike the dungeon’s."
+        },
+        {
+          "title": "The Good Tankards",
+          "contents": "Tankards. The bad ones are being retired with honors."
+        },
+        {
+          "title": "Soup, Mostly",
+          "contents": "Soup in crates. I advised against it."
+        },
+        {
+          "title": "More Spoons",
+          "contents": "Spoons. The last lot straightened themselves out."
+        },
+        {
+          "title": "Chairs for Sitting",
+          "contents": "Chairs. Brick has asked to test one."
+        },
+        {
+          "title": "Lost and Found",
+          "contents": "Everything found. Nobody has admitted losing it."
+        }
+      ],
+      "squeakClauses": [
+        "An easy one. I am told Mondays need them.",
+        "Deliveries before breakfast are billed as breakfast.",
+        "The door sticks. That is not our fault, in writing.",
+        "No tasting.",
+        "If it rattles, it was already rattling."
+      ],
+      "replies": [
+        {
+          "character": "char.brick",
+          "expression": "neutral",
+          "line": "Short trip. Suspicious."
+        },
+        {
+          "character": "char.brick",
+          "expression": "smug",
+          "line": "Done. Is there soup?"
+        },
+        {
+          "character": "char.brick",
+          "expression": "neutral",
+          "line": "Same again tomorrow, then."
+        },
+        {
+          "character": "char.brick",
+          "expression": "smug",
+          "line": "Not even winded."
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "location": "loc.market",
+      "recipient": "Finch",
+      "orders": [
+        {
+          "title": "Expedition Socks",
+          "contents": "Socks for a voyage. The voyage is at lunchtime."
+        },
+        {
+          "title": "A Better Compass",
+          "contents": "Compasses. All of them have opinions."
+        },
+        {
+          "title": "Rope, Naturally",
+          "contents": "Rope. An adventurer can explain any amount of rope."
+        },
+        {
+          "title": "The Map of Maps",
+          "contents": "A map showing where Finch left the other maps."
+        },
+        {
+          "title": "Portable Lanterns",
+          "contents": "Lanterns. They are all portable. He paid extra."
+        },
+        {
+          "title": "Flags for Planting",
+          "contents": "Small flags, for places others found first."
+        }
+      ],
+      "squeakClauses": [
+        "Client insists on the scenic route. Client is not carrying it.",
+        "He will say he would have done it faster. Smile.",
+        "Do not ask about the voyage. It adds an hour.",
+        "Paid in full. I checked twice.",
+        "Market day. Mind your elbows."
+      ],
+      "replies": [
+        {
+          "character": "char.finch",
+          "expression": "smug",
+          "line": "Exactly as I would have done it. Only slower."
+        },
+        {
+          "character": "char.finch",
+          "expression": "neutral",
+          "line": "Marvelous. The expedition may now begin to be planned."
+        },
+        {
+          "character": "char.finch",
+          "expression": "shocked",
+          "line": "All of it? And in the right order?"
+        },
+        {
+          "character": "char.finch",
+          "expression": "smug",
+          "line": "I shall name a small hill after you."
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "location": "loc.temple",
+      "recipient": "Nibbles",
+      "orders": [
+        {
+          "title": "Bandages, Again",
+          "contents": "Bandages. Somebody keeps adventuring."
+        },
+        {
+          "title": "Holy Water, Still",
+          "contents": "Holy water. Still, not sparkling."
+        },
+        {
+          "title": "Forms of Worship",
+          "contents": "Hymn sheets, in triplicate."
+        },
+        {
+          "title": "Herbs, Unlabeled",
+          "contents": "Herbs. One is for tea. Nibbles knows which."
+        },
+        {
+          "title": "Quiet Bells",
+          "contents": "Bells wrapped in wool, for evening use."
+        },
+        {
+          "title": "Cushions for Kneeling",
+          "contents": "Cushions. The knees have complained in writing."
+        }
+      ],
+      "squeakClauses": [
+        "Quiet on the steps. They charge for noise.",
+        "Two gold. It is always two gold.",
+        "Signature required. So is a second signature.",
+        "The herb beds are worth more than the crates.",
+        "Blessings are complimentary. Bandages are not."
+      ],
+      "replies": [
+        {
+          "character": "char.nibbles",
+          "expression": "neutral",
+          "line": "Received, counted and filed. Thank you."
+        },
+        {
+          "character": "char.nibbles",
+          "expression": "smug",
+          "line": "No injuries? How inconvenient for me."
+        },
+        {
+          "character": "char.nibbles",
+          "expression": "neutral",
+          "line": "The Handbook has a page on people like you. A kind one."
+        },
+        {
+          "character": "char.nibbles",
+          "expression": "smug",
+          "line": "I have only billed you a little."
+        }
+      ]
+    },
+    {
+      "day": "Thursday",
+      "location": "loc.boom-workshop",
+      "recipient": "Boom",
+      "orders": [
+        {
+          "title": "Mostly Stable",
+          "contents": "Bottles. Do not shake, tilt, warm or compliment them."
+        },
+        {
+          "title": "Replacement Windows",
+          "contents": "Windows. This month’s."
+        },
+        {
+          "title": "Corks, Urgently",
+          "contents": "Corks. The word “urgently” is underlined."
+        },
+        {
+          "title": "Something That Hums",
+          "contents": "It hums. It stops when you look at it."
+        },
+        {
+          "title": "Fireproof Aprons",
+          "contents": "Aprons. The last ones were not."
+        },
+        {
+          "title": "The Quiet Powder",
+          "contents": "Powder. It has been quiet so far."
+        }
+      ],
+      "squeakClauses": [
+        "If it ticks, walk faster. If it stops ticking, walk much faster.",
+        "Danger money is included. It is not much money.",
+        "The workshop has a new roof. Admire it while you can.",
+        "He says it is safe. He also said that last week.",
+        "I will be supervising from over there."
+      ],
+      "replies": [
+        {
+          "character": "char.boom",
+          "expression": "smug",
+          "line": "Nothing went off! We can fix that."
+        },
+        {
+          "character": "char.boom",
+          "expression": "shocked",
+          "line": "You carried that one upside down? And you are fine?"
+        },
+        {
+          "character": "char.boom",
+          "expression": "smug",
+          "line": "Perfect. Now, stand back. Further. Further."
+        },
+        {
+          "character": "char.boom",
+          "expression": "neutral",
+          "line": "All here. Let us count your eyebrows. Two. Good."
+        }
+      ]
+    },
+    {
+      "day": "Friday",
+      "location": "loc.guildhall",
+      "recipient": "Mags, at the Guildhall",
+      "orders": [
+        {
+          "title": "License to Perform",
+          "contents": "Instruments and the paperwork to play them indoors."
+        },
+        {
+          "title": "Friday’s Encore",
+          "contents": "Song sheets. One song. Many verses."
+        },
+        {
+          "title": "Strings Attached",
+          "contents": "Lute strings. She breaks them with feeling."
+        },
+        {
+          "title": "The Loud Drum",
+          "contents": "A drum. The Guildhall has asked for the quiet one."
+        },
+        {
+          "title": "Posters of Mags",
+          "contents": "Posters. Every one is of Mags."
+        },
+        {
+          "title": "A Stage, in Pieces",
+          "contents": "A stage. Assembly is somebody else’s contract."
+        }
+      ],
+      "squeakClauses": [
+        "The hall is booked until six. The encore is not booked at all.",
+        "She will write a song about this. We get nothing.",
+        "Noise permit pending. Hurry.",
+        "Applause is not payment. I have it in writing.",
+        "Do not request a song. Any song."
+      ],
+      "replies": [
+        {
+          "character": "char.mags",
+          "expression": "smug",
+          "line": "You walk in a steady four. I could use that."
+        },
+        {
+          "character": "char.mags",
+          "expression": "neutral",
+          "line": "Right on cue. I had started without you."
+        },
+        {
+          "character": "char.mags",
+          "expression": "smug",
+          "line": "This gets a verse. You rhyme with “trick.”"
+        },
+        {
+          "character": "char.mags",
+          "expression": "shocked",
+          "line": "You did not hum once? Not even a little?"
+        }
+      ]
+    },
+    {
+      "day": "Saturday",
+      "location": "loc.pips-attic",
+      "recipient": "Pip",
+      "orders": [
+        {
+          "title": "Overdue Books",
+          "contents": "Library books. The fine is older than Pip."
+        },
+        {
+          "title": "Advanced Magic",
+          "contents": "Textbooks. The beginner ones are still wrapped."
+        },
+        {
+          "title": "Ink That Moves",
+          "contents": "Ink. Keep the lid on. It wants to travel."
+        },
+        {
+          "title": "A Bigger Hat",
+          "contents": "Hats, for thinking under."
+        },
+        {
+          "title": "Candles for Reading",
+          "contents": "Candles. The books have asked for better light."
+        },
+        {
+          "title": "Homework, Probably",
+          "contents": "Homework. It is not certain whose."
+        }
+      ],
+      "squeakClauses": [
+        "Up the stairs. All of the stairs.",
+        "If a book speaks, do not answer it.",
+        "Bring a snack. This is a Saturday one.",
+        "They have a spell for lifting. They would like us to use the stairs.",
+        "Mind the third step. It is a book."
+      ],
+      "replies": [
+        {
+          "character": "char.pip",
+          "expression": "shocked",
+          "line": "You solved it! I had a spell half ready. It was the wrong half."
+        },
+        {
+          "character": "char.pip",
+          "expression": "neutral",
+          "line": "Thank you. I will read them all. The covers, at least."
+        },
+        {
+          "character": "char.pip",
+          "expression": "shocked",
+          "line": "I calculated that this was impossible. I will recalculate."
+        },
+        {
+          "character": "char.pip",
+          "expression": "smug",
+          "line": "I helped. I was thinking very encouragingly."
+        }
+      ]
+    },
+    {
+      "day": "Sunday",
+      "location": "loc.old-ruins",
+      "recipient": "Velvet, at the Old Ruins",
+      "orders": [
+        {
+          "title": "Nothing at All",
+          "contents": "Nothing. It is heavier than you would expect."
+        },
+        {
+          "title": "A Sunday Matter",
+          "contents": "Private. Sealed. Purring, slightly."
+        },
+        {
+          "title": "Somebody’s Silver",
+          "contents": "Silver. It had an owner. Everything has had an owner."
+        },
+        {
+          "title": "Masks for a Party",
+          "contents": "Masks. The party does not know yet."
+        },
+        {
+          "title": "Letters, Unsent",
+          "contents": "Letters. She did not say whose."
+        },
+        {
+          "title": "The Velvet Curtain",
+          "contents": "A curtain, and whatever is behind it."
+        }
+      ],
+      "squeakClauses": [
+        "The hard one. I have packed lunch, and dinner.",
+        "You were never here. I was never here. Invoice attached.",
+        "She paid in advance. That worries me.",
+        "Sunday rates apply, and Sunday regrets.",
+        "Take the time you need. I have a chair and a view."
+      ],
+      "replies": [
+        {
+          "character": "char.velvet",
+          "expression": "smug",
+          "line": "Flawless, darling. I almost looked impressed."
+        },
+        {
+          "character": "char.velvet",
+          "expression": "neutral",
+          "line": "No questions. That is why I ask for you."
+        },
+        {
+          "character": "char.velvet",
+          "expression": "smug",
+          "line": "Even I could not have moved it more quietly."
+        },
+        {
+          "character": "char.velvet",
+          "expression": "shocked",
+          "line": "Already? I had an alibi planned until supper."
+        }
+      ]
+    }
+  ],
+  "brickAloud": {
+    "firstPush": [
+      "Of course. Another crate."
+    ],
+    "delivered": [
+      "Delivered. Somehow.",
+      "One down.",
+      "It can live there now.",
+      "Good. Stay."
+    ],
+    "restart": [
+      "From the top, then.",
+      "I’ll put it all back.",
+      "I’m putting this in the notebook."
+    ],
+    "stuck": [
+      "That one’s wedged.",
+      "Hm. Let’s step back."
+    ],
+    "idle": [
+      "Take your time. It’s heavy either way.",
+      "I carried everyone out of the dungeon. This is fine.",
+      "Still here."
+    ]
+  },
+  "squeakOnTheReceipt": [
+    {
+      "face": "smug",
+      "line": "I counted twice. Not one step wasted."
+    },
+    {
+      "face": "neutral",
+      "line": "An acceptable number of steps. Barely."
+    },
+    {
+      "face": "angry",
+      "line": "Boot leather is not a reimbursable expense."
+    },
+    {
+      "face": "shocked",
+      "line": "There is no clause covering what you just did."
+    }
+  ],
+  "dailyVine": [
+    {
+      "headline": "Treasure Returns; Nobody Asked Where It Goes",
+      "notice": "Quartermaster signs ten contracts. Badger learns of this from newspaper."
+    },
+    {
+      "headline": "Badger Seen Carrying Crate",
+      "notice": "Witnesses describe it as “a crate.” More as it develops."
+    },
+    {
+      "headline": "Second Lute Delivered; Neighbors “Bracing”",
+      "notice": "Bard promises a duet. She will be taking both parts."
+    },
+    {
+      "headline": "Maps Reach Fox; Fox Claims He Found Them",
+      "notice": "Courier declines to comment, citing arms full."
+    },
+    {
+      "headline": "Mysterious Parcel Entirely Ordinary, Says Cat",
+      "notice": "Paper asked no further questions, at the paper’s request."
+    },
+    {
+      "headline": "Temple Bandage Shortage Over",
+      "notice": "Price holds steady at two gold."
+    },
+    {
+      "headline": "Small Chapel Now Extremely Well Lit",
+      "notice": "Candles visible from the ruins. Moths delighted."
+    },
+    {
+      "headline": "Workshop Still Standing At Press Time",
+      "notice": "Alchemist “a little disappointed.”"
+    },
+    {
+      "headline": "Guildhall Gate Opens; Form To Follow",
+      "notice": "Duplicate received. Triplicate rumored."
+    },
+    {
+      "headline": "Wizard Now Owns More Books Than Stairs",
+      "notice": "Third-year student confident about the first chapter."
+    },
+    {
+      "headline": "Every Contract Fulfilled; Badger Sits Down",
+      "notice": "Town holds breath. Quartermaster already drafting eleven through twenty."
+    }
+  ]
+}

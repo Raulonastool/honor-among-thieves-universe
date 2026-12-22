@@ -3,11 +3,13 @@
 Shared source of truth for games in this original universe. Honor Among Thieves is the flagship; Tales from Crookhaven is the working franchise direction.
 
 ## Start here
+- [An open-ended universe](canon/OPEN_UNIVERSE.md): what stays the same, and what is yours to invent
 - [Agent guidelines](AGENT_GUIDELINES.md)
 - [World bible](canon/WORLD_BIBLE.md) and [character bible](canon/CHARACTER_BIBLE.md)
 - [Canon governance and decision log](canon/README.md)
 - [Visual reference sheets](style/characters/README.md) and [art standards](style/README.md)
 - [Spin-off roadmap](games/ROADMAP.md)
+- [Crookhaven Couriers: ideas to borrow](canon/proposals/crookhaven-couriers.md) and [art kit](style/crookhaven/README.md)
 
 The original [audit](UNIVERSE_AUDIT.md), [character registry](CHARACTERS.json), [world registry](WORLD.json), source and reference history are preserved. Proposed development fields are separate from shipped facts. Validate the kit with `node tools/validate-universe.mjs` in a full checkout.
 

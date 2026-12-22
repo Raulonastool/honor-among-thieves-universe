@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "game.crookhaven-couriers",
+  "name": "Crookhaven Couriers",
+  "tagline": "Every delivery is guaranteed. Arrival is not.",
+  "status": "playable, in review",
+  "genre": "Crate-pushing puzzle, phone and desktop",
+  "canonImpact": "repeatable-session",
+  "worldEra": "after-dungeon",
+  "universeVersion": "7f50ad777b0343966e33b64ac516c1b5cd3b71d8",
+  "leads": [
+    "char.brick",
+    "char.squeak"
+  ],
+  "characters": [
+    "char.brick",
+    "char.squeak",
+    "char.pip",
+    "char.boom",
+    "char.nibbles",
+    "char.mags",
+    "char.velvet",
+    "char.finch"
+  ],
+  "locations": [
+    "loc.crookhaven",
+    "loc.crooked-spoon",
+    "loc.market",
+    "loc.temple",
+    "loc.boom-workshop",
+    "loc.guildhall",
+    "loc.pips-attic",
+    "loc.old-ruins"
+  ],
+  "runtime": "independent",
+  "proposals": "canon/proposals/crookhaven-couriers.md",
+  "writing": "canon/proposals/crookhaven-couriers-writing.json",
+  "art": "style/crookhaven/README.md",
+  "notes": "Game code, puzzles and player records are kept with the game, not in this kit."
+}

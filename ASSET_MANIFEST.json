@@ -2,7 +2,7 @@
   "schema": "hat-universe/assets@1",
   "generated": "2026-12-22",
   "base": "Paths are relative to this file. live_path is relative to the running game.",
-  "count": 237,
+  "count": 302,
   "excluded": "Player records, room data, the developer key and friends' feedback screenshots were left out on purpose.",
   "sound_effects": "All effects are synthesized in source/public/sound.js; no audio files exist for them.",
   "vector_note": "Four legacy treasure SVGs had duplicate attributes removed so they open outside the game.",
@@ -4917,6 +4917,1666 @@
       ],
       "approval_status": "draft",
       "rights_status": "derived-from-owner-confirmed"
+    },
+    {
+      "id": "asset.crookhaven-brick-sprites-master",
+      "path": "assets/masters/crookhaven/brick-sprites-v1-draft.png",
+      "format": "png",
+      "bytes": 1736252,
+      "sha256": "36503a413b77da6800442b5b16f1312ac4fb1d81ee6786130e5f9445647aca30",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) for Crookhaven Couriers; prompt and references in style/crookhaven/generation.json.",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Brick, nine poses: stand, walk and push from three sides",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-customers-a-master",
+      "path": "assets/masters/crookhaven/customers-a-v1-draft.png",
+      "format": "png",
+      "bytes": 1287611,
+      "sha256": "ffecc6d64f809e50e7079a7f1d2a7dc42359cfe5c6ee623f9bdb15bedc159fbb",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) for Crookhaven Couriers; prompt and references in style/crookhaven/generation.json.",
+      "characters": [
+        "char.finch",
+        "char.mags",
+        "char.velvet"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Small standing figures: Finch, Mags, Velvet",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-customers-b-master",
+      "path": "assets/masters/crookhaven/customers-b-v1-draft.png",
+      "format": "png",
+      "bytes": 1427754,
+      "sha256": "4c608aa43cbdd717f238d848655d36e48f74c3a1d614902aa768b704bc887499",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) for Crookhaven Couriers; prompt and references in style/crookhaven/generation.json.",
+      "characters": [
+        "char.squeak",
+        "char.boom",
+        "char.nibbles"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Small standing figures: Squeak, Boom, Nibbles",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-customers-pip-master",
+      "path": "assets/masters/crookhaven/customers-pip-v1-draft.png",
+      "format": "png",
+      "bytes": 1762305,
+      "sha256": "5e0ae7c7045edc2f96e6a8e1894af16c557c85892a29dbeb82a95eb46374bed8",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) for Crookhaven Couriers; prompt and references in style/crookhaven/generation.json.",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Small standing Pip. The other figures on this sheet were rejected as off-model: do not reuse them",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-crates-master",
+      "path": "assets/masters/crookhaven/crates-v1-draft.png",
+      "format": "png",
+      "bytes": 2094046,
+      "sha256": "eb1e514c25b7106d2e43844ce96449e072209cdc96e0e0c4002c25a741b351fe",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) for Crookhaven Couriers; prompt and references in style/crookhaven/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Nine crates with painted delivery marks",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-props-a-master",
+      "path": "assets/masters/crookhaven/props-a-v1-draft.png",
+      "format": "png",
+      "bytes": 1656556,
+      "sha256": "3fcd3f5f480a6502fedd0d4db1b795a481841ef7d5f40c680c021ee575269a59",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) for Crookhaven Couriers; prompt and references in style/crookhaven/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.market",
+        "loc.temple",
+        "loc.boom-workshop",
+        "loc.pips-attic"
+      ],
+      "purpose": "Nine street props",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-floors-master",
+      "path": "assets/masters/crookhaven/floors-v1-draft.png",
+      "format": "png",
+      "bytes": 2178593,
+      "sha256": "72ee0b2789f2698aa5fe03c188c1158840aee072b053a8a2a492fc186af56de7",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) for Crookhaven Couriers; prompt and references in style/crookhaven/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Four floor textures",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-walls-master",
+      "path": "assets/masters/crookhaven/walls-v1-draft.png",
+      "format": "png",
+      "bytes": 2758303,
+      "sha256": "efc27096fee4c509443148ac3a8cd108d05443581e96c01150b0de5a476ac0d3",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) for Crookhaven Couriers; prompt and references in style/crookhaven/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Four wall and roof textures",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-buildings-a-master",
+      "path": "assets/masters/crookhaven/buildings-a-v1-draft.png",
+      "format": "png",
+      "bytes": 1630444,
+      "sha256": "488b12856e1d440181d1c2223328d8a0c91d42c56b37e2878abdb88e7bfc0646",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) for Crookhaven Couriers; prompt and references in style/crookhaven/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon",
+        "loc.market",
+        "loc.temple",
+        "loc.boom-workshop"
+      ],
+      "purpose": "Exteriors: Crooked Spoon, market, temple, workshop",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-buildings-b-master",
+      "path": "assets/masters/crookhaven/buildings-b-v1-draft.png",
+      "format": "png",
+      "bytes": 2152567,
+      "sha256": "069101ec89e6eabab35493842585133b790e21fce8cfde41dba822ebbcae9688",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) for Crookhaven Couriers; prompt and references in style/crookhaven/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.guildhall",
+        "loc.pips-attic",
+        "loc.old-ruins",
+        "loc.vine-print-room"
+      ],
+      "purpose": "Exteriors: guildhall, attic, ruins, print room",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-title-wide-master",
+      "path": "assets/masters/crookhaven/title-wide-v1-draft.png",
+      "format": "png",
+      "bytes": 1912516,
+      "sha256": "33d8188ba7f76ed3f975949be1f4774964bc983c497fa3597ce359d104aa475e",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) for Crookhaven Couriers; prompt and references in style/crookhaven/generation.json.",
+      "characters": [
+        "char.brick",
+        "char.squeak"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crookhaven"
+      ],
+      "purpose": "Brick and Squeak on a night delivery, wide",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-title-tall-master",
+      "path": "assets/masters/crookhaven/title-tall-v1-draft.png",
+      "format": "png",
+      "bytes": 1763087,
+      "sha256": "3359599efcbca3b13068a62df122d7f39956b6f810af7aeec74b15aaf5bc30fb",
+      "project_paths": [],
+      "dimensions": [
+        768,
+        1024
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Gemini image generation (gemini-3-pro-image) for Crookhaven Couriers; prompt and references in style/crookhaven/generation.json.",
+      "characters": [
+        "char.brick",
+        "char.squeak"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crookhaven"
+      ],
+      "purpose": "Brick and Squeak on a night delivery, tall",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-key-art-master",
+      "path": "assets/masters/crookhaven/key-art-v1-draft.png",
+      "format": "png",
+      "bytes": 1603769,
+      "sha256": "6e6a3ef83f5e658a8085da22db5f44193a46cf729a0eb5baf71599f81ea1720a",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google Gemini image edit (gemini-3-pro-image); see style/crookhaven/generation.json.",
+      "characters": [
+        "char.brick",
+        "char.squeak"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crookhaven"
+      ],
+      "purpose": "Brick under a tower of crates with Squeak on top; empty sky left for a title",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-brick-push-d",
+      "path": "assets/web/crookhaven/sprites/brick-push-d.webp",
+      "format": "webp",
+      "bytes": 43558,
+      "sha256": "48ecd4e086d38285de8635c18b32419ff68087f9504281e2442b432a6f08ab0a",
+      "project_paths": [],
+      "dimensions": [
+        187,
+        235
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Brick game pose, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-brick-push-r",
+      "path": "assets/web/crookhaven/sprites/brick-push-r.webp",
+      "format": "webp",
+      "bytes": 41004,
+      "sha256": "26d134c0a7f701955c8fb026880a47297b4a8b53637fbdc9f8c2c1ee1ff0226b",
+      "project_paths": [],
+      "dimensions": [
+        162,
+        235
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Brick game pose, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-brick-push-u",
+      "path": "assets/web/crookhaven/sprites/brick-push-u.webp",
+      "format": "webp",
+      "bytes": 42308,
+      "sha256": "de296b76ee668742b20fe41620a547295506f9bfbbe095e3a074364327cb8d07",
+      "project_paths": [],
+      "dimensions": [
+        184,
+        235
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Brick game pose, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-brick-stand-d",
+      "path": "assets/web/crookhaven/sprites/brick-stand-d.webp",
+      "format": "webp",
+      "bytes": 44894,
+      "sha256": "fa37a9af57f416777e4cf6d929898b7e8fdb0dc20fdd09e592b154184f21b11c",
+      "project_paths": [],
+      "dimensions": [
+        171,
+        238
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Brick game pose, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-brick-stand-r",
+      "path": "assets/web/crookhaven/sprites/brick-stand-r.webp",
+      "format": "webp",
+      "bytes": 37348,
+      "sha256": "7ff4805442be2f9d8febd38da6376ead55b7eab6f161c01141e3c27d11de803c",
+      "project_paths": [],
+      "dimensions": [
+        150,
+        238
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Brick game pose, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-brick-stand-u",
+      "path": "assets/web/crookhaven/sprites/brick-stand-u.webp",
+      "format": "webp",
+      "bytes": 44244,
+      "sha256": "132ef17ca59fbbb3d426f87ab385b5d9130be0f237761312d579564bc9302db2",
+      "project_paths": [],
+      "dimensions": [
+        171,
+        237
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Brick game pose, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-brick-walk-d",
+      "path": "assets/web/crookhaven/sprites/brick-walk-d.webp",
+      "format": "webp",
+      "bytes": 47712,
+      "sha256": "106a87fd4a085bfacc9b68414b765a681edc38bb33d266d81fa617dbf23f3a90",
+      "project_paths": [],
+      "dimensions": [
+        174,
+        240
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Brick game pose, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-brick-walk-r",
+      "path": "assets/web/crookhaven/sprites/brick-walk-r.webp",
+      "format": "webp",
+      "bytes": 42138,
+      "sha256": "16acda696d35849e34d344b9c548f3efff291a1fd74fd77f94b9d6070d0e1f85",
+      "project_paths": [],
+      "dimensions": [
+        149,
+        238
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Brick game pose, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-brick-walk-u",
+      "path": "assets/web/crookhaven/sprites/brick-walk-u.webp",
+      "format": "webp",
+      "bytes": 43528,
+      "sha256": "654b6c0e7af429b4c8a3116fd8a4b8f01609c2e879754a37c080307a7bf7e28e",
+      "project_paths": [],
+      "dimensions": [
+        173,
+        239
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Brick game pose, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-crate-crown",
+      "path": "assets/web/crookhaven/sprites/crate-crown.webp",
+      "format": "webp",
+      "bytes": 57472,
+      "sha256": "1b0978f2a282bf562191eb5cc239a7b0c1fefe0d78398dd6037dc80b4996e071",
+      "project_paths": [],
+      "dimensions": [
+        197,
+        214
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Marked crate, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-crate-flask",
+      "path": "assets/web/crookhaven/sprites/crate-flask.webp",
+      "format": "webp",
+      "bytes": 55786,
+      "sha256": "cd562b0629bddbc5a45f204d844a01199011390431ad0730ac3adc46a640b477",
+      "project_paths": [],
+      "dimensions": [
+        199,
+        215
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Marked crate, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-crate-lute",
+      "path": "assets/web/crookhaven/sprites/crate-lute.webp",
+      "format": "webp",
+      "bytes": 56562,
+      "sha256": "0f4c269aaf5dca2884e00bcb85192bb871c6391e3c91bcf5b600e71775a6c83d",
+      "project_paths": [],
+      "dimensions": [
+        199,
+        215
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Marked crate, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-crate-map",
+      "path": "assets/web/crookhaven/sprites/crate-map.webp",
+      "format": "webp",
+      "bytes": 57168,
+      "sha256": "76f5d4e227010f842e6028646428e8046454a97f12ef5f758ca17ee94804312c",
+      "project_paths": [],
+      "dimensions": [
+        199,
+        215
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Marked crate, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-crate-mask",
+      "path": "assets/web/crookhaven/sprites/crate-mask.webp",
+      "format": "webp",
+      "bytes": 56762,
+      "sha256": "abbc749d97a79ffcc650255b5cdfc3f59e1f666520cb9547bc2f9dfea82233bf",
+      "project_paths": [],
+      "dimensions": [
+        199,
+        215
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Marked crate, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-crate-moon",
+      "path": "assets/web/crookhaven/sprites/crate-moon.webp",
+      "format": "webp",
+      "bytes": 56096,
+      "sha256": "d37fb8d54420ecc2ae52297015ab77a3512c96f84febb8093da17fb443b58e1f",
+      "project_paths": [],
+      "dimensions": [
+        197,
+        214
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Marked crate, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-crate-quill",
+      "path": "assets/web/crookhaven/sprites/crate-quill.webp",
+      "format": "webp",
+      "bytes": 55832,
+      "sha256": "52ad1fb3172ea05c687f31c9849445a4b6aebf760a4c14de194974aebc75fe13",
+      "project_paths": [],
+      "dimensions": [
+        196,
+        214
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Marked crate, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-crate-spoon",
+      "path": "assets/web/crookhaven/sprites/crate-spoon.webp",
+      "format": "webp",
+      "bytes": 55080,
+      "sha256": "69f8ea642b25003eca75bf9429edbecc3b13aa2086f63931cc87405be913f209",
+      "project_paths": [],
+      "dimensions": [
+        198,
+        215
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Marked crate, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-crate-sun",
+      "path": "assets/web/crookhaven/sprites/crate-sun.webp",
+      "format": "webp",
+      "bytes": 57850,
+      "sha256": "949f1d4c3799f45952259f8c7d2dc4fbc1c3962154ef23558c4e6905abe4edde",
+      "project_paths": [],
+      "dimensions": [
+        199,
+        214
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Marked crate, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-npc-boom",
+      "path": "assets/web/crookhaven/sprites/npc-boom.webp",
+      "format": "webp",
+      "bytes": 45918,
+      "sha256": "e96948f032fd1426ac329f60c797e6af1da79725cca2161cfbaa7cef52d42bdf",
+      "project_paths": [],
+      "dimensions": [
+        149,
+        230
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Small standing figure, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-npc-finch",
+      "path": "assets/web/crookhaven/sprites/npc-finch.webp",
+      "format": "webp",
+      "bytes": 37670,
+      "sha256": "4bae936fcb01f0ed993447f0192237738836f137867f9a2062d9602034efa056",
+      "project_paths": [],
+      "dimensions": [
+        107,
+        250
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Small standing figure, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-npc-mags",
+      "path": "assets/web/crookhaven/sprites/npc-mags.webp",
+      "format": "webp",
+      "bytes": 45434,
+      "sha256": "696de3b4c906bfe38b0c603def274d8a557f6480d8173954ca49aeba77610516",
+      "project_paths": [],
+      "dimensions": [
+        144,
+        280
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Small standing figure, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-npc-nibbles",
+      "path": "assets/web/crookhaven/sprites/npc-nibbles.webp",
+      "format": "webp",
+      "bytes": 37762,
+      "sha256": "79c07c1c8d03522ebb1834ac4dd2877fb7121d8a35e4583635b3d3517e420cdf",
+      "project_paths": [],
+      "dimensions": [
+        112,
+        280
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [
+        "char.nibbles"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Small standing figure, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-npc-pip",
+      "path": "assets/web/crookhaven/sprites/npc-pip.webp",
+      "format": "webp",
+      "bytes": 40288,
+      "sha256": "d2737c87cbb426030348111f4d7cd12d30cf2418b8cf9894e52e9eba9ea74b31",
+      "project_paths": [],
+      "dimensions": [
+        158,
+        209
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Small standing figure, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-npc-squeak",
+      "path": "assets/web/crookhaven/sprites/npc-squeak.webp",
+      "format": "webp",
+      "bytes": 37776,
+      "sha256": "5f8de247c7cdbfb73b3e58b292bbab01bbf3165f8dd7fd258b3af30ba0ee8f9a",
+      "project_paths": [],
+      "dimensions": [
+        117,
+        250
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [
+        "char.squeak"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Small standing figure, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-npc-velvet",
+      "path": "assets/web/crookhaven/sprites/npc-velvet.webp",
+      "format": "webp",
+      "bytes": 38394,
+      "sha256": "195bb52690fb735fc73a424e9189ad42df7edfb5a37918bd15e8344e8160f987",
+      "project_paths": [],
+      "dimensions": [
+        115,
+        250
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [
+        "char.velvet"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Small standing figure, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-prop-barrels",
+      "path": "assets/web/crookhaven/sprites/prop-barrels.webp",
+      "format": "webp",
+      "bytes": 53510,
+      "sha256": "2999db5f478d3789a6e1bce6a19dd4330354a260382d5e9509d37ff975302a95",
+      "project_paths": [],
+      "dimensions": [
+        210,
+        214
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-prop-books",
+      "path": "assets/web/crookhaven/sprites/prop-books.webp",
+      "format": "webp",
+      "bytes": 62208,
+      "sha256": "081ad94d19c3f795973a8c536068cc9b76fb7b0af6d14c54a70cfc6d91d6480c",
+      "project_paths": [],
+      "dimensions": [
+        218,
+        246
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-prop-column",
+      "path": "assets/web/crookhaven/sprites/prop-column.webp",
+      "format": "webp",
+      "bytes": 43738,
+      "sha256": "002efc48a0559bc9ba9bd5b18a9a93a7359d5ab473e1f14ff68f2d95f9796f05",
+      "project_paths": [],
+      "dimensions": [
+        126,
+        262
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-prop-cypress",
+      "path": "assets/web/crookhaven/sprites/prop-cypress.webp",
+      "format": "webp",
+      "bytes": 25864,
+      "sha256": "dc7de1b165d5d273269cb4af6973dd28389ccf61f7f5591a55418c3533ca9663",
+      "project_paths": [],
+      "dimensions": [
+        86,
+        247
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-prop-herbs",
+      "path": "assets/web/crookhaven/sprites/prop-herbs.webp",
+      "format": "webp",
+      "bytes": 56522,
+      "sha256": "663c069943ddb251c2fa7a6b797f54b8dac391469d91a8e640ad2f71e4397cd0",
+      "project_paths": [],
+      "dimensions": [
+        188,
+        201
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-prop-maple",
+      "path": "assets/web/crookhaven/sprites/prop-maple.webp",
+      "format": "webp",
+      "bytes": 62534,
+      "sha256": "a0ada0b5a7b1a298651ba02ac5caebc6f7197dbe3080454b90f83dde159244bf",
+      "project_paths": [],
+      "dimensions": [
+        229,
+        235
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-prop-stall-green",
+      "path": "assets/web/crookhaven/sprites/prop-stall-green.webp",
+      "format": "webp",
+      "bytes": 55776,
+      "sha256": "6ad9d222a5cd3ae744cc2846f2cf048d5afa6d98717b3498026489961e267273",
+      "project_paths": [],
+      "dimensions": [
+        200,
+        230
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-prop-stall-red",
+      "path": "assets/web/crookhaven/sprites/prop-stall-red.webp",
+      "format": "webp",
+      "bytes": 59006,
+      "sha256": "188d1610579c48c5c49b5d18141b3334ac71698a6b4e6babeb5a04a91a69227f",
+      "project_paths": [],
+      "dimensions": [
+        199,
+        234
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-prop-still",
+      "path": "assets/web/crookhaven/sprites/prop-still.webp",
+      "format": "webp",
+      "bytes": 58568,
+      "sha256": "b9a31e8c4bef5dd1d4d49c43003d1a1e6dc7d36fec0d9e5cd745a20548852ced",
+      "project_paths": [],
+      "dimensions": [
+        184,
+        270
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Street prop, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-building-spoon",
+      "path": "assets/web/crookhaven/buildings/spoon.webp",
+      "format": "webp",
+      "bytes": 67958,
+      "sha256": "80fd53c2a971d317bc5e4565001b1a376c9344511cab86b397f76917601510b7",
+      "project_paths": [],
+      "dimensions": [
+        473,
+        394
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Exterior, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-building-market",
+      "path": "assets/web/crookhaven/buildings/market.webp",
+      "format": "webp",
+      "bytes": 46426,
+      "sha256": "4c106ad949bbf51ccb55c51faa2ecbcef086b8032767554e0fc9446bcb6e33c8",
+      "project_paths": [],
+      "dimensions": [
+        490,
+        265
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.market"
+      ],
+      "purpose": "Exterior, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-building-temple",
+      "path": "assets/web/crookhaven/buildings/temple.webp",
+      "format": "webp",
+      "bytes": 40614,
+      "sha256": "c3ba3db458f751d1747e52d4c961ee13732468b0def7467e2493cfab9a32d310",
+      "project_paths": [],
+      "dimensions": [
+        471,
+        308
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.temple"
+      ],
+      "purpose": "Exterior, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-building-workshop",
+      "path": "assets/web/crookhaven/buildings/workshop.webp",
+      "format": "webp",
+      "bytes": 51956,
+      "sha256": "b740e7d5639e3615b8f3f056d24963b5968da32268bb19b0465fcd7dc36fc555",
+      "project_paths": [],
+      "dimensions": [
+        460,
+        341
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.boom-workshop"
+      ],
+      "purpose": "Exterior, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-building-guildhall",
+      "path": "assets/web/crookhaven/buildings/guildhall.webp",
+      "format": "webp",
+      "bytes": 52480,
+      "sha256": "c5363f622b6eb520a898446066c199153deb3efaf2fc04729be2f7f6f4e21904",
+      "project_paths": [],
+      "dimensions": [
+        500,
+        487
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.guildhall"
+      ],
+      "purpose": "Exterior, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-building-attic",
+      "path": "assets/web/crookhaven/buildings/attic.webp",
+      "format": "webp",
+      "bytes": 53816,
+      "sha256": "2ac920219984d9fbabdb2a7edb45fdf6f1c31e69b30cb7bfe65e7f3019d1a6d3",
+      "project_paths": [],
+      "dimensions": [
+        454,
+        479
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.pips-attic"
+      ],
+      "purpose": "Exterior, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-building-ruins",
+      "path": "assets/web/crookhaven/buildings/ruins.webp",
+      "format": "webp",
+      "bytes": 67970,
+      "sha256": "9254657bb9cf31cb3b6667dcf4a38d017a41033bb86faed503633dc3f64b2703",
+      "project_paths": [],
+      "dimensions": [
+        493,
+        458
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.old-ruins"
+      ],
+      "purpose": "Exterior, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-building-press",
+      "path": "assets/web/crookhaven/buildings/press.webp",
+      "format": "webp",
+      "bytes": 53146,
+      "sha256": "34876c7e30f5d500eced90bbed3ec2ef97bc0e4b2edafe4d968bab0a154e383b",
+      "project_paths": [],
+      "dimensions": [
+        488,
+        444
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.vine-print-room"
+      ],
+      "purpose": "Exterior, transparent",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-texture-cobble",
+      "path": "assets/web/crookhaven/textures/cobble.webp",
+      "format": "webp",
+      "bytes": 38812,
+      "sha256": "0ae740cbf7ccf1e0f7cc77f4fb9c3a2c4a096a7bd411e22dde1f57f7ed82dcc9",
+      "project_paths": [],
+      "dimensions": [
+        436,
+        436
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Repeating texture",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-texture-flags",
+      "path": "assets/web/crookhaven/textures/flags.webp",
+      "format": "webp",
+      "bytes": 15806,
+      "sha256": "647181f6297697b10af00516e0be4d442a0fceb59f53c9a0544981a25f932cbd",
+      "project_paths": [],
+      "dimensions": [
+        436,
+        436
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Repeating texture",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-texture-boards",
+      "path": "assets/web/crookhaven/textures/boards.webp",
+      "format": "webp",
+      "bytes": 24068,
+      "sha256": "b34f5bc444c66da7583666ef99f72cd69ab72ff61aeedf4dfab9abc5b13d4284",
+      "project_paths": [],
+      "dimensions": [
+        436,
+        436
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Repeating texture",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-texture-ruin",
+      "path": "assets/web/crookhaven/textures/ruin.webp",
+      "format": "webp",
+      "bytes": 31088,
+      "sha256": "d6fa47d0ff0c3fec83d6f38735579695be36038dad2918916bdb2f333bfbe0a2",
+      "project_paths": [],
+      "dimensions": [
+        436,
+        436
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Repeating texture",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-texture-rubble",
+      "path": "assets/web/crookhaven/textures/rubble.webp",
+      "format": "webp",
+      "bytes": 61528,
+      "sha256": "13ac955e71784f967061c2c3e1fe267f1c9a6fd85f1407c0c83395f9db101a42",
+      "project_paths": [],
+      "dimensions": [
+        436,
+        436
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Repeating texture",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-texture-ashlar",
+      "path": "assets/web/crookhaven/textures/ashlar.webp",
+      "format": "webp",
+      "bytes": 35226,
+      "sha256": "c72d75909d39db5cdd364e7c3ffb07774782f67dff5adc01b5ec530e2a5bc86a",
+      "project_paths": [],
+      "dimensions": [
+        436,
+        436
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Repeating texture",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-texture-shingle",
+      "path": "assets/web/crookhaven/textures/shingle.webp",
+      "format": "webp",
+      "bytes": 38074,
+      "sha256": "f836bcacbc270f1d3f3dc75197e514923883176d99652a31b00380a5693224eb",
+      "project_paths": [],
+      "dimensions": [
+        436,
+        436
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Repeating texture",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-texture-ivy",
+      "path": "assets/web/crookhaven/textures/ivy.webp",
+      "format": "webp",
+      "bytes": 62638,
+      "sha256": "0cd4b724d8988f23c47dd92b6a924bfbc483afe0e18ed280f57520943f0ca61b",
+      "project_paths": [],
+      "dimensions": [
+        436,
+        436
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Repeating texture",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-scene-title-wide",
+      "path": "assets/web/crookhaven/scenes/title-wide.webp",
+      "format": "webp",
+      "bytes": 137840,
+      "sha256": "18ef59f97318ea27a2ab6aefccd0bf2ad7efc8695215ce82c283d104edb4d354",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [
+        "char.brick",
+        "char.squeak"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crookhaven"
+      ],
+      "purpose": "Night delivery scene for the web",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.crookhaven-scene-title-tall",
+      "path": "assets/web/crookhaven/scenes/title-tall.webp",
+      "format": "webp",
+      "bytes": 123782,
+      "sha256": "f10877c4d24bcf04ff8ea11c77dcf1a35d2f8057f58b8309ee43b0f2996aa0e4",
+      "project_paths": [],
+      "dimensions": [
+        768,
+        1024
+      ],
+      "license": "AI-generated for the owner project; review-only draft. Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from its master with the flat background removed; pixels otherwise unchanged apart from scaling and WebP compression.",
+      "characters": [
+        "char.brick",
+        "char.squeak"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crookhaven"
+      ],
+      "purpose": "Night delivery scene for the web",
+      "used_in_game": false,
+      "used_in": [
+        "game.crookhaven-couriers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
     }
   ]
 }
