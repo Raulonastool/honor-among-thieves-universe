@@ -17,7 +17,7 @@ Draft art production inventory. Existing assets are preferred; proposals below a
 | prop.guild-stamp | Guild claim stamp | Clause Nine | Original hand-carved seal, not a real official seal |
 | prop.vine-press | Printing press | Daily Vine | Wooden hand-press with brass/iron mechanisms; aesthetic concept |
 
-## Draft art available from Crookhaven Couriers
+## Approved art from Crookhaven Couriers
 
 Barrels, two market stalls, herb bed, potted cypress, autumn maple, alchemy still, star-globe with books, ruined column, and nine marked crates. See [the Crookhaven art kit](../crookhaven/README.md).
 

@@ -15,7 +15,7 @@ The complete text, sorted by character and place, is in [crookhaven-couriers-wri
 | CC-05 | Mags owns a second lute, "in case the first one gets tired." | Her lute | Any game, as a running joke |
 | CC-06 | The temple has a very small chapel and prized herb beds. | `loc.temple` | Any game |
 | CC-07 | Weekday regulars: the Spoon on Monday, Finch Tuesday, Nibbles Wednesday, Boom Thursday, Mags Friday, Pip Saturday, Velvet Sunday. | Nothing; new | Best kept to this game |
-| CC-08 | The eight building exteriors and the small standing figures. | The draft town map and turnarounds | Draft art; Raul still to approve the look |
+| CC-08 | The eight building exteriors and the small standing figures. | The draft town map and turnarounds | Any game in this franchise; art approved |
 
 ## Settled
 Raul asked for an open-ended universe and the most fun answers. See [An open-ended universe](../OPEN_UNIVERSE.md).
