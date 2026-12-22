@@ -14,11 +14,6 @@ Honor Among Thieves remains flagship. Build independent experiences with reusabl
 | 8 | The Unqualified King | Finch, Velvet | Bluffing and civic tasks |
 | 9 | The Dungeon Was the Hard Part | Rotating party | Cooperative rescue, traps and puzzles |
 
-## First MVP — Forty-Seven Spells
-12 handcrafted puzzles, 3 chapters, phone first; no mandatory signup, instant reset, undo, deterministic rules, existing Pip expressions, one studio environment, rune slab and a few puzzle glyphs. Teach by action. Example: levitate rug instead of key; guide key toward a mouse-sized passage. No need to implement all 47 spells. First four puzzles should be tested before polishing the rest. Five fresh testers: four can complete first without assistance, median rule comprehension under one minute, three choose to continue voluntarily; no unreachable states. Publish only after visual and mobile review. New rules are game-specific until separately canonized.
-
-Defer shared economy, identity, blockchain and hub until actual cross-game demand and platform feasibility are proven. No live flagship changes in this branch.
-
 ## Built outside the numbered list — Crookhaven Couriers
 Brick and Squeak, crate-pushing puzzles. Ten handmade deliveries and a daily puzzle with its own standings. Playable and in review; see [game record](crookhaven-couriers.json).
 
@@ -28,3 +23,8 @@ What later games can borrow:
 - **Standings come from replayed moves**, not a score the player's browser reports.
 - **Story sits on top of the rules**, keyed by permanent IDs. Text and art can change without breaking puzzles or saved progress.
 - **A failed attempt costs nothing.** Unlimited undo suits this world's tone.
+
+## First MVP — Forty-Seven Spells
+12 handcrafted puzzles, 3 chapters, phone first; no mandatory signup, instant reset, undo, deterministic rules, existing Pip expressions, one studio environment, rune slab and a few puzzle glyphs. Teach by action. Example: levitate rug instead of key; guide key toward a mouse-sized passage. No need to implement all 47 spells. First four puzzles should be tested before polishing the rest. Five fresh testers: four can complete first without assistance, median rule comprehension under one minute, three choose to continue voluntarily; no unreachable states. Publish only after visual and mobile review. New rules are game-specific until separately canonized.
+
+Defer shared economy, identity, blockchain and hub until actual cross-game demand and platform feasibility are proven. No live flagship changes in this branch.

@@ -9,7 +9,7 @@ The complete text, sorted by character and place, is in [crookhaven-couriers-wri
 | ID | Proposal | Builds on | Suggested answer |
 |---|---|---|---|
 | CC-01 | After the dungeon, Squeak runs a delivery business and Brick does the carrying. | Squeak's contracts; Brick carried everyone out, twice | Approve |
-| CC-02 | Brick and Squeak have a working friendship: `rel.brick-squeak`. The existing list had no link between them. | Both characters' shipped voices | Approve |
+| CC-02 | Brick and Squeak work together by choice: Squeak signs the contracts and supervises, Brick carries. | Their shipped voices. The Late Mr. Tuttle proposes the same friendship as `rel.squeak-brick`; use that one ID for both games | Approve together with that proposal |
 | CC-03 | The Daily Vine reports on small local events as well as treasure. | The established newspaper | Approve |
 | CC-04 | Squeak's clause one: "the crate goes on the red mat. The rest is commentary." It belongs to the delivery contract, not the party contract, where only clauses two and nine are known. | `doc.contract` | Approve as a separate contract |
 | CC-05 | Mags owns a second lute, "in case the first one gets tired." | Her lute | Approve as a running joke |
