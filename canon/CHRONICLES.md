@@ -31,3 +31,11 @@ These episodes establish emotional texture without assigning ages, origins, fami
 ## Writing restrictions
 
 Don't make a character only their joke. Finch is competent enough to be followed; Brick is courageous and sensitive; Mags is a talented performer; Pip is resourceful; Velvet can be generous; Boom can repair; Nibbles is compassionate; Squeak protects fair agreements. Their faults are comic pressures, not the entire person. Relationships may evolve in a story but no character is killed, permanently exiled, married or assigned a family relationship without an explicit owner decision.
+
+## Proposed episode from Crookhaven Couriers
+
+| Episode | Cast | Story seed | Possible game |
+|---|---|---|---|
+| Ten Contracts | Squeak, Brick | After the dungeon, Squeak signs ten delivery contracts. Brick learns of it from the newspaper, and carries them anyway. | Crookhaven Couriers (built) |
+
+Details and open questions: [proposals](proposals/crookhaven-couriers.md).

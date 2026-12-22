@@ -181,6 +181,14 @@
       "nature": "Affectionate frustration",
       "description": "Repairs and rescue planning after experiments.",
       "status": "proposed"
+    },
+    {
+      "id": "rel.brick-squeak",
+      "from": "char.brick",
+      "to": "char.squeak",
+      "nature": "Hauler and paperwork",
+      "description": "Squeak signs the contracts and supervises; Brick does the carrying. Squeak counts every step; neither would trust anyone else with the job.",
+      "status": "proposed"
     }
   ],
   "locations": [

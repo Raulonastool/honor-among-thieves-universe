@@ -17,6 +17,10 @@ Draft art production inventory. Existing assets are preferred; proposals below a
 | prop.guild-stamp | Guild claim stamp | Clause Nine | Original hand-carved seal, not a real official seal |
 | prop.vine-press | Printing press | Daily Vine | Wooden hand-press with brass/iron mechanisms; aesthetic concept |
 
+## Draft art available from Crookhaven Couriers
+
+Barrels, two market stalls, herb bed, potted cypress, autumn maple, alchemy still, star-globe with books, ruined column, and nine marked crates. See [the Crookhaven art kit](../crookhaven/README.md).
+
 ## Asset variants and QA
 
 Master PNG for concept or approved illustration; WebP for game bundle if needed; no production variants for unapproved drafts. Isolated prop render, scale cue if required, read at 32–64 px, neutral studio parchment, consistent ink-and-watercolor storybook tier B. Record master source, prompt and reference hashes, review status, rights status and SHA-256. Props carried by characters should match their approved model sheet. No new game should depend on all props being rendered first.

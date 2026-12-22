@@ -8,6 +8,7 @@ Shared source of truth for games in this original universe. Honor Among Thieves 
 - [Canon governance and decision log](canon/README.md)
 - [Visual reference sheets](style/characters/README.md) and [art standards](style/README.md)
 - [Spin-off roadmap](games/ROADMAP.md)
+- [Crookhaven Couriers: proposals to review](canon/proposals/crookhaven-couriers.md) and [art kit](style/crookhaven/README.md)
 
 The original [audit](UNIVERSE_AUDIT.md), [character registry](CHARACTERS.json), [world registry](WORLD.json), source and reference history are preserved. Proposed development fields are separate from shipped facts. Validate the kit with `node tools/validate-universe.mjs` in a full checkout.
 

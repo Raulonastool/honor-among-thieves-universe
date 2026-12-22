@@ -39,3 +39,6 @@ Preserve existing title scene and two historical tavern backgrounds. Do not reus
 
 ## Map concept
 [View the illustrated Crookhaven map with legend](MAP.md).
+
+## Exterior drafts
+Eight separate building exteriors, matching the town map, are in [the Crookhaven art kit](../crookhaven/README.md). They are drafts awaiting approval and do not fix floor plans.

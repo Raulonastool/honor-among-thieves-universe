@@ -31,6 +31,8 @@ Use the `speech` and `dialogue` fields. Quick test: hide the name; can you still
 | Nibbles | "Sanctuary. Page twelve." | Free favors |
 | Squeak | "Clause nine. Look it up." | Vagueness |
 
+**Pronouns:** check `CHARACTERS.json` before writing about anyone. Pip and Nibbles are they/them (CON-04).
+
 **Tone:** warm, dry, brief. Mock the behavior, not the person. No gore, cruelty or modern slang. A joke about an event must match what happened.
 
 ## Making art

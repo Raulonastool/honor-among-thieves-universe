@@ -1,0 +1,251 @@
+{
+  "schema": 1,
+  "reviewStatus": "draft",
+  "generations": [
+    {
+      "assetId": "asset.crookhaven-brick-sprites-master",
+      "path": "assets/masters/crookhaven/brick-sprites-v1-draft.png",
+      "date": "2026-12-22",
+      "provider": "Google Gemini API through Bash.tv",
+      "model": "gemini-3-pro-image",
+      "requestedSize": "1024x1024",
+      "prompt": "Game sprite sheet of this exact badger character, Brick, redrawn as a compact chibi game piece: oversized head and helmet (about half of total height), short stocky body, stubby legs, WITHOUT his shield. Keep identity: rounded steel kettle helmet with rivets and rust, white badger face with black eye stripes, tired half-closed eyes, black nose, dark chainmail collar, big steel pauldrons, burgundy tabard with gold trim, leather belt, brown gloves and boots. Clean dark ink outline, soft cel shading with watercolor texture, light from the upper left. Slightly elevated camera looking down about 30 degrees.\nExact grid of 3 columns by 3 rows, nine separate full-body figures, all the same size, generously spaced, never touching or overlapping.\nRow 1 standing still: column 1 facing the viewer; column 2 facing right in pure side profile; column 3 back view facing away.\nRow 2 mid-stride walking, one boot lifted: same three directions in the same order.\nRow 3 pushing with both gloved arms stretched straight out in front, leaning in with effort: column 1 toward the viewer; column 2 to the right in profile; column 3 away, seen from the back.\nBackground: perfectly flat solid pure green #00FF00 everywhere, no shadows, no ground, no gradient. No text, no labels, no grid lines, no objects.",
+      "referenceImages": [
+        {
+          "path": "assets/masters/concepts/turnarounds/brick-turnaround-v1-draft.png",
+          "sha256": "6ce5824bb49ab96a771c455affb4a85fd146ccbd5556eaba5f059a5061051513"
+        },
+        {
+          "path": "assets/masters/portraits/brick-neutral.png",
+          "sha256": "11ac00a09a33f648729e35c6a6589c017bc41d7e8dee45d6ca1120c616c2462f"
+        }
+      ],
+      "sha256": "36503a413b77da6800442b5b16f1312ac4fb1d81ee6786130e5f9445647aca30"
+    },
+    {
+      "assetId": "asset.crookhaven-customers-a-master",
+      "path": "assets/masters/crookhaven/customers-a-v1-draft.png",
+      "date": "2026-12-22",
+      "provider": "Google Gemini API through Bash.tv",
+      "model": "gemini-3-pro-image",
+      "requestedSize": "1024x768",
+      "prompt": "Exactly three chibi game pieces in one horizontal row, widely spaced, full body, standing, facing the viewer, feet on the same line. Same chibi proportions (large head about 45% of height, short body, stubby legs), dark ink outline and watercolor shading as the badger in the fourth reference.\nLeft: the fox from the first reference: orange and white fur, tall black-tipped ears, narrow confident eyes with dark brows, burgundy cape with gold trim and gold clasp (hood down), white shirt, dark waistcoat, belt, dark gloves, green trousers, brown boots.\nMiddle: the magpie from the second reference: solid black feathered head and grey beak, one white oval cheek spot, burgundy beret with a long peach feather, gold earring, burgundy and purple jerkin, puffy cream sleeves, black hands, lute on her back, purple breeches, boots.\nRight: the cat from the third reference: dark slate-blue-grey fur with a cream muzzle and cream throat stripe, half-lidded green eyes, delicate gold circlet, pearl necklace, floor-length burgundy-plum gown with gold embroidered center panel and wide sleeves.\nCopy the colors, markings and outfits exactly. Background perfectly flat solid pure green #00FF00, no shadows, no ground, no text.",
+      "referenceImages": [
+        {
+          "path": "assets/masters/concepts/turnarounds/finch-turnaround-v1-draft.png",
+          "sha256": "a105a533cce56a7a5109a33f26e22ee5fbc33bd5e9568a4f8e85eb2228730728"
+        },
+        {
+          "path": "assets/masters/concepts/turnarounds/mags-turnaround-v1-draft.png",
+          "sha256": "6a8c1838d7eb4678974dcbcd9f67e50b70eaff2d015cbabe7cf6742217615b48"
+        },
+        {
+          "path": "assets/masters/concepts/turnarounds/velvet-turnaround-v1-draft.png",
+          "sha256": "27569457a591c43ee957a32336bca81800bc2518122dacc873e3b181698ca2cf"
+        },
+        {
+          "url": "https://user-uploads.bashcdn.com/agent-generated/03hgnf8vm72qgvmdese58xs86.png",
+          "note": "Earlier generation from this same project"
+        }
+      ],
+      "sha256": "ffecc6d64f809e50e7079a7f1d2a7dc42359cfe5c6ee623f9bdb15bedc159fbb"
+    },
+    {
+      "assetId": "asset.crookhaven-customers-b-master",
+      "path": "assets/masters/crookhaven/customers-b-v1-draft.png",
+      "date": "2026-12-22",
+      "provider": "Google Gemini API through Bash.tv",
+      "model": "gemini-3-pro-image",
+      "requestedSize": "1024x768",
+      "prompt": "Exactly three chibi game pieces in one horizontal row, widely spaced, full body, standing, facing the viewer, feet on the same line. Same chibi proportions (large head about 45% of height, short body, stubby legs), dark ink outline and watercolor shading as the badger in the fourth reference.\nLeft: the rat from the first reference: grey fur, narrow face, pink nose, skeptical amber eyes, big pink ears, brown felt hat with a large GREEN FEATHER and a small white feather, brown leather jacket covered in pouches and buckles, rolled parchment scroll in the shoulder strap, brown breeches, laced boots, long pink tail; he holds a white quill in one hand and an open parchment in the other.\nMiddle: the toad from the second reference: broad olive-green warty toad, pale yellow throat, brass goggles on top of head, scorched brown leather apron, bandolier of small colored vials, utility boots.\nRight: the rabbit from the third reference: tan fur, very tall ears with pink insides, gentle brown eyes, long cream robe to the ankles with gold trim, evergreen stole with gold embroidery, gold sun pendant.\nCopy the colors, markings and outfits exactly. Background perfectly flat solid pure magenta #FF00FF, no shadows, no ground, no text.",
+      "referenceImages": [
+        {
+          "path": "assets/masters/concepts/turnarounds/squeak-turnaround-v1-draft.png",
+          "sha256": "06d6406aee8770f5f8bbfc9d4e276c88bea18877ddfa68fbbea5dfe8387c3bb9"
+        },
+        {
+          "path": "assets/masters/concepts/turnarounds/boom-turnaround-v1-draft.png",
+          "sha256": "9a4e69e7448fbca9c4e1724103c6ac2b76518c7a50da69cafaa0f8bb2c9846c1"
+        },
+        {
+          "path": "assets/masters/concepts/turnarounds/nibbles-turnaround-v1-draft.png",
+          "sha256": "69ce0e6c43b120837224feabe7f33c86a351d89dd80f13642a43f8acbfece800"
+        },
+        {
+          "url": "https://user-uploads.bashcdn.com/agent-generated/03hgnf8vm72qgvmdese58xs86.png",
+          "note": "Earlier generation from this same project"
+        }
+      ],
+      "sha256": "4c608aa43cbdd717f238d848655d36e48f74c3a1d614902aa768b704bc887499"
+    },
+    {
+      "assetId": "asset.crookhaven-customers-pip-master",
+      "path": "assets/masters/crookhaven/customers-pip-v1-draft.png",
+      "date": "2026-12-22",
+      "provider": "Google Gemini API through Bash.tv",
+      "model": "gemini-3-pro-image",
+      "requestedSize": "1024x1024",
+      "prompt": "Game sprite sheet. Redraw these characters from the first reference as compact chibi game pieces in exactly the proportions, line and shading style of the badger sprites in the second reference (oversized head about half of total height, short body, stubby legs, clean dark ink outline, watercolor shading, light from upper left, camera slightly elevated). Preserve each character's species, markings and clothing exactly.\nExact grid of 3 columns by 3 rows; one full-body figure per cell, standing, facing the viewer, similar scale (Pip clearly smallest), generous spacing, never touching:\nRow 1: Finch the fox (burgundy hooded cloak, gold clasp, green trousers); Mags the magpie (burgundy beret with long peach feather, white cheek spot, lute on back); Pip the small white mouse (midnight-blue wizard hat and robe with gold stars, round gold spectacles, big pink ears).\nRow 2: Velvet the grey cat (plum gown with gold embroidery, gold circlet, green eyes, pearls); Boom the round green toad (goggles on head, scorched leather apron, bandolier of small vials); Nibbles the tan rabbit (cream robe, evergreen stole, gold sun pendant, tall ears).\nRow 3: Squeak the grey rat (brown felt hat with green feather, brown pocketed jacket, rolled scroll) holding a clipboard-like parchment and quill; Squeak again, delighted, both arms raised; Squeak again, appalled, hands on cheeks.\nNo badger in the output. Background: perfectly flat solid pure magenta #FF00FF everywhere, no shadows, no ground. No text, no grid lines.",
+      "referenceImages": [
+        {
+          "path": "assets/masters/concepts/party-scale-v2-draft.png",
+          "sha256": "dd10b8c22419fb013b7b0a7de647e9beb83d247bdc3ebaf6250cabe53b7bf3f4"
+        },
+        {
+          "url": "https://user-uploads.bashcdn.com/agent-generated/03hgnf8vm72qgvmdese58xs86.png",
+          "note": "Earlier generation from this same project"
+        }
+      ],
+      "sha256": "5e0ae7c7045edc2f96e6a8e1894af16c557c85892a29dbeb82a95eb46374bed8"
+    },
+    {
+      "assetId": "asset.crookhaven-crates-master",
+      "path": "assets/masters/crookhaven/crates-v1-draft.png",
+      "date": "2026-12-22",
+      "provider": "Google Gemini API through Bash.tv",
+      "model": "gemini-3-pro-image",
+      "requestedSize": "1024x1024",
+      "prompt": "Sprite sheet for a top-down puzzle game, hand-inked confident black linework with gouache and watercolor texture, whimsical medieval storybook, matching the references' ink-and-watercolor style.\nExact grid of 3 columns by 3 rows: nine separate wooden delivery crates, all identical in size, shape and camera angle: seen straight from the front and tilted from above, so the square lid and the front face are both fully visible, with NO side faces visible and no isometric rotation (edges are horizontal and vertical). Sturdy warm honey-oak planks, darker plank frame, small iron corner brackets, twine tied in a cross with a red wax seal on the center of the lid. Chunky, instantly readable at small size.\nEach has a different picture painted in dark ink on the front face: 1 a bent spoon, 2 a lute, 3 a rolled map, 4 a cat paw mask, 5 a sun disc, 6 a potion flask, 7 a feather quill, 8 a star and crescent moon, 9 a crown.\nGenerous equal spacing, never touching. Light from the upper left. Background: perfectly flat solid pure magenta #FF00FF everywhere, no cast shadows, no ground. No text, no letters, no grid lines.",
+      "referenceImages": [
+        {
+          "path": "assets/masters/treasures/goblet.png",
+          "sha256": "74042c7c9cacdd7363335eb2bcad02ee1fdd3b37e79bbea73b5c018f7db1871e"
+        },
+        {
+          "path": "assets/masters/concepts/crookhaven-town-map-v1-draft.png",
+          "sha256": "03b57cafe72f114d1f45e1299c52c07e931c94e1a88f5be789319f03de4ecd76"
+        }
+      ],
+      "sha256": "eb1e514c25b7106d2e43844ce96449e072209cdc96e0e0c4002c25a741b351fe"
+    },
+    {
+      "assetId": "asset.crookhaven-props-a-master",
+      "path": "assets/masters/crookhaven/props-a-v1-draft.png",
+      "date": "2026-12-22",
+      "provider": "Google Gemini API through Bash.tv",
+      "model": "gemini-3-pro-image",
+      "requestedSize": "1024x1024",
+      "prompt": "Sprite sheet of nine immovable street obstacles for a top-down puzzle game, in exactly the ink-and-watercolor storybook style of the reference map: confident dark ink linework, visible watercolor washes, muted natural colors.\nExact grid of 3 columns by 3 rows, nine separate objects, similar overall size, each compact and standing on a roughly square footprint, seen from the front and tilted slightly from above. Generous equal spacing, never touching.\nRow 1: a pyramid stack of three round ale barrels; a small market stall with a burgundy and cream striped awning and baskets of apples; a small market stall with an evergreen and cream striped awning and cheeses.\nRow 2: a round stone herb planter overflowing with flowering herbs; a small slender cypress tree in a cream stone pot; a squat autumn orange broadleaf tree with a gnarled trunk.\nRow 3: a big round copper alchemy still with a curling pipe and a purple glow, on a scorched stone base; a stack of old books on a wooden stand topped by a brass armillary sphere, with midnight-blue star cloth; a broken ancient mossy stone column with ivy.\nNone may look like a wooden box or crate. Light from the upper left. Background: perfectly flat solid pure magenta #FF00FF everywhere, no cast shadows, no ground. No text, no grid lines.",
+      "referenceImages": [
+        {
+          "path": "assets/masters/concepts/crookhaven-town-map-v1-draft.png",
+          "sha256": "03b57cafe72f114d1f45e1299c52c07e931c94e1a88f5be789319f03de4ecd76"
+        }
+      ],
+      "sha256": "3fcd3f5f480a6502fedd0d4db1b795a481841ef7d5f40c680c021ee575269a59"
+    },
+    {
+      "assetId": "asset.crookhaven-floors-master",
+      "path": "assets/masters/crookhaven/floors-v1-draft.png",
+      "date": "2026-12-22",
+      "provider": "Google Gemini API through Bash.tv",
+      "model": "gemini-3-pro-image",
+      "requestedSize": "1024x1024",
+      "prompt": "Four ground texture swatches for a top-down game, in the ink-and-watercolor style of the reference map: thin soft ink lines, gentle pale watercolor washes, LOW contrast and calm so game pieces read clearly on top. Viewed perfectly straight down, no perspective, evenly lit, pattern continuing uniformly to every edge.\nThe image is divided into exactly four equal square quadrants meeting directly in the middle, with no gaps, borders or gutters:\nTop left: warm pale tan rounded cobblestones, small stones.\nTop right: pale cream temple flagstones, large irregular slabs with tiny sprigs of grass in the seams.\nBottom left: worn honey-brown wooden floorboards, running horizontally, with a few nails.\nBottom right: old pale grey-green ruin paving, cracked flat stones with patches of soft moss.\nNothing else: no objects, no shadows, no text.",
+      "referenceImages": [
+        {
+          "path": "assets/masters/concepts/crookhaven-town-map-v1-draft.png",
+          "sha256": "03b57cafe72f114d1f45e1299c52c07e931c94e1a88f5be789319f03de4ecd76"
+        }
+      ],
+      "sha256": "72ee0b2789f2698aa5fe03c188c1158840aee072b053a8a2a492fc186af56de7"
+    },
+    {
+      "assetId": "asset.crookhaven-walls-master",
+      "path": "assets/masters/crookhaven/walls-v1-draft.png",
+      "date": "2026-12-22",
+      "provider": "Google Gemini API through Bash.tv",
+      "model": "gemini-3-pro-image",
+      "requestedSize": "1024x1024",
+      "prompt": "Four building material texture swatches for a game, in the ink-and-watercolor style of the reference map: confident dark ink lines, visible watercolor washes, rich mid-dark tones. Viewed perfectly flat and straight on, no perspective, evenly lit, pattern continuing uniformly to every edge.\nThe image is divided into exactly four equal square quadrants meeting directly in the middle, with no gaps, borders or gutters:\nTop left: rough grey-brown rubble stone masonry wall, chunky irregular stones, a little moss.\nTop right: neat cream limestone block masonry in regular courses, slightly weathered.\nBottom left: midnight-blue slate roof shingles in overlapping rows, slightly uneven, a few with tiny painted gold stars.\nBottom right: dense dark evergreen ivy leaves covering old stone, a few stones peeking through.\nNothing else: no objects, no windows, no text.",
+      "referenceImages": [
+        {
+          "path": "assets/masters/concepts/crookhaven-town-map-v1-draft.png",
+          "sha256": "03b57cafe72f114d1f45e1299c52c07e931c94e1a88f5be789319f03de4ecd76"
+        }
+      ],
+      "sha256": "efc27096fee4c509443148ac3a8cd108d05443581e96c01150b0de5a476ac0d3"
+    },
+    {
+      "assetId": "asset.crookhaven-buildings-a-master",
+      "path": "assets/masters/crookhaven/buildings-a-v1-draft.png",
+      "date": "2026-12-22",
+      "provider": "Google Gemini API through Bash.tv",
+      "model": "gemini-3-pro-image",
+      "requestedSize": "1024x1024",
+      "prompt": "Sprite sheet of four building facades from the reference town map, redrawn larger in exactly the same ink-and-watercolor storybook style: confident ink linework, watercolor washes, warm glowing windows. Each seen straight from the front (flat elevation, base perfectly horizontal), wide rather than tall, complete, with a little shrubbery at the base.\nExact grid of 2 columns by 2 rows, equal size, wide spacing, never touching each other or the edges:\nTop left: the central tavern, crooked tall timber-framed inn with steep patched roofs, stone chimney, hanging sign with a picture of a bent spoon, barrels by the door.\nTop right: a row of three crooked market shops with striped burgundy and green awnings and a string of little pennants.\nBottom left: the temple, small cream stone building with arches, gold sun disc in the gable, cypress trees either side.\nBottom right: the alchemy workshop, repaired stone annex with a copper dome and bent pipes, a rounded glass window full of colored flasks, scorch marks, patched wall.\nBackground: perfectly flat solid pure magenta #FF00FF everywhere, no ground plane, no shadows. No text, no lettering.",
+      "referenceImages": [
+        {
+          "path": "assets/masters/concepts/crookhaven-town-map-v1-draft.png",
+          "sha256": "03b57cafe72f114d1f45e1299c52c07e931c94e1a88f5be789319f03de4ecd76"
+        }
+      ],
+      "sha256": "488b12856e1d440181d1c2223328d8a0c91d42c56b37e2878abdb88e7bfc0646"
+    },
+    {
+      "assetId": "asset.crookhaven-buildings-b-master",
+      "path": "assets/masters/crookhaven/buildings-b-v1-draft.png",
+      "date": "2026-12-22",
+      "provider": "Google Gemini API through Bash.tv",
+      "model": "gemini-3-pro-image",
+      "requestedSize": "1024x1024",
+      "prompt": "Sprite sheet of four building facades from the reference town map, redrawn larger in exactly the same ink-and-watercolor storybook style: confident ink linework, watercolor washes, warm glowing windows. Each seen straight from the front (flat elevation, base perfectly horizontal), wide rather than tall, complete, with a little shrubbery at the base.\nExact grid of 2 columns by 2 rows, equal size, wide spacing, never touching each other or the edges:\nTop left: the guildhall, formal dark stone and timber hall with a modest bell tower, burgundy and gold banners (plain, no lettering), arched door.\nTop right: the wizard's attic house, crooked timber house with midnight-blue roof painted with gold stars, a crescent moon weathervane, dormer window, lanterns.\nBottom left: ancient ruins, broken stone arches and columns with ivy, a dark barred dungeon gateway with two lit torches.\nBottom right: the newspaper print room, timber workshop with an open front showing a wooden hand press, blank paper sheets hanging to dry and tied paper bundles.\nBackground: perfectly flat solid pure magenta #FF00FF everywhere, no ground plane, no shadows. No text, no lettering.",
+      "referenceImages": [
+        {
+          "path": "assets/masters/concepts/crookhaven-town-map-v1-draft.png",
+          "sha256": "03b57cafe72f114d1f45e1299c52c07e931c94e1a88f5be789319f03de4ecd76"
+        }
+      ],
+      "sha256": "069101ec89e6eabab35493842585133b790e21fce8cfde41dba822ebbcae9688"
+    },
+    {
+      "assetId": "asset.crookhaven-title-wide-master",
+      "path": "assets/masters/crookhaven/title-wide-v1-draft.png",
+      "date": "2026-12-22",
+      "provider": "Google Gemini API through Bash.tv",
+      "model": "gemini-3-pro-image",
+      "requestedSize": "1024x768",
+      "prompt": "Keep this exact illustration, characters, poses, buildings, colors and style identical. Change only: (1) remove the modern gooseneck lamp from the parcel pile and replace it with a small dented brass candlestick poking out of the top; (2) remove the printed word on the scroll so the parchment header is blank with just illegible tiny quill squiggle lines; (3) make the long scroll clearly unroll in one continuous ribbon along the cobbles behind Squeak; (4) add warmer golden light spilling from the windows onto the cobbles and the characters' edges. No text anywhere.",
+      "referenceImages": [
+        {
+          "url": "https://user-uploads.bashcdn.com/agent-generated/03hgnf8vjazrabgg2kjsv0dzh.png",
+          "note": "Earlier generation from this same project"
+        }
+      ],
+      "sha256": "33d8188ba7f76ed3f975949be1f4774964bc983c497fa3597ce359d104aa475e"
+    },
+    {
+      "assetId": "asset.crookhaven-title-tall-master",
+      "path": "assets/masters/crookhaven/title-tall-v1-draft.png",
+      "date": "2026-12-22",
+      "provider": "Google Gemini API through Bash.tv",
+      "model": "gemini-3-pro-image",
+      "requestedSize": "768x1024",
+      "prompt": "Recompose this exact illustration as a tall portrait picture for a phone, same characters, same style, same dusk colors. Brick the badger with his absurd teetering tower of wooden crates and string-tied parcels in the middle, Squeak the rat close beside him on the right holding his quill and a very long blank parchment scroll that trails along the cobbles. Both characters full-body, close together, in the band between 38% and 78% of the height. The top 35% is calm dusky blue-violet sky with a few stars, crooked rooftops only at the left and right edges, the hanging bent-spoon tavern sign below the sky area at the right edge. The bottom 20% is empty warm cobblestones in soft shadow. No modern lamp (a small brass candlestick pokes from the pile instead). Warm golden window light on the cobbles. Full-bleed, no text, no lettering, no border, no other characters.",
+      "referenceImages": [
+        {
+          "url": "https://user-uploads.bashcdn.com/agent-generated/03hgnf8vjazrabgg2kjsv0dzh.png",
+          "note": "Earlier generation from this same project"
+        }
+      ],
+      "sha256": "3359599efcbca3b13068a62df122d7f39956b6f810af7aeec74b15aaf5bc30fb"
+    },
+    {
+      "assetId": "asset.crookhaven-key-art-master",
+      "path": "assets/masters/crookhaven/key-art-v1-draft.png",
+      "date": "2026-12-22",
+      "provider": "Google Gemini API through Bash.tv",
+      "model": "gemini-3-pro-image",
+      "requestedSize": "1024x768",
+      "prompt": "Edit this painting. Completely remove the second, left-hand badger and all the crates and packs he carries; replace that area with calm empty midnight-blue dusk sky and dim, simple rooftops low at the bottom left. Exactly one badger remains, the one on the right, with the rat above him. Zoom out slightly so there is clear empty sky above the rat's hat and its green feather, about 15 percent of the picture height, and the whole hat, feather and tail are visible. Keep the remaining badger, rat, contract scroll, crates, lantern-lit house, colors and ink-and-watercolor style the same. The left 50 percent of the picture must be empty sky and dim rooftops only. No added text.",
+      "promptNote": "Edit of an unpublished first version, removing a second badger.",
+      "referenceImages": [
+        {
+          "url": "https://user-uploads.bashcdn.com/agent-generated/03hgnnht6jqt6fu308r5ptw58.png",
+          "note": "First version, rejected"
+        }
+      ],
+      "sha256": "6e6a3ef83f5e658a8085da22db5f44193a46cf729a0eb5baf71599f81ea1720a"
+    }
+  ]
+}
