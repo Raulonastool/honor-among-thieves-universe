@@ -15,6 +15,7 @@
 - The Blitmap rose belongs to the original game's home screen. Do not reuse it as decoration, a prize or a logo.
 - The Everbloom Rose is a separate treasure and may recur.
 - Do not present anything as endorsed by Dom Hofmann, Blitmap, Loot or Vine.
+- Characters, lore and writing are CC0. Pictures, music and code are not, unless [LICENSE.md](LICENSE.md) says so. Do not add personal or third-party text to the CC0 folders.
 - The dedication letter is personal. Do not quote or alter it elsewhere.
 
 ## Writing a character
