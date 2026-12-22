@@ -15,3 +15,6 @@ These eight sheets use real shipped art. They lock visual features and provide d
 
 ## New concept lineups
 [View both draft full-body lineups](LINEUPS.md). The lineups extend the existing busts, but new costume anatomy and relative cross-sheet scale remain unapproved.
+
+## Model sheet pass v2
+All eight dossiers now include individual four-view character turnarounds. See [the full cast comparison and reunion illustration](ENSEMBLE.md) and [model sheet standards](MODEL_SHEET_STANDARD.md). All are review drafts, not production-ready canonical replacements.

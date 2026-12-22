@@ -33,3 +33,9 @@ Front: neutral standing, both feet visible; verify face/neck transition, stable 
 ![Draft group lineup with mags](../../assets/masters/concepts/party-lineup-1-draft.png)
 
 The group image is not a final model sheet. See [lineup review and limitations](LINEUPS.md).
+
+## Four-view model sheet v1 (review draft)
+
+![mags front, side, rear and three-quarter turnaround](../../assets/masters/concepts/turnarounds/mags-turnaround-v1-draft.png)
+
+**Review:** Four views present with clear beak and white cheek marks; lute readable from back. Additional paired earrings and strap/feather details are provisional. This drawing expands the prior lineup; original painted portrait remains face/costume identity authority. [Model sheet standard](MODEL_SHEET_STANDARD.md) and [generation log](../visual-development-v2-generation.json).

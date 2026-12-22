@@ -1,0 +1,314 @@
+{
+  "schema": 1,
+  "reviewStatus": "draft",
+  "generations": [
+    {
+      "assetId": "asset.finch-model-v2-draft",
+      "path": "assets/masters/concepts/turnarounds/finch-turnaround-v1-draft.png",
+      "date": "2026-12-21",
+      "provider": "ChatGPT image generation",
+      "modelVersion": null,
+      "prompt": "Animation production turnaround sheet for ONE original character in Honor Among Thieves: Finch, the orange fox, first figure in the second supplied reference lineup. FIRST supplied reference is the actual shipped neutral face and costume authority; second image is a draft full-body concept. Ignore every other character in the lineup. Draw exactly the SAME character four times, front view, strict left side profile, straight back view, then front three-quarter view, in that order, each neutral A-pose with hands relaxed, complete full body and feet aligned on a shared baseline, no overlap, equal spacing, constant consistent proportions/scale, accessories depicted in consistent locations. Design locks: lean upright, white muzzle and chest, dark tipped ears, burgundy cloak with gold trim and round clasp, white shirt, leather gloves, olive trousers, leather boots, fox tail; simple sheathed sword at belt, no earring. Follow the established painterly storybook animation art style, controlled ink edges, soft cel shading and textile detail. Light warm parchment background, restrained subtle horizontal alignment guides, no text, no labels, no titles or logos. No scenery, no extra props, no invented symbols. Same face and outfit in every view, preserve eye color, silhouette and markings. Professional landscape character reference sheet with generous margin around ears, hats and boots, useful to future artists and game developers. The costume refinements are drafts; do not alter the established neutral face.",
+      "referenceImages": [
+        {
+          "path": "assets/web/portraits/finch-neutral.webp",
+          "sha256": "467218020b24d435ff337197c4ae34e88bd672db62266913243d803130fb9e36"
+        },
+        {
+          "path": "assets/masters/concepts/party-lineup-1-draft.png",
+          "sha256": "17bfa9a797ee27d47c31261558ff44f8b95105c2b78719d61c892f0fd7a8f342"
+        }
+      ],
+      "parameters": {
+        "transparent_background": false
+      },
+      "sha256": "a105a533cce56a7a5109a33f26e22ee5fbc33bd5e9568a4f8e85eb2228730728",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "approval": "draft",
+      "reviewNotes": "Four views present, species, dark ears, cloak, clasp and tail match. Small sword restored; pouch placement changes between front and three-quarter, and hood/tail opening need final review."
+    },
+    {
+      "assetId": "asset.brick-model-v2-draft",
+      "path": "assets/masters/concepts/turnarounds/brick-turnaround-v1-draft.png",
+      "date": "2026-12-21",
+      "provider": "ChatGPT image generation",
+      "modelVersion": null,
+      "prompt": "Animation production turnaround sheet for ONE original character in Honor Among Thieves: Brick, the broad badger, second figure in the second supplied reference lineup. FIRST supplied reference is the actual shipped neutral face and costume authority; second image is a draft full-body concept. Ignore every other character in the lineup. Draw exactly the SAME character four times, front view, strict left side profile, straight back view, then front three-quarter view, in that order, each neutral A-pose with hands relaxed, complete full body and feet aligned on a shared baseline, no overlap, equal spacing, constant consistent proportions/scale, accessories depicted in consistent locations. Design locks: very broad strong build, black and white striped face, tired half-lidded eyes, dented steel kettle helm, chainmail, steel pauldrons, burgundy tabard, sturdy boots, tower shield, keep tower emblem only on shield; no wreath or new chest heraldry. Follow the established painterly storybook animation art style, controlled ink edges, soft cel shading and textile detail. Light warm parchment background, restrained subtle horizontal alignment guides, no text, no labels, no titles or logos. No scenery, no extra props, no invented symbols. Same face and outfit in every view, preserve eye color, silhouette and markings. Professional landscape character reference sheet with generous margin around ears, hats and boots, useful to future artists and game developers. The costume refinements are drafts; do not alter the established neutral face.",
+      "referenceImages": [
+        {
+          "path": "assets/web/portraits/brick-neutral.webp",
+          "sha256": "9943115cb4ef70081afc5df35fff3d43e977642c200aeb0fab238a5b6a971f3a"
+        },
+        {
+          "path": "assets/masters/concepts/party-lineup-1-draft.png",
+          "sha256": "17bfa9a797ee27d47c31261558ff44f8b95105c2b78719d61c892f0fd7a8f342"
+        }
+      ],
+      "parameters": {
+        "transparent_background": false
+      },
+      "sha256": "6ce5824bb49ab96a771c455affb4a85fd146ccbd5556eaba5f059a5061051513",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "approval": "draft",
+      "reviewNotes": "Four views present, weary face, chainmail and shield consistent; new wreath and extra tabard emblem removed. Helmet ridge variation and which shield face is visible in profile need review."
+    },
+    {
+      "assetId": "asset.mags-model-v2-draft",
+      "path": "assets/masters/concepts/turnarounds/mags-turnaround-v1-draft.png",
+      "date": "2026-12-21",
+      "provider": "ChatGPT image generation",
+      "modelVersion": null,
+      "prompt": "Animation production turnaround sheet for ONE original character in Honor Among Thieves: Mags, the black and white magpie, third figure in the second supplied reference lineup. FIRST supplied reference is the actual shipped neutral face and costume authority; second image is a draft full-body concept. Ignore every other character in the lineup. Draw exactly the SAME character four times, front view, strict left side profile, straight back view, then front three-quarter view, in that order, each neutral A-pose with hands relaxed, complete full body and feet aligned on a shared baseline, no overlap, equal spacing, constant consistent proportions/scale, accessories depicted in consistent locations. Design locks: slender black feathered bird, white cheek spot, dark beak, burgundy beret with peach plume, gold hoop and coin necklace, cream puffy sleeves, purple burgundy doublet, handlike feathered arms and feathered tail, tall dark boots, lute strapped securely across back. Follow the established painterly storybook animation art style, controlled ink edges, soft cel shading and textile detail. Light warm parchment background, restrained subtle horizontal alignment guides, no text, no labels, no titles or logos. No scenery, no extra props, no invented symbols. Same face and outfit in every view, preserve eye color, silhouette and markings. Professional landscape character reference sheet with generous margin around ears, hats and boots, useful to future artists and game developers. The costume refinements are drafts; do not alter the established neutral face.",
+      "referenceImages": [
+        {
+          "path": "assets/web/portraits/mags-neutral.webp",
+          "sha256": "d47c4df7cd87f70dd41f59e6988fb3706f0561a6c3cda5431a5157ea49242587"
+        },
+        {
+          "path": "assets/masters/concepts/party-lineup-1-draft.png",
+          "sha256": "17bfa9a797ee27d47c31261558ff44f8b95105c2b78719d61c892f0fd7a8f342"
+        }
+      ],
+      "parameters": {
+        "transparent_background": false
+      },
+      "sha256": "6a8c1838d7eb4678974dcbcd9f67e50b70eaff2d015cbabe7cf6742217615b48",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "approval": "draft",
+      "reviewNotes": "Four views present with clear beak and white cheek marks; lute readable from back. Additional paired earrings and strap/feather details are provisional."
+    },
+    {
+      "assetId": "asset.pip-model-v2-draft",
+      "path": "assets/masters/concepts/turnarounds/pip-turnaround-v1-draft.png",
+      "date": "2026-12-21",
+      "provider": "ChatGPT image generation",
+      "modelVersion": null,
+      "prompt": "Animation production turnaround sheet for ONE original character in Honor Among Thieves: Pip, the smallest wizard mouse, fourth figure in the second supplied reference lineup. FIRST supplied reference is the actual shipped neutral face and costume authority; second image is a draft full-body concept. Ignore every other character in the lineup. Draw exactly the SAME character four times, front view, strict left side profile, straight back view, then front three-quarter view, in that order, each neutral A-pose with hands relaxed, complete full body and feet aligned on a shared baseline, no overlap, equal spacing, constant consistent proportions/scale, accessories depicted in consistent locations. Design locks: pale grey-white mouse, huge round pink ears, wire gold spectacles, midnight blue tall floppy hat and matching gold-star robe, small boots, pink tail, magnifying glass; short compact childlike proportions but do not establish age. Follow the established painterly storybook animation art style, controlled ink edges, soft cel shading and textile detail. Light warm parchment background, restrained subtle horizontal alignment guides, no text, no labels, no titles or logos. No scenery, no extra props, no invented symbols. Same face and outfit in every view, preserve eye color, silhouette and markings. Professional landscape character reference sheet with generous margin around ears, hats and boots, useful to future artists and game developers. The costume refinements are drafts; do not alter the established neutral face.",
+      "referenceImages": [
+        {
+          "path": "assets/web/portraits/pip-neutral.webp",
+          "sha256": "6c77cd653d2a1cee6ba5c2866d2af5d8180eae2a4cb34b2b077e01362f548ed6"
+        },
+        {
+          "path": "assets/masters/concepts/party-lineup-1-draft.png",
+          "sha256": "17bfa9a797ee27d47c31261558ff44f8b95105c2b78719d61c892f0fd7a8f342"
+        }
+      ],
+      "parameters": {
+        "transparent_background": false
+      },
+      "sha256": "2ee3fbf31d312c5b81a555eae223550c8e291161f0985df8958ef0fc0bbd80a6",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "approval": "draft",
+      "reviewNotes": "Four views present, oversized ears and spectacles, hat and robe preserved. Star placement and magnifier orientation vary slightly; tail opening and exact height remain draft."
+    },
+    {
+      "assetId": "asset.velvet-model-v2-draft",
+      "path": "assets/masters/concepts/turnarounds/velvet-turnaround-v1-draft.png",
+      "date": "2026-12-21",
+      "provider": "ChatGPT image generation",
+      "modelVersion": null,
+      "prompt": "Animation production turnaround sheet for ONE original character in Honor Among Thieves: Velvet, the slate-grey cat, first figure in the second supplied reference lineup. FIRST supplied reference is the actual shipped neutral face and costume authority; second image is a draft full-body concept. Ignore every other character in the lineup. Draw exactly the SAME character four times, front view, strict left side profile, straight back view, then front three-quarter view, in that order, each neutral A-pose with hands relaxed, complete full body and feet aligned on a shared baseline, no overlap, equal spacing, constant consistent proportions/scale, accessories depicted in consistent locations. Design locks: slender upright, cream muzzle and throat, bright green eyes, gold circlet with dusty rose gem, pearl necklace, plum dusty rose velvet floor-length gown with gold embroidery, dark paws, simple shoes or covered feet. Follow the established painterly storybook animation art style, controlled ink edges, soft cel shading and textile detail. Light warm parchment background, restrained subtle horizontal alignment guides, no text, no labels, no titles or logos. No scenery, no extra props, no invented symbols. Same face and outfit in every view, preserve eye color, silhouette and markings. Professional landscape character reference sheet with generous margin around ears, hats and boots, useful to future artists and game developers. The costume refinements are drafts; do not alter the established neutral face.",
+      "referenceImages": [
+        {
+          "path": "assets/web/portraits/velvet-neutral.webp",
+          "sha256": "696b1a14e62e48bb76d2edbb3340a5c722b4785edc244ac1876fbd8a40b3dc89"
+        },
+        {
+          "path": "assets/masters/concepts/party-lineup-2-draft.png",
+          "sha256": "5ce173b03af1fbf5ead26f76e2c6cc2afb22c8b0dbe6958eae3e5047dd08b860"
+        }
+      ],
+      "parameters": {
+        "transparent_background": false
+      },
+      "sha256": "27569457a591c43ee957a32336bca81800bc2518122dacc873e3b181698ca2cf",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "approval": "draft",
+      "reviewNotes": "Four views present, green eyes, circlet, pearls and gown consistent. Dark paws visible; dress/trim and hidden tail treatment not established."
+    },
+    {
+      "assetId": "asset.boom-model-v2-draft",
+      "path": "assets/masters/concepts/turnarounds/boom-turnaround-v1-draft.png",
+      "date": "2026-12-21",
+      "provider": "ChatGPT image generation",
+      "modelVersion": null,
+      "prompt": "Animation production turnaround sheet for ONE original character in Honor Among Thieves: Boom, the round green toad, second figure in the second supplied reference lineup. FIRST supplied reference is the actual shipped neutral face and costume authority; second image is a draft full-body concept. Ignore every other character in the lineup. Draw exactly the SAME character four times, front view, strict left side profile, straight back view, then front three-quarter view, in that order, each neutral A-pose with hands relaxed, complete full body and feet aligned on a shared baseline, no overlap, equal spacing, constant consistent proportions/scale, accessories depicted in consistent locations. Design locks: round olive warty toad, pale yellow chin and belly, no eyebrow hair, brass goggles on forehead, scorched brown apron, brown utility trousers, boots, bandolier of colored potion vials. Follow the established painterly storybook animation art style, controlled ink edges, soft cel shading and textile detail. Light warm parchment background, restrained subtle horizontal alignment guides, no text, no labels, no titles or logos. No scenery, no extra props, no invented symbols. Same face and outfit in every view, preserve eye color, silhouette and markings. Professional landscape character reference sheet with generous margin around ears, hats and boots, useful to future artists and game developers. The costume refinements are drafts; do not alter the established neutral face.",
+      "referenceImages": [
+        {
+          "path": "assets/web/portraits/boom-neutral.webp",
+          "sha256": "2b6c33ae5b302c423a105870c0ecf576709866268d8d225eda298a14e47fb762"
+        },
+        {
+          "path": "assets/masters/concepts/party-lineup-2-draft.png",
+          "sha256": "5ce173b03af1fbf5ead26f76e2c6cc2afb22c8b0dbe6958eae3e5047dd08b860"
+        }
+      ],
+      "parameters": {
+        "transparent_background": false
+      },
+      "sha256": "9a4e69e7448fbca9c4e1724103c6ac2b76518c7a50da69cafaa0f8bb2c9846c1",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "approval": "draft",
+      "reviewNotes": "Four views present, goggles, belly, vials and apron read clearly. Apron strap and vial bandolier placement across views need refinement; lower body remains draft."
+    },
+    {
+      "assetId": "asset.nibbles-model-v2-draft",
+      "path": "assets/masters/concepts/turnarounds/nibbles-turnaround-v1-draft.png",
+      "date": "2026-12-21",
+      "provider": "ChatGPT image generation",
+      "modelVersion": null,
+      "prompt": "Animation production turnaround sheet for ONE original character in Honor Among Thieves: Nibbles, the tan rabbit, third figure in the second supplied reference lineup. FIRST supplied reference is the actual shipped neutral face and costume authority; second image is a draft full-body concept. Ignore every other character in the lineup. Draw exactly the SAME character four times, front view, strict left side profile, straight back view, then front three-quarter view, in that order, each neutral A-pose with hands relaxed, complete full body and feet aligned on a shared baseline, no overlap, equal spacing, constant consistent proportions/scale, accessories depicted in consistent locations. Design locks: slim tan rabbit with long upright ears, two visible teeth, cream robe, deep evergreen stole, gold sun pendant, gold embroidered restrained hem, simple bare rabbit paws; no headband. Follow the established painterly storybook animation art style, controlled ink edges, soft cel shading and textile detail. Light warm parchment background, restrained subtle horizontal alignment guides, no text, no labels, no titles or logos. No scenery, no extra props, no invented symbols. Same face and outfit in every view, preserve eye color, silhouette and markings. Professional landscape character reference sheet with generous margin around ears, hats and boots, useful to future artists and game developers. The costume refinements are drafts; do not alter the established neutral face.",
+      "referenceImages": [
+        {
+          "path": "assets/web/portraits/nibbles-neutral.webp",
+          "sha256": "fd24779d56b286465bcbd8db50efe0358734bf5dc8d0b2aad80b71f0302b0fef"
+        },
+        {
+          "path": "assets/masters/concepts/party-lineup-2-draft.png",
+          "sha256": "5ce173b03af1fbf5ead26f76e2c6cc2afb22c8b0dbe6958eae3e5047dd08b860"
+        }
+      ],
+      "parameters": {
+        "transparent_background": false
+      },
+      "sha256": "69ce0e6c43b120837224feabe7f33c86a351d89dd80f13642a43f8acbfece800",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "approval": "draft",
+      "reviewNotes": "Four views present; sun pendant, long ears, green stole and cream robe intact. Footwear treatment, fringe and robe trim are draft."
+    },
+    {
+      "assetId": "asset.squeak-model-v2-draft",
+      "path": "assets/masters/concepts/turnarounds/squeak-turnaround-v1-draft.png",
+      "date": "2026-12-21",
+      "provider": "ChatGPT image generation",
+      "modelVersion": null,
+      "prompt": "Animation production turnaround sheet for ONE original character in Honor Among Thieves: Squeak, the grey rat, fourth figure in the second supplied reference lineup. FIRST supplied reference is the actual shipped neutral face and costume authority; second image is a draft full-body concept. Ignore every other character in the lineup. Draw exactly the SAME character four times, front view, strict left side profile, straight back view, then front three-quarter view, in that order, each neutral A-pose with hands relaxed, complete full body and feet aligned on a shared baseline, no overlap, equal spacing, constant consistent proportions/scale, accessories depicted in consistent locations. Design locks: lean grey rat, narrow eyes, pink ears and long whiskers, brown felt hat evergreen feather, leather jerkin and pockets, scroll strapped to chest, white quill behind ear, brown trousers boots, pink rat tail. Follow the established painterly storybook animation art style, controlled ink edges, soft cel shading and textile detail. Light warm parchment background, restrained subtle horizontal alignment guides, no text, no labels, no titles or logos. No scenery, no extra props, no invented symbols. Same face and outfit in every view, preserve eye color, silhouette and markings. Professional landscape character reference sheet with generous margin around ears, hats and boots, useful to future artists and game developers. The costume refinements are drafts; do not alter the established neutral face.",
+      "referenceImages": [
+        {
+          "path": "assets/web/portraits/squeak-neutral.webp",
+          "sha256": "bf271bba297d564e274caa72dad5782aedf80b1161d61ebbaf8b389e27864d20"
+        },
+        {
+          "path": "assets/masters/concepts/party-lineup-2-draft.png",
+          "sha256": "5ce173b03af1fbf5ead26f76e2c6cc2afb22c8b0dbe6958eae3e5047dd08b860"
+        }
+      ],
+      "parameters": {
+        "transparent_background": false
+      },
+      "sha256": "06d6406aee8770f5f8bbfc9d4e276c88bea18877ddfa68fbbea5dfe8387c3bb9",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "approval": "draft",
+      "reviewNotes": "Four views present; scroll, quill, hat and pouches clear. Duplicate hanging feather and pouch arrangement may be simplified, tail/boot shape remains draft."
+    },
+    {
+      "assetId": "asset.scale-model-v2-draft",
+      "path": "assets/masters/concepts/party-scale-v2-draft.png",
+      "date": "2026-12-21",
+      "provider": "ChatGPT image generation",
+      "modelVersion": null,
+      "prompt": "A single wide professional animation height comparison lineup for the original Honor Among Thieves fantasy characters in the two provided concept images. Draw EXACTLY eight distinct characters, one each, left to right Finch fox, Brick badger, Mags magpie, Pip mouse, Velvet cat, Boom toad, Nibbles rabbit, Squeak rat. Fully visible standing neutral front three-quarter poses, feet on shared baseline, consistent scale. Keep approved faces, fur markings, costume, props and color faithfully; no extra characters or duplicates. Brick broadest and tall, Finch and Mags slender medium-tall, Pip distinctly smallest including body not hat, Velvet slim upright medium-tall, Boom shorter broad round, Nibbles slender tall ears reaching high not necessarily tallest head, Squeak lean medium. These are draft relative heights, no units. Make the eight figures clearly separated side by side with spare space, muted light parchment background, faint horizontal height guidelines, soft painted storybook style. No text, logos, numbers or measurements. Wide landscape, all full figures complete. Selection of relative proportions is working concept only.",
+      "referenceImages": [
+        {
+          "path": "assets/masters/concepts/party-lineup-1-draft.png",
+          "sha256": "17bfa9a797ee27d47c31261558ff44f8b95105c2b78719d61c892f0fd7a8f342"
+        },
+        {
+          "path": "assets/masters/concepts/party-lineup-2-draft.png",
+          "sha256": "5ce173b03af1fbf5ead26f76e2c6cc2afb22c8b0dbe6958eae3e5047dd08b860"
+        }
+      ],
+      "parameters": {
+        "transparent_background": false
+      },
+      "sha256": "dd10b8c22419fb013b7b0a7de647e9beb83d247bdc3ebaf6250cabe53b7bf3f4",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "approval": "draft",
+      "reviewNotes": "Exactly eight recognizable figures at a common baseline. Pip smallest and Brick broadest; Nibbles ears reach high. Relative heights are working estimates only. Earlier lineup's extra tower/wreath on Brick's tabard and shield do not supersede his cleaner individual turnaround."
+    },
+    {
+      "assetId": "asset.ensemble-model-v2-draft",
+      "path": "assets/masters/concepts/crooked-spoon-ensemble-v2-draft.png",
+      "date": "2026-12-21",
+      "provider": "ChatGPT image generation",
+      "modelVersion": null,
+      "prompt": "Create a lavish, intimate cinematic storybook illustration of our original Honor Among Thieves eight adventurers at their familiar Crooked Spoon tavern, inspired by the actual title art supplied as third reference. Exactly these eight distinctive characters from the first two reference lineups, no extra characters: Finch fox, Brick badger, Mags magpie, Pip mouse, Velvet cat, Boom toad, Nibbles rabbit, Squeak rat. Each appears once, recognizable original faces and clothing, visible unobscured face. All eight now reunited around a long crooked wooden tavern table, Finch gesturing at an unreliable map, Brick quietly setting down shield, Mags showing a red gem, Pip inspecting runic slab with magnifier, Velvet smiling knowingly, Boom proudly presenting a harmless glowing vial, Nibbles checking a ledger of bandages, Squeak unrolling the contract. Warm candlelit hearth, cooler blue snowy leaded window, wood beams and treasure on table. Humorous affectionate camaraderie, not action battle, rich painterly storybook animation, soft textured shading and precise expressive silhouettes, preserve visual identity. Balanced composition, wide landscape, no text, no signatures, no logo, do not add the tribute rose or depict external IP. New scene composition, not a duplicate of the original title art.",
+      "referenceImages": [
+        {
+          "path": "assets/masters/concepts/party-lineup-1-draft.png",
+          "sha256": "17bfa9a797ee27d47c31261558ff44f8b95105c2b78719d61c892f0fd7a8f342"
+        },
+        {
+          "path": "assets/masters/concepts/party-lineup-2-draft.png",
+          "sha256": "5ce173b03af1fbf5ead26f76e2c6cc2afb22c8b0dbe6958eae3e5047dd08b860"
+        },
+        {
+          "path": "assets/web/art/title-sm.webp",
+          "sha256": "1eb035aac7bb9932a96262b2a37da4f5e9dae6058d54370626264cd70b3302f9"
+        }
+      ],
+      "parameters": {
+        "transparent_background": false
+      },
+      "sha256": "7d1b5ab5465d1193ddc6c437560c5de4896f1dea25f4a4a048c79b89021bb6c8",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "approval": "draft",
+      "reviewNotes": "All eight recognizable once in a new tavern scene. Original title remains untouched. Brick's additional heraldry repeats a draft artifact; rune slab separate from plain valuable rock. Seat and prop positions are scene-specific, not permanent layout."
+    },
+    {
+      "assetId": "asset.map-model-v2-draft",
+      "path": "assets/masters/concepts/crookhaven-town-map-v1-draft.png",
+      "date": "2026-12-21",
+      "provider": "ChatGPT image generation",
+      "modelVersion": null,
+      "prompt": "Illustrated fictional town plan for Crookhaven, the original Honor Among Thieves fantasy universe. A small picturesque crooked medieval animal-adventurer market town with a winding lane, warm timbered architecture, mossy stone and snow-touched rooftops, built above ancient ruins. Top-down oblique cartographic illustration on aged warm parchment, precise readable composition, ink-and-watercolor style matching supplied tavern reference, earthy colors and modest gold details. Central tavern with crooked spoon sign and lit windows; near northern side a civic guildhall with tower, northeast a modest sanctuary temple with sun-disc motif, western printshop with bundles of paper, eastern stone alchemy workshop far enough from inn, southeast small wizard's attic with dormer and stars, market stalls beside inn, southwest dark stone dungeon entrance outside town boundary. Paths connect all these places; surrounding woods and rolling hills, no giant kingdom or war. Exactly one each landmark, visually distinct. No words, no invented labels, no scale, no numbers, no compass lettering; handwritten labels will be added separately. Charming and cartographically readable, no glossy 3D, wide landscape. The geography is a draft concept, not a fixed map.",
+      "referenceImages": [
+        {
+          "path": "assets/web/art/tavern-1.webp",
+          "sha256": "c8a2d105deb35ce29be6c5370b6a56b45308f1d352ea0f7488224f318dd76fa3"
+        }
+      ],
+      "parameters": {
+        "transparent_background": false
+      },
+      "sha256": "03b57cafe72f114d1f45e1299c52c07e931c94e1a88f5be789319f03de4ecd76",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "approval": "draft",
+      "reviewNotes": "Central spoon-sign tavern, north civic guildhall, upper-right sun temple, left print room, right alchemy workshop, lower-right wizard attic, surrounding market and lower-left dungeon. Paths/river/bridges are new proposed geography, not fixed canon or navigation."
+    }
+  ]
+}

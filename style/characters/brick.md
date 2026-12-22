@@ -33,3 +33,9 @@ Front: neutral standing, both feet visible; verify face/neck transition, stable 
 ![Draft group lineup with brick](../../assets/masters/concepts/party-lineup-1-draft.png)
 
 The group image is not a final model sheet. See [lineup review and limitations](LINEUPS.md).
+
+## Four-view model sheet v1 (review draft)
+
+![brick front, side, rear and three-quarter turnaround](../../assets/masters/concepts/turnarounds/brick-turnaround-v1-draft.png)
+
+**Review:** Four views present, weary face, chainmail and shield consistent; new wreath and extra tabard emblem removed. Helmet ridge variation and which shield face is visible in profile need review. This drawing expands the prior lineup; original painted portrait remains face/costume identity authority. [Model sheet standard](MODEL_SHEET_STANDARD.md) and [generation log](../visual-development-v2-generation.json).

@@ -33,3 +33,9 @@ Front: neutral standing, both feet visible; verify face/neck transition, stable 
 ![Draft group lineup with nibbles](../../assets/masters/concepts/party-lineup-2-draft.png)
 
 The group image is not a final model sheet. See [lineup review and limitations](LINEUPS.md).
+
+## Four-view model sheet v1 (review draft)
+
+![nibbles front, side, rear and three-quarter turnaround](../../assets/masters/concepts/turnarounds/nibbles-turnaround-v1-draft.png)
+
+**Review:** Four views present; sun pendant, long ears, green stole and cream robe intact. Footwear treatment, fringe and robe trim are draft. This drawing expands the prior lineup; original painted portrait remains face/costume identity authority. [Model sheet standard](MODEL_SHEET_STANDARD.md) and [generation log](../visual-development-v2-generation.json).

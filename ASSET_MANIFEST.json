@@ -2,7 +2,7 @@
   "schema": "hat-universe/assets@1",
   "generated": "2026-12-22",
   "base": "Paths are relative to this file. live_path is relative to the running game.",
-  "count": 189,
+  "count": 200,
   "excluded": "Player records, room data, the developer key and friends' feedback screenshots were left out on purpose.",
   "sound_effects": "All effects are synthesized in source/public/sound.js; no audio files exist for them.",
   "vector_note": "Four legacy treasure SVGs had duplicate attributes removed so they open outside the game.",
@@ -3617,6 +3617,275 @@
       "items": [],
       "locations": [],
       "purpose": "Draft full-body design lineup, concept review only",
+      "used_in_game": false,
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.finch-model-v2-draft",
+      "path": "assets/masters/concepts/turnarounds/finch-turnaround-v1-draft.png",
+      "format": "png",
+      "bytes": 2683978,
+      "sha256": "a105a533cce56a7a5109a33f26e22ee5fbc33bd5e9568a4f8e85eb2228730728",
+      "project_paths": [],
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "license": "Created with ChatGPT for the owner project; review-only draft, no general public license granted.",
+      "provenance": "ChatGPT image generation using recorded existing project reference images; see style/visual-development-v2-generation.json.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Individual four-view character model sheet",
+      "used_in_game": false,
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.brick-model-v2-draft",
+      "path": "assets/masters/concepts/turnarounds/brick-turnaround-v1-draft.png",
+      "format": "png",
+      "bytes": 2947003,
+      "sha256": "6ce5824bb49ab96a771c455affb4a85fd146ccbd5556eaba5f059a5061051513",
+      "project_paths": [],
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "license": "Created with ChatGPT for the owner project; review-only draft, no general public license granted.",
+      "provenance": "ChatGPT image generation using recorded existing project reference images; see style/visual-development-v2-generation.json.",
+      "characters": [
+        "char.brick"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Individual four-view character model sheet",
+      "used_in_game": false,
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.mags-model-v2-draft",
+      "path": "assets/masters/concepts/turnarounds/mags-turnaround-v1-draft.png",
+      "format": "png",
+      "bytes": 2654758,
+      "sha256": "6a8c1838d7eb4678974dcbcd9f67e50b70eaff2d015cbabe7cf6742217615b48",
+      "project_paths": [],
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "license": "Created with ChatGPT for the owner project; review-only draft, no general public license granted.",
+      "provenance": "ChatGPT image generation using recorded existing project reference images; see style/visual-development-v2-generation.json.",
+      "characters": [
+        "char.mags"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Individual four-view character model sheet",
+      "used_in_game": false,
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.pip-model-v2-draft",
+      "path": "assets/masters/concepts/turnarounds/pip-turnaround-v1-draft.png",
+      "format": "png",
+      "bytes": 2809636,
+      "sha256": "2ee3fbf31d312c5b81a555eae223550c8e291161f0985df8958ef0fc0bbd80a6",
+      "project_paths": [],
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "license": "Created with ChatGPT for the owner project; review-only draft, no general public license granted.",
+      "provenance": "ChatGPT image generation using recorded existing project reference images; see style/visual-development-v2-generation.json.",
+      "characters": [
+        "char.pip"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Individual four-view character model sheet",
+      "used_in_game": false,
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.velvet-model-v2-draft",
+      "path": "assets/masters/concepts/turnarounds/velvet-turnaround-v1-draft.png",
+      "format": "png",
+      "bytes": 2805199,
+      "sha256": "27569457a591c43ee957a32336bca81800bc2518122dacc873e3b181698ca2cf",
+      "project_paths": [],
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "license": "Created with ChatGPT for the owner project; review-only draft, no general public license granted.",
+      "provenance": "ChatGPT image generation using recorded existing project reference images; see style/visual-development-v2-generation.json.",
+      "characters": [
+        "char.velvet"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Individual four-view character model sheet",
+      "used_in_game": false,
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.boom-model-v2-draft",
+      "path": "assets/masters/concepts/turnarounds/boom-turnaround-v1-draft.png",
+      "format": "png",
+      "bytes": 2733382,
+      "sha256": "9a4e69e7448fbca9c4e1724103c6ac2b76518c7a50da69cafaa0f8bb2c9846c1",
+      "project_paths": [],
+      "dimensions": [
+        1774,
+        887
+      ],
+      "license": "Created with ChatGPT for the owner project; review-only draft, no general public license granted.",
+      "provenance": "ChatGPT image generation using recorded existing project reference images; see style/visual-development-v2-generation.json.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Individual four-view character model sheet",
+      "used_in_game": false,
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.nibbles-model-v2-draft",
+      "path": "assets/masters/concepts/turnarounds/nibbles-turnaround-v1-draft.png",
+      "format": "png",
+      "bytes": 2641970,
+      "sha256": "69ce0e6c43b120837224feabe7f33c86a351d89dd80f13642a43f8acbfece800",
+      "project_paths": [],
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "license": "Created with ChatGPT for the owner project; review-only draft, no general public license granted.",
+      "provenance": "ChatGPT image generation using recorded existing project reference images; see style/visual-development-v2-generation.json.",
+      "characters": [
+        "char.nibbles"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Individual four-view character model sheet",
+      "used_in_game": false,
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.squeak-model-v2-draft",
+      "path": "assets/masters/concepts/turnarounds/squeak-turnaround-v1-draft.png",
+      "format": "png",
+      "bytes": 2768279,
+      "sha256": "06d6406aee8770f5f8bbfc9d4e276c88bea18877ddfa68fbbea5dfe8387c3bb9",
+      "project_paths": [],
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "license": "Created with ChatGPT for the owner project; review-only draft, no general public license granted.",
+      "provenance": "ChatGPT image generation using recorded existing project reference images; see style/visual-development-v2-generation.json.",
+      "characters": [
+        "char.squeak"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Individual four-view character model sheet",
+      "used_in_game": false,
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.scale-model-v2-draft",
+      "path": "assets/masters/concepts/party-scale-v2-draft.png",
+      "format": "png",
+      "bytes": 2842593,
+      "sha256": "dd10b8c22419fb013b7b0a7de647e9beb83d247bdc3ebaf6250cabe53b7bf3f4",
+      "project_paths": [],
+      "dimensions": [
+        1774,
+        887
+      ],
+      "license": "Created with ChatGPT for the owner project; review-only draft, no general public license granted.",
+      "provenance": "ChatGPT image generation using recorded existing project reference images; see style/visual-development-v2-generation.json.",
+      "characters": [
+        "char.finch",
+        "char.brick",
+        "char.mags",
+        "char.pip",
+        "char.velvet",
+        "char.boom",
+        "char.nibbles",
+        "char.squeak"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Relative height and proportion comparison",
+      "used_in_game": false,
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.ensemble-model-v2-draft",
+      "path": "assets/masters/concepts/crooked-spoon-ensemble-v2-draft.png",
+      "format": "png",
+      "bytes": 3266779,
+      "sha256": "7d1b5ab5465d1193ddc6c437560c5de4896f1dea25f4a4a048c79b89021bb6c8",
+      "project_paths": [],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "license": "Created with ChatGPT for the owner project; review-only draft, no general public license granted.",
+      "provenance": "ChatGPT image generation using recorded existing project reference images; see style/visual-development-v2-generation.json.",
+      "characters": [
+        "char.finch",
+        "char.brick",
+        "char.mags",
+        "char.pip",
+        "char.velvet",
+        "char.boom",
+        "char.nibbles",
+        "char.squeak"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "New group narrative illustration",
+      "used_in_game": false,
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.map-model-v2-draft",
+      "path": "assets/masters/concepts/crookhaven-town-map-v1-draft.png",
+      "format": "png",
+      "bytes": 4403247,
+      "sha256": "03b57cafe72f114d1f45e1299c52c07e931c94e1a88f5be789319f03de4ecd76",
+      "project_paths": [],
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "license": "Created with ChatGPT for the owner project; review-only draft, no general public license granted.",
+      "provenance": "ChatGPT image generation using recorded existing project reference images; see style/visual-development-v2-generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.crookhaven"
+      ],
+      "purpose": "Crookhaven illustrated geography concept",
       "used_in_game": false,
       "approval_status": "draft",
       "rights_status": "review-only"
