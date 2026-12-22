@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Universe development overlay",
+  "type": "object",
+  "required": [
+    "schema",
+    "version",
+    "status",
+    "characters",
+    "relationships",
+    "locations",
+    "idAliases"
+  ],
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "version": {
+      "type": "string"
+    },
+    "status": {
+      "const": "development"
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "status",
+          "want",
+          "fear",
+          "arc",
+          "bodyConcept"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^char\\.[a-z-]+$"
+          },
+          "status": {
+            "const": "proposed"
+          }
+        }
+      }
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "from",
+          "to",
+          "nature",
+          "status"
+        ],
+        "properties": {
+          "status": {
+            "const": "proposed"
+          }
+        }
+      }
+    },
+    "locations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "status"
+        ]
+      }
+    },
+    "idAliases": {
+      "type": "object"
+    }
+  }
+}

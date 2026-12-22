@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "version": "0.1.0-draft",
+  "status": "development",
+  "source": "CHARACTERS.json and WORLD.json remain shipped snapshot sources; proposed fields do not override them",
+  "characters": [
+    {
+      "id": "char.finch",
+      "status": "proposed",
+      "want": "Recognition",
+      "fear": "Being unnecessary",
+      "arc": "Doing the work nobody praises",
+      "voiceNotes": "Smooth management euphemisms; not a mustache-twirling villain.",
+      "sampleDialogue": "I have delegated the emergency, which is a form of leadership.",
+      "featuredRelationship": "char.Brick",
+      "gameFit": "Route planning, negotiation, bluffing",
+      "bodyConcept": "Lean long-snouted form; proposed lower body: practical dark trousers, leather boots, sword belt; no legacy earring."
+    },
+    {
+      "id": "char.brick",
+      "status": "proposed",
+      "want": "Keeping everybody safe",
+      "fear": "Being taken for granted",
+      "arc": "Setting boundaries without abandoning friends",
+      "voiceNotes": "Short, tired, earnest; never a bully.",
+      "sampleDialogue": "I carried the map home. You were still attached.",
+      "featuredRelationship": "char.Finch",
+      "gameFit": "Cooperative rescue, defense, logistics",
+      "bodyConcept": "Broadest original four; proposed full armor over simple boots/trousers, consistent steel kettle helmet, tabard, tower shield."
+    },
+    {
+      "id": "char.mags",
+      "status": "proposed",
+      "want": "A story worth repeating",
+      "fear": "Being ignored",
+      "arc": "Choosing loyalty over the perfect headline",
+      "voiceNotes": "Musical metaphors, dramatic timing, playful vanity.",
+      "sampleDialogue": "Excellent. A duet. I shall take both parts.",
+      "featuredRelationship": "char.Velvet",
+      "gameFit": "Headlines, rhythm, social appraisal",
+      "bodyConcept": "Slender theatrical feathered arms; proposed fitted breeches and feathered/booted feet; keep lute, white cheek mark and long peach plume."
+    },
+    {
+      "id": "char.pip",
+      "status": "proposed",
+      "want": "Belonging and usefulness",
+      "fear": "Being exposed as a failure",
+      "arc": "Curiosity over perfect preparation",
+      "voiceNotes": "Statistics, caveats, increasingly elaborate plans.",
+      "sampleDialogue": "The good news is that the error is reproducible.",
+      "featuredRelationship": "char.Boom",
+      "gameFit": "Deterministic puzzle and time-loop games",
+      "bodyConcept": "Smallest original four; proposed short robe, small boots, mouse tail only if design approved; maintain ears, gold spectacles, hat stars."
+    },
+    {
+      "id": "char.velvet",
+      "status": "proposed",
+      "want": "Genuine trust",
+      "fear": "Being manipulated",
+      "arc": "Choosing vulnerability on her own terms",
+      "voiceNotes": "Refined, dry, deliberately restrained; darling not every sentence.",
+      "sampleDialogue": "Darling, I did promise discretion. Not silence.",
+      "featuredRelationship": "char.Mags",
+      "gameFit": "Deduction, negotiation, diplomacy",
+      "bodyConcept": "Bust only; proposed upright graceful floor-length plum gown, simple shoes; keep green eyes, rose circlet, pearls."
+    },
+    {
+      "id": "char.boom",
+      "status": "proposed",
+      "want": "Discovery",
+      "fear": "Missing an extraordinary discovery",
+      "arc": "Taking responsibility while staying exuberant",
+      "voiceNotes": "Good news / bad news rhythm, optimistic understatement.",
+      "sampleDialogue": "Good news! The cupboard is now a skylight.",
+      "featuredRelationship": "char.Pip",
+      "gameFit": "Combinatorial fictional alchemy, workshop",
+      "bodyConcept": "Bust only; proposed low, wide, round body, short sturdy legs, apron and utility boots; no new goggles placement."
+    },
+    {
+      "id": "char.nibbles",
+      "status": "proposed",
+      "want": "Fair and reliable care",
+      "fear": "Rules failing the people they serve",
+      "arc": "Mercy when policy is insufficient",
+      "voiceNotes": "Gentle procedural citations, clinical politeness; never indifferent to hardship.",
+      "sampleDialogue": "Sanctuary is free. Please stop using the bandages as streamers.",
+      "featuredRelationship": "char.Squeak",
+      "gameFit": "Clinic management, resource allocation",
+      "bodyConcept": "Bust only; proposed tall slim robe silhouette, ankle-length cream robe and evergreen stole, simple footwear; no legacy headband."
+    },
+    {
+      "id": "char.squeak",
+      "status": "proposed",
+      "want": "Clear obligations",
+      "fear": "Ambiguous promises",
+      "arc": "Accepting that rules cannot replace friendship",
+      "voiceNotes": "Clause numbers, exact wording and petty accounting.",
+      "sampleDialogue": "Clause nine does not mention emotional damages. I checked.",
+      "featuredRelationship": "char.Nibbles",
+      "gameFit": "Contract bluffing, inventory, deduction",
+      "bodyConcept": "Bust only; proposed lean silhouette, durable trousers, boots and belt pouches, visible scroll; no extra insignia."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel.finch-brick",
+      "from": "char.finch",
+      "to": "char.brick",
+      "nature": "Indebted partnership",
+      "description": "Finch takes credit; Brick does the carrying. Brick can refuse.",
+      "status": "proposed"
+    },
+    {
+      "id": "rel.finch-squeak",
+      "from": "char.finch",
+      "to": "char.squeak",
+      "nature": "Fee dispute",
+      "description": "Finch's leadership fee meets Squeak's ledger.",
+      "status": "proposed"
+    },
+    {
+      "id": "rel.mags-velvet",
+      "from": "char.mags",
+      "to": "char.velvet",
+      "nature": "Friendly rivals",
+      "description": "Spectacle versus discretion; both understand persuasion.",
+      "status": "proposed"
+    },
+    {
+      "id": "rel.pip-boom",
+      "from": "char.pip",
+      "to": "char.boom",
+      "nature": "Experimental partners",
+      "description": "Over-planning meets cheerful improvisation.",
+      "status": "proposed"
+    },
+    {
+      "id": "rel.brick-nibbles",
+      "from": "char.brick",
+      "to": "char.nibbles",
+      "nature": "Mutual respect",
+      "description": "One protects, one heals; neither is expendable.",
+      "status": "proposed"
+    },
+    {
+      "id": "rel.nibbles-squeak",
+      "from": "char.nibbles",
+      "to": "char.squeak",
+      "nature": "Duty versus contract",
+      "description": "Sanctuary is not something Squeak can negotiate away.",
+      "status": "proposed"
+    },
+    {
+      "id": "rel.pip-brick",
+      "from": "char.pip",
+      "to": "char.brick",
+      "nature": "Protective friendship",
+      "description": "Brains and strength; no familial relationship asserted.",
+      "status": "proposed"
+    },
+    {
+      "id": "rel.mags-squeak",
+      "from": "char.mags",
+      "to": "char.squeak",
+      "nature": "Reporter and fact-checker",
+      "description": "A good story competes with the receipts.",
+      "status": "proposed"
+    },
+    {
+      "id": "rel.velvet-pip",
+      "from": "char.velvet",
+      "to": "char.pip",
+      "nature": "Unexpected confidants",
+      "description": "Quiet encouragement and careful questions.",
+      "status": "proposed"
+    },
+    {
+      "id": "rel.boom-brick",
+      "from": "char.boom",
+      "to": "char.brick",
+      "nature": "Affectionate frustration",
+      "description": "Repairs and rescue planning after experiments.",
+      "status": "proposed"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc.crookhaven",
+      "status": "development-direction",
+      "name": "Crookhaven",
+      "description": "Crooked market town built near older ruins; geography provisional."
+    },
+    {
+      "id": "loc.guildhall",
+      "status": "proposed",
+      "name": "Guildhall",
+      "description": "Permits, appraisals, disputes, lost property; institution already mentioned."
+    },
+    {
+      "id": "loc.temple",
+      "status": "proposed",
+      "name": "Temple of the Small Mercies",
+      "description": "Working name for existing mentioned temple; sanctuary and clinic."
+    },
+    {
+      "id": "loc.pips-attic",
+      "status": "proposed",
+      "name": "Pip's attic",
+      "description": "Spell study, rune slab and an ongoing collection of contingencies."
+    },
+    {
+      "id": "loc.boom-workshop",
+      "status": "proposed",
+      "name": "Boom's workshop",
+      "description": "Repairable stone annex with fictional alchemy equipment."
+    },
+    {
+      "id": "loc.vine-print-room",
+      "status": "proposed",
+      "name": "The Daily Vine print room",
+      "description": "Press, gossip, submissions and contested facts."
+    },
+    {
+      "id": "loc.market",
+      "status": "proposed",
+      "name": "Market and back alleys",
+      "description": "Trading, deliveries and rumors."
+    }
+  ],
+  "idAliases": {
+    "party.the-party": "fac.party"
+  }
+}

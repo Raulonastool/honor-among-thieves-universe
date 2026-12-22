@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "game.honor-among-thieves",
+  "name": "Honor Among Thieves",
+  "status": "existing-snapshot",
+  "source": "source/",
+  "canonImpact": "repeatable-session",
+  "worldEra": "after-dungeon",
+  "universeVersion": "legacy-snapshot",
+  "characters": [
+    "char.finch",
+    "char.brick",
+    "char.mags",
+    "char.pip",
+    "char.velvet",
+    "char.boom",
+    "char.nibbles",
+    "char.squeak"
+  ],
+  "runtime": "independent",
+  "notes": "Historical original game snapshot; no changes made."
+}

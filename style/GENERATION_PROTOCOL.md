@@ -1,0 +1,8 @@
+# Art generation protocol
+
+1. Select stable character ID and original master. Attach selected neutral as the identity reference for each expression. Attach relevant environment or treasure reference for material/lighting. Preserve outfit, silhouette, species, markings, eyes, proportions and signature equipment.
+2. Prompt field list: subject, action/expression, identity locks, camera, framing, palette, style tier, lighting, allowed variation, negative constraints. No glossy 3D, photoreal fur, modern objects or unrelated text. New lower-body anatomy, height ratios and props are concepts until reviewed.
+3. For each generation record timestamp, exact prompt, reference paths and hashes, model/endpoint/version if known, parameters, output/master path, approval, rights status and rejection reason. Unknown values stay unknown. Keep alternate output distinct from approved production.
+4. Compare with neutral and prior expressions, confirm face and clothing; check silhouettes, headgear cropping, accessory orientation, all-body poses, hand/paw anatomy, color/material drift. Review at intended size. If new art conflicts, defer to existing painted design.
+5. Retain lossless originals and optimized WebP derivatives; add each to manifest with checksum, dimensions, purpose, origin and rights. Release builds use approved files only. No hotlinks to old Bash CDN or runtime dependency on original game.
+6. Reference sheets: existing expressions first; front/side/back/full-body drafts next; poses, height chart and group illustration after review. Do not infer exact height from bust portraits. Check all new concepts with Raul before calling them fixed canon.

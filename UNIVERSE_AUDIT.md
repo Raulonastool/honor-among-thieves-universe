@@ -153,3 +153,7 @@ See `TECHNICAL_ARCHITECTURE.md`.
 7. **Last Call at the Crooked Spoon** (shared hub). A tavern linking to every game, with a shared noticeboard. *Best foundation,* but it needs the shared player record described in the technical file.
 
 **Suggested order:** settle CON-01, CON-05, CON-09 and CON-15, make one group picture of all eight, then build idea 4 or 2 to test the kit.
+
+
+## Development follow-up (2026-12-21 Central time)
+This audit is preserved as a record of the shipped snapshot. For the subsequent owner-authorized franchise direction and all 17 decision recommendations, see [the decision log](canon/decisions/2026-12-21-franchise-foundation.json). Owner directly confirmed CON-15 (title art made using ChatGPT at their direction) and CON-16 (owner-created and downloaded Suno track using paid account; rights confirmed for franchise reuse). These confirmations supersede the uncertainty in the original audit, not the history of that audit. New lore is intentionally provisional.
