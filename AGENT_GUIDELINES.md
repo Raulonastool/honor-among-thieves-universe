@@ -1,12 +1,12 @@
 # Guidelines for a bot building in this universe
 
+**This is an [open-ended universe](canon/OPEN_UNIVERSE.md), and that comes before rules 1 and 2 below.** Invent freely inside your game, and choose whatever is the most fun. Contradictions are fine. `proposed` means "free to use, not required". Ask only about the eight characters, the tributes or rights.
+
 **Read first:** [canon governance](canon/README.md) and [decisions](canon/decisions/2026-12-21-franchise-foundation.json), then the [world bible](canon/WORLD_BIBLE.md), [character bible](canon/CHARACTER_BIBLE.md), [visual sheets](style/characters/README.md), root registries and art direction. The original audit is historical evidence.
 
 ## Rules
-**This is an [open-ended universe](canon/OPEN_UNIVERSE.md).** Keep the characters recognizable, then choose whatever is the most fun.
-
-1. **Invent freely inside your game.** When adding an idea to this kit, name the game it came from and label it `proposed`, meaning "free to use, not required".
-2. **Contradictions are fine.** Pick the version that is the most fun for your game. Ask only about the fixed core, the tributes or rights.
+1. **Do not invent canon silently.** Label new facts `proposed` until the owner approves them.
+2. **Do not settle a CON-xx conflict yourself.** Avoid the topic or ask.
 3. **Keep IDs forever.** Use `char.finch`, `item.boots`, `loc.crooked-spoon`. Add, never rename.
 4. **For the fixed core only, sources rank:** explicit approved owner decision > approved bible and masters > released-game evidence > earlier briefs > prompts/alternates. Proposed development material remains reviewable; shipped facts remain historical facts.
 5. **Never edit the original game** from another project.
