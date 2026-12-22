@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "decisions": [
+    {
+      "id": "CON-01",
+      "decision": "Crookhaven is the working town setting; Tales from Crookhaven is an optional umbrella, not a rename.",
+      "status": "development-direction",
+      "date": "2026-12-21",
+      "basis": "Owner authorized moving forward with development plan; new specifics remain reviewable"
+    },
+    {
+      "id": "CON-02",
+      "decision": "Present the group as questionable adventurers; the historical universal-thief premise remains archived satire.",
+      "status": "development-direction",
+      "date": "2026-12-21",
+      "basis": "Owner authorized moving forward with development plan; new specifics remain reviewable"
+    },
+    {
+      "id": "CON-03",
+      "decision": "Keep contradictory goblet stories as unresolved in-world accounts; no confirmed drinker.",
+      "status": "development-direction",
+      "date": "2026-12-21",
+      "basis": "Owner authorized moving forward with development plan; new specifics remain reviewable"
+    },
+    {
+      "id": "CON-04",
+      "decision": "Pip and Nibbles use they/them, matching shipped character registry.",
+      "status": "established",
+      "date": "2026-12-21",
+      "basis": "Shipped registry, art and original audit"
+    },
+    {
+      "id": "CON-05",
+      "decision": "Working direction: eight-person roster, rotating parties of four for the flagship; exact joining history not established.",
+      "status": "development-direction",
+      "date": "2026-12-21",
+      "basis": "Owner authorized moving forward with development plan; new specifics remain reviewable"
+    },
+    {
+      "id": "CON-06",
+      "decision": "The Last Loaf of Dungeon Bread is the current name.",
+      "status": "established",
+      "date": "2026-12-21",
+      "basis": "Shipped registry, art and original audit"
+    },
+    {
+      "id": "CON-07",
+      "decision": "Pip's rune slab and the plain valuable rock are distinct in development; no shared magical property assumed.",
+      "status": "development-direction",
+      "date": "2026-12-21",
+      "basis": "Owner authorized moving forward with development plan; new specifics remain reviewable"
+    },
+    {
+      "id": "CON-08",
+      "decision": "Start reference sheets for all eight; new body details require review.",
+      "status": "development-direction",
+      "date": "2026-12-21",
+      "basis": "Owner authorized moving forward with development plan; new specifics remain reviewable"
+    },
+    {
+      "id": "CON-09",
+      "decision": "Painted narrative primary; ink/watercolor artifacts and backgrounds; vector utility.",
+      "status": "development-direction",
+      "date": "2026-12-21",
+      "basis": "Owner authorized moving forward with development plan; new specifics remain reviewable"
+    },
+    {
+      "id": "CON-10",
+      "decision": "The Daily Vine; Daily Crook remains historical.",
+      "status": "established",
+      "date": "2026-12-21",
+      "basis": "Shipped registry, art and original audit"
+    },
+    {
+      "id": "CON-11",
+      "decision": "Blitmap Rose tribute distinct from Everbloom Rose treasure.",
+      "status": "established",
+      "date": "2026-12-21",
+      "basis": "Shipped registry, art and original audit"
+    },
+    {
+      "id": "CON-12",
+      "decision": "Painted appearance takes precedence; legacy vectors do not redefine character.",
+      "status": "established",
+      "date": "2026-12-21",
+      "basis": "Shipped registry, art and original audit"
+    },
+    {
+      "id": "CON-13",
+      "decision": "Old occupations remain superseded, not automatic history.",
+      "status": "development-direction",
+      "date": "2026-12-21",
+      "basis": "Owner authorized moving forward with development plan; new specifics remain reviewable"
+    },
+    {
+      "id": "CON-14",
+      "decision": "Engine phase defaults are 45/45/15/50 seconds; shipped source remains untouched.",
+      "status": "technical",
+      "date": "2026-12-21",
+      "basis": "Owner authorized moving forward with development plan; new specifics remain reviewable"
+    },
+    {
+      "id": "CON-15",
+      "decision": "Owner confirmed original title artwork created using ChatGPT at their direction; owner confirms franchise reuse. No public license grant.",
+      "status": "owner-confirmed",
+      "date": "2026-12-21",
+      "basis": "Direct Raul owner confirmation in conversation"
+    },
+    {
+      "id": "CON-16",
+      "decision": "Owner confirmed The Rogue's Waltz was created by them using paid Suno account, downloaded, and they have rights; permitted for franchise reuse. Not public blanket license.",
+      "status": "owner-confirmed",
+      "date": "2026-12-21",
+      "basis": "Direct Raul owner confirmation in conversation"
+    },
+    {
+      "id": "CON-17",
+      "decision": "Original item values are round mechanics; no canonical fixed cross-game market prices.",
+      "status": "development-direction",
+      "date": "2026-12-21",
+      "basis": "Owner authorized moving forward with development plan; new specifics remain reviewable"
+    }
+  ]
+}

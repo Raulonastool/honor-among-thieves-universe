@@ -2,7 +2,7 @@
   "schema": "hat-universe/assets@1",
   "generated": "2026-12-22",
   "base": "Paths are relative to this file. live_path is relative to the running game.",
-  "count": 187,
+  "count": 189,
   "excluded": "Player records, room data, the developer key and friends' feedback screenshots were left out on purpose.",
   "sound_effects": "All effects are synthesized in source/public/sound.js; no audio files exist for them.",
   "vector_note": "Four legacy treasure SVGs had duplicate attributes removed so they open outside the game.",
@@ -340,8 +340,8 @@
         "art-src/title-src.png"
       ],
       "dimensions": "1672x941",
-      "license": "UNVERIFIED",
-      "provenance": "Uploaded by the owner on 2026-12-07 as image.png. How it was made is not recorded. Web files are conversions.",
+      "license": "Owner-confirmed for franchise reuse; no general public license granted.",
+      "provenance": "Original title artwork uploaded by owner as image.png on 2026-12-07; owner confirmed on 2026-12-21 Central time that ChatGPT created it at their direction. Web files are conversions.",
       "characters": [
         "char.finch",
         "char.brick",
@@ -353,7 +353,8 @@
         "loc.crooked-spoon (inferred)"
       ],
       "purpose": "Scene background",
-      "used_in_game": null
+      "used_in_game": null,
+      "rights_status": "owner-confirmed"
     },
     {
       "id": "asset.masters-portraits-boom-angry-png",
@@ -368,7 +369,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#37",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0jo26dbh7hj30dhqrk8p.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.boom"
       ],
@@ -389,7 +390,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#16",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7dkakshyjyff0rqnre.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.boom"
       ],
@@ -410,7 +411,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#36",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0fv6tmlcodi8whbnpyqv.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.boom"
       ],
@@ -431,7 +432,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#35",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0fve49j6afysy0445pel.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.boom"
       ],
@@ -452,7 +453,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#25",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi034sy1pbj84mp1dfni7b.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.brick"
       ],
@@ -473,7 +474,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#12",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzeawc3bnobkwsy0mq71j.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.brick"
       ],
@@ -494,7 +495,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#24",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzzhy75mvu6wmc5xk8a47.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.brick"
       ],
@@ -515,7 +516,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#23",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzzi6k0ueou6xgbzv53ov.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.brick"
       ],
@@ -536,7 +537,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#22",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzzi3tmqaw1v46ahniqkf.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.finch"
       ],
@@ -557,7 +558,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#11",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhz5vwnfwja4ocv0yjbxy6.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.finch"
       ],
@@ -578,7 +579,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#20",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzul8wqncyfnzhygzh4y9.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.finch"
       ],
@@ -599,7 +600,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#21",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzzi1e0nua1e8aia0it92.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.finch"
       ],
@@ -620,7 +621,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#28",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi034x72smi2e52fvf4463.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.mags"
       ],
@@ -641,7 +642,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#19",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzq3yi2l3ny3cs2ddqvlo.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.mags"
       ],
@@ -662,7 +663,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#27",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi034qta70c7kfoim1falq.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.mags"
       ],
@@ -683,7 +684,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#26",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi034ou8vh4run6urvk0wt.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.mags"
       ],
@@ -704,7 +705,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#40",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0jnzlhp116cj3qnynch2.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.nibbles"
       ],
@@ -725,7 +726,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#17",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7fovomgj2w13chny2l.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.nibbles"
       ],
@@ -746,7 +747,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#39",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0jo719euy8u8mtay6s7m.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.nibbles"
       ],
@@ -767,7 +768,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#38",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0jo4m06ds737u1zyhp0p.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.nibbles"
       ],
@@ -788,7 +789,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#31",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi06mfbzt5caxihmoimg5g.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.pip"
       ],
@@ -809,7 +810,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#14",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzeaym5te5miprimpm9up.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.pip"
       ],
@@ -830,7 +831,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#30",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi06nnj18q8k0h29r7upsb.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.pip"
       ],
@@ -851,7 +852,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#29",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi06mid4cbwf1kpncftzlq.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.pip"
       ],
@@ -872,7 +873,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#43",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0n4m4sh646vwapptufs9.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.squeak"
       ],
@@ -893,7 +894,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#18",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzi7blbynm3fjr7gcaewj.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.squeak"
       ],
@@ -914,7 +915,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#42",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0n4ok5rc9h45jnxiqqxk.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.squeak"
       ],
@@ -935,7 +936,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#41",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0n4qdsfdz14xv33gqqq6.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.squeak"
       ],
@@ -956,7 +957,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#34",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0fv4uodf083molzq2klm.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.velvet"
       ],
@@ -977,7 +978,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#15",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdhzeb9p5439w0184z1y5lf.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.velvet"
       ],
@@ -998,7 +999,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#33",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi0fv997a30rj5gd9kj74p.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.velvet"
       ],
@@ -1019,7 +1020,7 @@
       "provenance": "AI-generated for this project",
       "prompt_record": "reference/image-prompts.json#32",
       "cdn_url": "https://user-uploads.bashcdn.com/agent-generated/03hdi06nl3k5cg1ekef3ygdds.png",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "characters": [
         "char.velvet"
       ],
@@ -2443,8 +2444,8 @@
       ],
       "dimensions": "1000x563",
       "live_path": "/art/title-sm.webp",
-      "license": "UNVERIFIED",
-      "provenance": "Uploaded by the owner on 2026-12-07 as image.png. How it was made is not recorded. Web files are conversions.",
+      "license": "Owner-confirmed for franchise reuse; no general public license granted.",
+      "provenance": "Original title artwork uploaded by owner as image.png on 2026-12-07; owner confirmed on 2026-12-21 Central time that ChatGPT created it at their direction. Web files are conversions.",
       "characters": [
         "char.finch",
         "char.brick",
@@ -2456,7 +2457,8 @@
         "loc.crooked-spoon (inferred)"
       ],
       "purpose": "Scene background",
-      "used_in_game": true
+      "used_in_game": true,
+      "rights_status": "owner-confirmed"
     },
     {
       "id": "asset.web-art-title-webp",
@@ -2469,8 +2471,8 @@
       ],
       "dimensions": "1672x941",
       "live_path": "/art/title.webp",
-      "license": "UNVERIFIED",
-      "provenance": "Uploaded by the owner on 2026-12-07 as image.png. How it was made is not recorded. Web files are conversions.",
+      "license": "Owner-confirmed for franchise reuse; no general public license granted.",
+      "provenance": "Original title artwork uploaded by owner as image.png on 2026-12-07; owner confirmed on 2026-12-21 Central time that ChatGPT created it at their direction. Web files are conversions.",
       "characters": [
         "char.finch",
         "char.brick",
@@ -2482,7 +2484,8 @@
         "loc.crooked-spoon (inferred)"
       ],
       "purpose": "Scene background",
-      "used_in_game": true
+      "used_in_game": true,
+      "rights_status": "owner-confirmed"
     },
     {
       "id": "asset.web-audio-rogues-waltz-mp3",
@@ -2495,12 +2498,13 @@
       ],
       "duration_seconds": 144.2,
       "live_path": "/audio/rogues-waltz.mp3",
-      "license": "Owner-made with Suno. Rights depend on the Suno plan active on 2026-12-05: UNVERIFIED.",
-      "provenance": "Uploaded by raulonastool; file tag: made with suno",
+      "license": "Owner-confirmed rights and franchise reuse; created by owner using paid Suno account and downloaded. No public license granted.",
+      "provenance": "Owner-created in Suno, paid account, downloaded by Raul; confirmed 2026-12-21 Central time.",
       "characters": [],
       "items": [],
       "purpose": "Main theme",
-      "used_in_game": true
+      "used_in_game": true,
+      "rights_status": "owner-confirmed"
     },
     {
       "id": "asset.web-blitmap-rose-1-svg",
@@ -2936,7 +2940,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/boom-angry.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.boom"
@@ -2956,7 +2960,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/boom-neutral.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.boom"
@@ -2976,7 +2980,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/boom-shocked.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.boom"
@@ -2996,7 +3000,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/boom-smug.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.boom"
@@ -3016,7 +3020,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/brick-angry.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.brick"
@@ -3036,7 +3040,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/brick-neutral.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.brick"
@@ -3056,7 +3060,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/brick-shocked.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.brick"
@@ -3076,7 +3080,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/brick-smug.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.brick"
@@ -3096,7 +3100,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/finch-angry.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.finch"
@@ -3116,7 +3120,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/finch-neutral.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.finch"
@@ -3136,7 +3140,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/finch-shocked.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.finch"
@@ -3156,7 +3160,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/finch-smug.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.finch"
@@ -3176,7 +3180,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/mags-angry.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.mags"
@@ -3196,7 +3200,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/mags-neutral.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.mags"
@@ -3216,7 +3220,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/mags-shocked.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.mags"
@@ -3236,7 +3240,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/mags-smug.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.mags"
@@ -3256,7 +3260,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/nibbles-angry.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.nibbles"
@@ -3276,7 +3280,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/nibbles-neutral.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.nibbles"
@@ -3296,7 +3300,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/nibbles-shocked.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.nibbles"
@@ -3316,7 +3320,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/nibbles-smug.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.nibbles"
@@ -3336,7 +3340,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/pip-angry.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.pip"
@@ -3356,7 +3360,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/pip-neutral.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.pip"
@@ -3376,7 +3380,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/pip-shocked.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.pip"
@@ -3396,7 +3400,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/pip-smug.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.pip"
@@ -3416,7 +3420,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/squeak-angry.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.squeak"
@@ -3436,7 +3440,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/squeak-neutral.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.squeak"
@@ -3456,7 +3460,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/squeak-shocked.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.squeak"
@@ -3476,7 +3480,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/squeak-smug.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.squeak"
@@ -3496,7 +3500,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/velvet-angry.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.velvet"
@@ -3516,7 +3520,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/velvet-neutral.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.velvet"
@@ -3536,7 +3540,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/velvet-shocked.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.velvet"
@@ -3556,7 +3560,7 @@
       ],
       "dimensions": "360x360",
       "live_path": "/portraits/velvet-smug.webp",
-      "license": "Made for this project with Gemini image generation. No separate licence was recorded; check the provider terms before commercial use.",
+      "license": "AI-generated for project. Portrait generation log does not explicitly record model; verify provider terms before external/commercial distribution. No general public license granted.",
       "provenance": "Web conversion of the matching file in assets/masters/",
       "characters": [
         "char.velvet"
@@ -3564,6 +3568,58 @@
       "items": [],
       "purpose": "Character portrait",
       "used_in_game": true
+    },
+    {
+      "id": "asset.party-lineup-1-draft",
+      "path": "assets/masters/concepts/party-lineup-1-draft.png",
+      "format": "png",
+      "bytes": 2970671,
+      "sha256": "17bfa9a797ee27d47c31261558ff44f8b95105c2b78719d61c892f0fd7a8f342",
+      "project_paths": [],
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "license": "Generated for owner project with ChatGPT; draft, not authorized for public reuse or production until reviewed.",
+      "provenance": "ChatGPT image generation on 2026-12-21 Central time using four existing web neutral portraits; see style/characters/lineup-generation.json.",
+      "characters": [
+        "char.finch",
+        "char.brick",
+        "char.mags",
+        "char.pip"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Draft full-body design lineup, concept review only",
+      "used_in_game": false,
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.party-lineup-2-draft",
+      "path": "assets/masters/concepts/party-lineup-2-draft.png",
+      "format": "png",
+      "bytes": 2969170,
+      "sha256": "5ce173b03af1fbf5ead26f76e2c6cc2afb22c8b0dbe6958eae3e5047dd08b860",
+      "project_paths": [],
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "license": "Generated for owner project with ChatGPT; draft, not authorized for public reuse or production until reviewed.",
+      "provenance": "ChatGPT image generation on 2026-12-21 Central time using four existing web neutral portraits; see style/characters/lineup-generation.json.",
+      "characters": [
+        "char.velvet",
+        "char.boom",
+        "char.nibbles",
+        "char.squeak"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Draft full-body design lineup, concept review only",
+      "used_in_game": false,
+      "approval_status": "draft",
+      "rights_status": "review-only"
     }
   ]
 }

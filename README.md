@@ -1,13 +1,15 @@
 # Honor Among Thieves: universe kit
 
-The shared source of truth for games in this universe: characters, world, art, music, writing and code reference.
+Shared source of truth for games in this original universe. Honor Among Thieves is the flagship; Tales from Crookhaven is the working franchise direction.
 
-**Start here:** `AGENT_GUIDELINES.md` (starter prompt at the end), then `UNIVERSE_AUDIT.md`.
+## Start here
+- [Agent guidelines](AGENT_GUIDELINES.md)
+- [World bible](canon/WORLD_BIBLE.md) and [character bible](canon/CHARACTER_BIBLE.md)
+- [Canon governance and decision log](canon/README.md)
+- [Visual reference sheets](style/characters/README.md) and [art standards](style/README.md)
+- [Spin-off roadmap](games/ROADMAP.md)
+
+The original [audit](UNIVERSE_AUDIT.md), [character registry](CHARACTERS.json), [world registry](WORLD.json), source and reference history are preserved. Proposed development fields are separate from shipped facts. Validate the kit with `node tools/validate-universe.mjs` in a full checkout.
 
 ## Rights
-Public does not mean free to reuse. No open licence is granted for the project as a whole.
-
-- **Fonts:** SIL Open Font License, texts in `assets/licenses/`.
-- **Blitmap #1 "Rose" by dom:** CC0.
-- **Title art and music:** rights still to be confirmed (CON-15 and CON-16 in the audit).
-- Per-file details are in `ASSET_MANIFEST.json`.
+Public does not mean free to reuse. No open license is granted for the project as a whole. Fonts: SIL OFL (assets/licenses). Blitmap #1 Rose: CC0; the tribute remains specific to the original game. Original title artwork and The Rogue's Waltz: owner-confirmed for franchise use (see CON-15/16 in decision log). Other generated art has per-file provenance and outstanding provider-term checks as applicable. [Asset manifest](ASSET_MANIFEST.json).

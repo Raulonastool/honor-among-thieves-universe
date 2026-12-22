@@ -1,12 +1,12 @@
 # Guidelines for a bot building in this universe
 
-**Read first:** `UNIVERSE_AUDIT.md` section 9, then `CHARACTERS.json`, then `ART_DIRECTION.md`.
+**Read first:** [canon governance](canon/README.md) and [decisions](canon/decisions/2026-12-21-franchise-foundation.json), then the [world bible](canon/WORLD_BIBLE.md), [character bible](canon/CHARACTER_BIBLE.md), [visual sheets](style/characters/README.md), root registries and art direction. The original audit is historical evidence.
 
 ## Rules
 1. **Do not invent canon silently.** Label new facts `proposed` until the owner approves them.
 2. **Do not settle a CON-xx conflict yourself.** Avoid the topic or ask.
 3. **Keep IDs forever.** Use `char.finch`, `item.boots`, `loc.crooked-spoon`. Add, never rename.
-4. **Newest wins:** current code, then the latest owner message, then brief 2, then brief 1. README text and old vector art rank below the code and the paintings.
+4. **Canon hierarchy:** explicit approved owner decision > approved bible and masters > released-game evidence > earlier briefs > prompts/alternates. Proposed development material remains reviewable; shipped facts remain historical facts.
 5. **Never edit the original game** from another project.
 6. **No** tokens, NFTs, wagering, or claims of being trustless or onchain.
 7. Never copy player records or keys between projects.
@@ -40,10 +40,13 @@ Always attach a master from `assets/masters/`. Never prompt a known character fr
 - Phone portrait first, then desktop. Test at 362×550.
 - Keep hidden information on the server until the reveal.
 - Copy assets in; do not load them from the original game.
-- Give characters abilities only if the owner agrees: they have none today, on purpose.
+- Flagship characters have no mechanical powers by design. Spin-offs may propose game-specific abilities without silently canonizing them.
 
 ## Asset naming
 `<character>-<expression>.png`, lowercase. Expressions: `neutral`, `smug`, `shocked`, `angry`. Add every new file to the manifest with origin and licence.
 
 ## Starter prompt for a new space
 > Build a new game in the Honor Among Thieves universe. First read UNIVERSE_AUDIT.md, AGENT_GUIDELINES.md, ART_DIRECTION.md and CHARACTERS.json from the attached kit. Treat "established" facts as fixed, list any conflict that affects this game before building, and label new lore as proposed. The game is: [idea].
+
+## New game handoff
+Pin an approved kit release/commit and record required character, item and asset IDs in a game manifest. Copy approved assets into the build. Keep game code and user data separate. Propose new canon via a review branch, including evidence and visual provenance; no live game changes from this kit. Do not treat a proposed relationship or body drawing as fixed history. Use `node tools/validate-universe.mjs` in a full checkout. See [roadmap](games/ROADMAP.md).
