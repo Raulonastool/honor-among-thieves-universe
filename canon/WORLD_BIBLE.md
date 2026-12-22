@@ -41,3 +41,8 @@ Special continuity: Pip's rune slab is visually separate from the plain rock; go
 
 ## Timeline and storytelling
 Use relative eras: before expedition, dungeon expedition, tavern split, next morning and later adventures. Unknown ages, families, origins, religion, political hierarchy and exact map remain unknown. A repeatable match or puzzle is a session story, not a fixed event. Mark each release as fixed-story, repeatable-session, rumor or what-if. Prefer one new location and one meaningful relationship development per small game. Recur through items, tavern invitations, music, Daily Vine and small gestures. Let lore reward attention without requiring it.
+
+## Development resources
+- [Chronicles: proposed episodes](CHRONICLES.md)
+- [Crookhaven location kit and architecture](../style/locations/README.md)
+- [Prop backlog](../style/props/README.md)

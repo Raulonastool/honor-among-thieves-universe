@@ -13,3 +13,9 @@ The original [audit](UNIVERSE_AUDIT.md), [character registry](CHARACTERS.json), 
 
 ## Rights
 Public does not mean free to reuse. No open license is granted for the project as a whole. Fonts: SIL OFL (assets/licenses). Blitmap #1 Rose: CC0; the tribute remains specific to the original game. Original title artwork and The Rogue's Waltz: owner-confirmed for franchise use (see CON-15/16 in decision log). Other generated art has per-file provenance and outstanding provider-term checks as applicable. [Asset manifest](ASSET_MANIFEST.json).
+
+## Visual worldbuilding v0.2 (development)
+- [Model sheet standard](style/characters/MODEL_SHEET_STANDARD.md)
+- [Location architecture kit](style/locations/README.md)
+- [Prop inventory](style/props/README.md)
+- [Character chronicles](canon/CHRONICLES.md)

@@ -127,3 +127,6 @@ Draft dialogue: “Clause nine does not mention emotional damages. I checked.”
 - **boom / brick — Affectionate frustration.** Repairs and rescue planning after experiments.
 
 Relationships are asymmetric and grow through scenes, not permanent universal traits. A funny betrayal in one match is not proof of permanent hostility. No romance or family link assumed. For each new scene, test if the character is recognizable with speaker names removed. Show competence as well as flaws.
+
+## Development episodes
+See [Crookhaven chronicles](CHRONICLES.md) for proposed relationship-centered episodes. No new birth dates, family history or permanent session outcomes are fixed.
