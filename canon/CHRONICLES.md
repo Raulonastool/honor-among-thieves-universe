@@ -39,3 +39,11 @@ Don't make a character only their joke. Finch is competent enough to be followed
 | Ten Contracts | Squeak, Brick | After the dungeon, Squeak signs ten delivery contracts. Brick learns of it from the newspaper, and carries them anyway. | Crookhaven Couriers (built) |
 
 Details and open questions: [proposals](proposals/crookhaven-couriers.md).
+
+## Proposed episode from Barrel of Trouble
+
+| Episode | Cast | Story seed | Possible game |
+|---|---|---|---|
+| The Empty Barrel | Boom, Pip, Squeak, Brick | Somebody told Boom the barrel was empty, and the tavern lost its floor. He pays for it a repair at a time while Pip finds a reason to stay in the cellar. | Barrel of Trouble (built) |
+
+Details, with spoilers marked: [proposals](proposals/barrel-of-trouble.md).

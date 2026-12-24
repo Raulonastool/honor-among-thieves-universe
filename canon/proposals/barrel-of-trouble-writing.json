@@ -1,0 +1,943 @@
+{
+  "schema": 1,
+  "status": "proposed",
+  "game": "game.barrel-of-trouble",
+  "spoilers": true,
+  "note": "Written for a repeatable game. None of it records a fixed event. This file gives away the ending. Words in {braces} are filled in by the game.",
+  "opening": [
+    "The Crooked Spoon, this morning",
+    "At ten past nine Boom opened a barrel at the bar. He’d been told it was empty.",
+    "The floor fell into the old cellars, and most of the tavern went with it. Nobody was hurt. The repairs will cost 1500 gold.",
+    "There’s gold down in the cellars. Boom says he’ll go and get it."
+  ],
+  "bill": [
+    {
+      "name": "The floor",
+      "gold": 150
+    },
+    {
+      "name": "The tables and stools",
+      "gold": 250
+    },
+    {
+      "name": "The bar",
+      "gold": 400
+    },
+    {
+      "name": "The roof",
+      "gold": 700
+    }
+  ],
+  "labScenes": [
+    {
+      "id": "here",
+      "unlocks": "Nothing mended",
+      "lines": [
+        {
+          "speaker": "char.pip",
+          "line": "Are you hurt?"
+        },
+        {
+          "speaker": "char.boom",
+          "line": "No. Are you supposed to be down here?"
+        },
+        {
+          "speaker": "char.pip",
+          "line": "I told Squeak I’d help."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "Did he ask you to?"
+        },
+        {
+          "speaker": "char.pip",
+          "line": "No. Take a bottle. They change what your flasks do."
+        }
+      ]
+    },
+    {
+      "id": "heavy",
+      "unlocks": "Nothing mended",
+      "lines": [
+        {
+          "speaker": "char.boom",
+          "line": "That barrel was heavy, you know."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "Which barrel?"
+        },
+        {
+          "speaker": "char.boom",
+          "line": "The one I opened. I thought, that’s heavy for an empty one."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "You should pick a bottle and get on."
+        }
+      ]
+    },
+    {
+      "id": "damp",
+      "unlocks": "Nothing mended",
+      "lines": [
+        {
+          "speaker": "char.pip",
+          "line": "The wet ones go to anything that’s lit."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "They keep putting me out."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "Light one flask for them, over in a corner. Then use the other one."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "That’s good. That’s really good, Pip."
+        }
+      ]
+    },
+    {
+      "id": "brick",
+      "unlocks": "Nothing mended",
+      "lines": [
+        {
+          "speaker": "char.pip",
+          "line": "How’s Brick?"
+        },
+        {
+          "speaker": "char.boom",
+          "line": "He’s on the rope. He won’t let anybody else hold it."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "He was having his breakfast when it went."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "I know. I’m going to get him another one."
+        }
+      ]
+    },
+    {
+      "id": "mark",
+      "unlocks": "Floor mended",
+      "lines": [
+        {
+          "speaker": "char.boom",
+          "line": "Good news! We’ve got a floor."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "Is it level?"
+        },
+        {
+          "speaker": "char.boom",
+          "line": "Brick says so. You could come up and see it."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "Did you see a mark on that barrel? On the lid?"
+        },
+        {
+          "speaker": "char.boom",
+          "line": "A circle with a line through it."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "Yes. That’s what I saw."
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "unlocks": "Floor mended",
+      "lines": [
+        {
+          "speaker": "char.boom",
+          "line": "Have you been sleeping down here?"
+        },
+        {
+          "speaker": "char.pip",
+          "line": "I’ve got a blanket."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "There’s room on the rope for two."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "I’ll come up when I’ve finished."
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "unlocks": "Floor mended",
+      "lines": [
+        {
+          "speaker": "char.pip",
+          "line": "I’ve got my exam on Thursday. They want three spells."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "How many have you got?"
+        },
+        {
+          "speaker": "char.pip",
+          "line": "Two."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "What about these bottles?"
+        },
+        {
+          "speaker": "char.pip",
+          "line": "They’re not spells. They just work."
+        }
+      ]
+    },
+    {
+      "id": "upright",
+      "unlocks": "Floor mended",
+      "lines": [
+        {
+          "speaker": "char.pip",
+          "line": "I looked up the mark. It means “keep upright”."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "I had it on its side."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "I know. I was there."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "Were you?"
+        },
+        {
+          "speaker": "char.pip",
+          "line": "I was by the door."
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "unlocks": "Tables and stools mended",
+      "lines": [
+        {
+          "speaker": "char.pip",
+          "line": "I told you it was empty."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "You did, yes."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "I didn’t check. I saw the mark and I guessed. I check everything, and I didn’t check that."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "I’d have opened it anyway."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "You’d have opened it outside."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "I might have."
+        }
+      ]
+    },
+    {
+      "id": "squeak",
+      "unlocks": "Tables and stools mended",
+      "lines": [
+        {
+          "speaker": "char.pip",
+          "line": "I told Squeak it was me."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "What did he say?"
+        },
+        {
+          "speaker": "char.pip",
+          "line": "He asked if I’d eaten anything."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "Had you?"
+        },
+        {
+          "speaker": "char.pip",
+          "line": "No. He’d brought a sandwich."
+        }
+      ]
+    },
+    {
+      "id": "song",
+      "unlocks": "Tables and stools mended",
+      "lines": [
+        {
+          "speaker": "char.boom",
+          "line": "Mags has a song about the floor. She’s put you in it."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "What do I do?"
+        },
+        {
+          "speaker": "char.boom",
+          "line": "You tell me it’s empty."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "Is it a long part?"
+        },
+        {
+          "speaker": "char.boom",
+          "line": "It’s the chorus. Everybody joins in."
+        }
+      ]
+    },
+    {
+      "id": "half",
+      "unlocks": "Bar mended",
+      "lines": [
+        {
+          "speaker": "char.boom",
+          "line": "How was the exam?"
+        },
+        {
+          "speaker": "char.pip",
+          "line": "I did my two. Then I tried a ward, and it lit all the candles."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "So that’s three!"
+        },
+        {
+          "speaker": "char.pip",
+          "line": "They gave me two and a half."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "That’s more than you had."
+        }
+      ]
+    },
+    {
+      "id": "stars",
+      "unlocks": "Bar mended",
+      "lines": [
+        {
+          "speaker": "char.boom",
+          "line": "It’s only the roof now."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "I’ve drawn a plan for it, if the builders want one."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "Can we leave a bit of it open? I’ve got used to the stars."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "I could put in a window."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "A window, then."
+        }
+      ]
+    },
+    {
+      "id": "done",
+      "unlocks": "Everything mended",
+      "lines": [
+        {
+          "speaker": "char.pip",
+          "line": "You don’t have to come down here any more."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "Nor do you."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "I know. I went up. It’s very loud."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "Brick saved you a stool."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "I’ll come up for supper."
+        }
+      ]
+    }
+  ],
+  "labRemarks": [
+    {
+      "id": "hp",
+      "lines": [
+        {
+          "speaker": "char.pip",
+          "line": "You’re limping. Let Nibbles look at it before you go down."
+        }
+      ]
+    },
+    {
+      "id": "rich",
+      "lines": [
+        {
+          "speaker": "char.pip",
+          "line": "That’s {gold} gold. If you fall, half of it stays here."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "I know."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "Brick’s got the rope ready. That’s all I’m saying."
+        }
+      ]
+    },
+    {
+      "id": "chain",
+      "lines": [
+        {
+          "speaker": "char.pip",
+          "line": "Was that all one go? I counted {chain}."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "I lit one and the rest joined in!"
+        },
+        {
+          "speaker": "char.pip",
+          "line": "My ink’s gone everywhere."
+        }
+      ]
+    },
+    {
+      "id": "hen",
+      "lines": [
+        {
+          "speaker": "char.boom",
+          "line": "There are hens down here."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "Whose are they?"
+        },
+        {
+          "speaker": "char.boom",
+          "line": "I don’t know. One of them ate a flask."
+        },
+        {
+          "speaker": "char.pip",
+          "line": "Is she all right?"
+        },
+        {
+          "speaker": "char.boom",
+          "line": "She’s furious."
+        }
+      ]
+    }
+  ],
+  "repairScenes": [
+    {
+      "finished": "The floor",
+      "lines": [
+        {
+          "speaker": "char.brick",
+          "line": "The floor’s in. I’ve walked on all of it."
+        },
+        {
+          "speaker": "char.squeak",
+          "line": "That’s 150 paid. The tables are next."
+        },
+        {
+          "speaker": "char.brick",
+          "line": "Is Pip still down there?"
+        },
+        {
+          "speaker": "char.boom",
+          "line": "They say they’re busy."
+        }
+      ]
+    },
+    {
+      "finished": "The tables and stools",
+      "lines": [
+        {
+          "speaker": "char.finch",
+          "line": "I chose the stools."
+        },
+        {
+          "speaker": "char.squeak",
+          "line": "Brick chose the stools."
+        },
+        {
+          "speaker": "char.finch",
+          "line": "I was with him when he chose them."
+        },
+        {
+          "speaker": "char.brick",
+          "line": "Sit down, Boom. That one’s yours."
+        }
+      ]
+    },
+    {
+      "finished": "The bar",
+      "lines": [
+        {
+          "speaker": "char.mags",
+          "line": "We’ve got a bar! I’m going to stand on it!"
+        },
+        {
+          "speaker": "char.nibbles",
+          "line": "Please don’t. It’s still sticky."
+        },
+        {
+          "speaker": "char.squeak",
+          "line": "The roof’s the last of it. I’d like it done by the end of the month."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "Why, what happens then?"
+        },
+        {
+          "speaker": "char.squeak",
+          "line": "Nothing. I’d just like it done."
+        }
+      ]
+    },
+    {
+      "finished": "The roof",
+      "lines": [
+        {
+          "speaker": "char.squeak",
+          "line": "That’s all of it. The builders have given me my form back."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "What form?"
+        },
+        {
+          "speaker": "char.squeak",
+          "line": "They wouldn’t start until somebody signed for the money."
+        },
+        {
+          "speaker": "char.boom",
+          "line": "You signed for me?"
+        },
+        {
+          "speaker": "char.squeak",
+          "line": "It was a Tuesday. I wasn’t doing anything."
+        },
+        {
+          "speaker": "char.brick",
+          "line": "Pip’s come up. They’re by the fire."
+        }
+      ]
+    }
+  ],
+  "visitors": {
+    "char.finch": {
+      "greetings": [
+        {
+          "line": "Boom! I’m in charge of the repairs. I’ve got a map of this floor, if it’s any use.",
+          "from": "Nothing mended",
+          "until": "Bar mended"
+        },
+        {
+          "line": "It’s a good map. I’ve walked past everything on it several times."
+        },
+        {
+          "line": "I came to see how the work’s going. Which way did you come in?",
+          "from": "Nothing mended",
+          "until": "Bar mended"
+        }
+      ],
+      "accepted": [
+        "There. The cracked walls are marked."
+      ],
+      "cannotAfford": "That’s all right. I’ll be here. I’m not sure how to leave."
+    },
+    "char.velvet": {
+      "greetings": [
+        {
+          "line": "Stand by me a moment, darling. They’ll leave you alone afterwards."
+        },
+        {
+          "line": "I left a coat on one of those chairs. I don’t suppose you’ve seen it.",
+          "from": "Nothing mended",
+          "until": "Floor mended"
+        },
+        {
+          "line": "Is Pip all right? They didn’t come up last night.",
+          "from": "Nothing mended",
+          "until": "Tables and stools mended"
+        }
+      ],
+      "accepted": [
+        "Half a minute, darling. Go and find something nice."
+      ]
+    },
+    "char.mags": {
+      "greetings": [
+        {
+          "line": "I’m singing at the Spoon on Friday, and there’s nowhere to stand! Can I practise on you?",
+          "from": "Nothing mended",
+          "until": "Tables and stools mended"
+        },
+        {
+          "line": "Listen to that echo! I sound enormous!"
+        },
+        {
+          "line": "I’ve got a new one! It needs a lot of banging in the middle!"
+        }
+      ],
+      "accepted": [
+        "Ready? You come in on the chorus!"
+      ]
+    },
+    "char.squeak": {
+      "greetings": [
+        {
+          "line": "There’s a job on this floor. The money goes on the bill.",
+          "from": "Nothing mended",
+          "until": "Bar mended"
+        },
+        {
+          "line": "The builders want paying before they’ll start. This would help.",
+          "from": "Nothing mended",
+          "until": "Nothing mended"
+        },
+        {
+          "line": "It’s all on one page. Do read it."
+        }
+      ],
+      "accepted": [
+        "Signed. I’ll see you upstairs."
+      ]
+    },
+    "char.nibbles": {
+      "greetings": [
+        {
+          "line": "Come here. Let me look at that."
+        },
+        {
+          "line": "The Handbook says I’m to stay within reach of the injured. So I’ve moved in."
+        }
+      ],
+      "accepted": [
+        "Hold still. There.",
+        "That’ll hold. Try and keep it dry.",
+        "Page twelve says you should rest now. I have to tell you that."
+      ],
+      "cannotAfford": "I can’t do it for nothing. The temple counts the bandages. I’m sorry."
+    },
+    "char.brick": {
+      "greetings": [
+        {
+          "line": "Rope’s good. Say when."
+        },
+        {
+          "line": "You all right? You can stop here if you want to."
+        },
+        {
+          "line": "Pip won’t come up. I’ve asked twice.",
+          "from": "Nothing mended",
+          "until": "Tables and stools mended"
+        },
+        {
+          "line": "I still had the egg on my fork. I’m not cross.",
+          "from": "Nothing mended",
+          "until": "Floor mended"
+        },
+        {
+          "line": "Nearly done, aren’t we.",
+          "from": "Bar mended",
+          "until": "Bar mended"
+        }
+      ]
+    }
+  },
+  "boomShouts": {
+    "vault": [
+      "There’s a room back here!",
+      "Somebody bricked this up.",
+      "Good news! There’s more of it!"
+    ],
+    "door": [
+      "Good news! There’s no longer a door.",
+      "That’s the stairs.",
+      "Door’s open!"
+    ],
+    "chain": [
+      "Did you see that?",
+      "I only lit one!",
+      "They all went!"
+    ],
+    "gulp": [
+      "Hen! Drop it!",
+      "No, no, that’s lit!",
+      "She’s eaten it."
+    ],
+    "douse": [
+      "Huh. It did not go boom.",
+      "It’s gone out.",
+      "I needed that one."
+    ],
+    "steal": [
+      "Bad news! It was me who got robbed!",
+      "Hey! That’s for the tavern!",
+      "He’s got my gold!"
+    ],
+    "goblet": [
+      "The next one’s big.",
+      "Everybody stand back!"
+    ],
+    "bell": [
+      "That’s all of them lit!",
+      "Time to go!"
+    ],
+    "boots": [
+      "They’ve started!",
+      "Whoa, whoa, whoa!"
+    ],
+    "hourglass": [
+      "Everything’s stopped.",
+      "Quick, quick, quick."
+    ],
+    "cheese": [
+      "Cheese! Over here!",
+      "Go on, it’s for you."
+    ],
+    "own": [
+      "Ow. That was mine.",
+      "Too close.",
+      "Bad news! I dropped that one."
+    ],
+    "column": [
+      "Mind out!",
+      "Down it comes!"
+    ]
+  },
+  "ropeTopRemarks": [
+    {
+      "speaker": "char.squeak",
+      "line": "Another {left} gold and this one’s finished. One more trip would do it."
+    },
+    {
+      "speaker": "char.squeak",
+      "line": "You dropped {lost} gold when you fell. If you’d come up from the lab, you’d have all of it."
+    },
+    {
+      "speaker": "char.squeak",
+      "line": "We heard that from up here. {chain} of them. Then the shelf came down."
+    },
+    {
+      "speaker": "char.brick",
+      "line": "{floors} floors. I ran out of rope. I had to go and borrow some."
+    },
+    {
+      "speaker": "char.nibbles",
+      "line": "Somebody’s been feeding flasks to the hens. I’d like that to stop, please."
+    },
+    {
+      "speaker": "char.squeak",
+      "line": "That was {walls} walls. I’ve asked, and they aren’t ours, so they’re not on the bill."
+    },
+    {
+      "speaker": "char.squeak",
+      "line": "Nothing this time. That’s all right. Go again when you’re ready."
+    },
+    {
+      "speaker": "char.brick",
+      "line": "That was quick. Are you hurt?"
+    },
+    {
+      "speaker": "char.brick",
+      "line": "You’re back early. Good. There’s soup."
+    },
+    {
+      "speaker": "char.squeak",
+      "line": "The contract’s been paid. I’ve put it on the bill with the rest."
+    },
+    {
+      "speaker": "char.brick",
+      "line": "I’ve got you. You’re a bit burnt."
+    },
+    {
+      "speaker": "char.nibbles",
+      "line": "Sit there. Drink this. Don’t touch the bandage."
+    },
+    {
+      "speaker": "char.squeak",
+      "line": "I counted what was in your pockets. {kept} gold. It’s gone on the bill."
+    },
+    {
+      "speaker": "char.squeak",
+      "line": "{kept} gold. I’ve counted it, and it’s gone to the builders."
+    },
+    {
+      "speaker": "char.brick",
+      "line": "Mind the edge. There. You’re up."
+    },
+    {
+      "speaker": "char.squeak",
+      "line": "You don’t owe anybody anything. I did check."
+    }
+  ],
+  "bottles": {
+    "pull": {
+      "name": "Gathering Powder",
+      "label": "Pulls things in",
+      "text": "Just before it blows, each flask drags everything loose towards it.",
+      "pipSays": "Drop it where you want them to end up, then go the other way."
+    },
+    "echo": {
+      "name": "Double Charge",
+      "label": "Explodes twice",
+      "text": "Your flasks go off twice.",
+      "pipSays": "Wait for the second bang before you go back in."
+    },
+    "frost": {
+      "name": "Frost Salts",
+      "label": "Freezing edge",
+      "text": "The edge of each blast freezes enemies and floor.",
+      "pipSays": "You’ll slide on the ice as well, so take it slowly."
+    },
+    "bounce": {
+      "name": "Rubber Flask",
+      "label": "Rolls and bounces",
+      "text": "Flasks you roll bounce off walls and keep going.",
+      "pipSays": "It comes back if there’s a wall close by. Try it down something long."
+    },
+    "litter": {
+      "name": "Scatter Charge",
+      "label": "Throws four more",
+      "text": "Each flask throws out four small ones.",
+      "pipSays": "Stand further back than you usually do."
+    },
+    "static": {
+      "name": "Bottled Lightning",
+      "label": "Jumps to others",
+      "text": "Blasts jump to two nearby barrels or enemies, even through walls.",
+      "pipSays": "It jumps to barrels too. Look where they are first."
+    },
+    "ticket": {
+      "name": "Swapping Draught",
+      "label": "Swap places",
+      "text": "Out of flasks? Press again to swap places with your oldest one.",
+      "pipSays": "You’ll end up where your oldest flask is. Check what’s next to it."
+    },
+    "pierce": {
+      "name": "Wall Breaker",
+      "label": "Breaks right through",
+      "text": "Blasts carry on through whatever they break.",
+      "pipSays": "You can’t hide behind a crate any more. It’ll come through."
+    },
+    "shove": {
+      "name": "Big Shove",
+      "label": "Shoves things back",
+      "text": "Blasts shove everything near them outwards. That includes you.",
+      "pipSays": "It pushes you as well. Look what’s behind you."
+    },
+    "leaky": {
+      "name": "Leaky Cork",
+      "label": "Leaks lamp oil",
+      "text": "Flasks you roll leave a trail of lamp oil. Oil burns.",
+      "pipSays": "The trail burns when the flask goes off. Don’t be standing in it."
+    },
+    "apron": {
+      "name": "Fireproof Apron",
+      "label": "Safe from your flasks",
+      "text": "Your own flasks throw you instead of hurting you. Barrels still hurt.",
+      "pipSays": "It’s only for your own flasks. Barrels will hurt as much as ever."
+    },
+    "pocket": {
+      "name": "Spare Flask",
+      "label": "One more flask",
+      "text": "Carry one more flask.",
+      "pipSays": "It’s the same powder. You just get another one."
+    }
+  },
+  "bottlePairs": {
+    "echo+litter": "With the other one, that’s ten bangs from one flask. Use it in a big room.",
+    "frost+pull": "It’ll gather them in and then freeze them. You can push them after that.",
+    "bounce+leaky": "It’ll leave oil everywhere it bounces. Watch where it’s been.",
+    "pull+ticket": "Don’t swap with one that’s about to go. It’ll be pulling everything in.",
+    "apron+shove": "You’ll go twice as far now. I’d try it somewhere empty.",
+    "litter+pierce": "The small ones go through walls now too. I hadn’t thought of that.",
+    "pull+static": "It’ll pull in the near ones and jump to the rest."
+  },
+  "items": {
+    "cheese": {
+      "name": "Strong Cheese",
+      "text": "Put it down and creatures will go to it instead of you."
+    },
+    "hourglass": {
+      "name": "Six-Second Hourglass",
+      "text": "Stops every creature and every fuse for six seconds."
+    },
+    "boots": {
+      "name": "Boots of Questionable Escape",
+      "text": "Run much faster for eight seconds."
+    },
+    "goblet": {
+      "name": "Goblet of Poor Decisions",
+      "text": "Makes your next flask’s blast much bigger."
+    },
+    "bell": {
+      "name": "Crier’s Bell",
+      "text": "Lights every barrel near you."
+    }
+  },
+  "contracts": {
+    "crates": "Break {n} crates on this floor.",
+    "chain": "Set off a chain of {n} on this floor.",
+    "unhurt": "Finish this floor without getting hurt.",
+    "enemies": "Deal with {n} creatures on this floor."
+  },
+  "cellarNotices": [
+    "Blue barrels freeze whatever they reach. Keep them away from the stairs.",
+    "Purple barrels pull. Leave nothing loose near them.",
+    "Cracked walls are weak. Do not stack barrels against them.",
+    "Spilled oil to be mopped up the same day. It burns for a long time.",
+    "Do not leave flasks where the hens can reach. They swallow them.",
+    "The wet ones go to any lit fuse and put it out.",
+    "Count the barrels every night. If there is one too many, it has legs. Leave the room.",
+    "Columns fall away from the blast. Do not stand on the far side.",
+    "A blast travels further in a small room.",
+    "Cellar closed until further notice. We could not catch the hens."
+  ],
+  "results": {
+    "own": "Caught in his own blast",
+    "friend": "Caught in a friend’s blast",
+    "powder": "Caught by a powder barrel",
+    "oil": "Walked into burning oil",
+    "fire": "Walked into burning oil",
+    "pull": "Pulled into a purple barrel",
+    "crab": "Run over by a Barrel Crab",
+    "damp": "Soaked by a Damp",
+    "wick": "Burned by a Wick",
+    "column": "Flattened by a column",
+    "lift": "Went home with Brick",
+    "left": "Left the expedition"
+  }
+}

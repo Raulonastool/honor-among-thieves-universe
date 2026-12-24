@@ -11,6 +11,7 @@ Shared source of truth for games in this original universe. Honor Among Thieves 
 - [Spin-off roadmap](games/ROADMAP.md)
 - [Crookhaven Couriers: ideas to borrow](canon/proposals/crookhaven-couriers.md) and [art kit](style/crookhaven/README.md)
 - [Light Fingers: the game](games/LIGHT_FINGERS.md), [ideas to borrow](canon/proposals/light-fingers.md) and [draft art kit](style/light-fingers/README.md)
+- [Barrel of Trouble: the game](games/BARREL_OF_TROUBLE.md), [ideas to borrow](canon/proposals/barrel-of-trouble.md) and [draft art kit](style/barrel-of-trouble/README.md)
 
 The original [audit](UNIVERSE_AUDIT.md), [character registry](CHARACTERS.json), [world registry](WORLD.json), source and reference history are preserved. Proposed development fields are separate from shipped facts. Validate the kit with `node tools/validate-universe.mjs` in a full checkout.
 

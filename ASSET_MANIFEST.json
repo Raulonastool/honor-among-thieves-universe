@@ -2,7 +2,7 @@
   "schema": "hat-universe/assets@1",
   "generated": "2026-12-22",
   "base": "Paths are relative to this file. live_path is relative to the running game.",
-  "count": 442,
+  "count": 572,
   "excluded": "Player records, room data, the developer key and friends' feedback screenshots were left out on purpose.",
   "sound_effects": "All effects are synthesized in source/public/sound.js; no audio files exist for them.",
   "vector_note": "Four legacy treasure SVGs had duplicate attributes removed so they open outside the game.",
@@ -10009,6 +10009,3437 @@
       "used_in_game": false,
       "used_in": [
         "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-barrels-roll-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/barrels-roll-v1-draft.webp",
+      "format": "webp",
+      "bytes": 251232,
+      "sha256": "b8be7052b6928c41d395a79a176d4c738e200200d6b9ca26d34a8f63ab9acc37",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Source painting: barrels-roll",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-blasts-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/blasts-v1-draft.webp",
+      "format": "webp",
+      "bytes": 187902,
+      "sha256": "2676417e39c518d7da4169742476c526da647e7844edc8c4329207bf1adebf94",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: blasts",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-boom-act-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/boom-act-v1-draft.webp",
+      "format": "webp",
+      "bytes": 200956,
+      "sha256": "3401d160e5b9e49fc3ec99413990a8f5fb06772122f687da05f34d95dc7debaf",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: boom-act",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-boom-walk-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/boom-walk-v1-draft.webp",
+      "format": "webp",
+      "bytes": 189470,
+      "sha256": "3b912f0adaeb922bc5df98f1bff7477e1b4ee979254c887a5b12aa8f233bc3f6",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: boom-walk",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-clutter-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/clutter-v1-draft.webp",
+      "format": "webp",
+      "bytes": 249198,
+      "sha256": "c95bb7f8be555725b319fa720ceac04257e977f800d78597ed1e0cab9260e01c",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Source painting: clutter",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-creatures-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/creatures-v1-draft.webp",
+      "format": "webp",
+      "bytes": 155008,
+      "sha256": "14c77edf32da388847da8eb4fff1f954004a75657882f7ce54562d84e1f8156c",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Source painting: creatures",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-floor-cellar-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/floor-cellar-v1-draft.webp",
+      "format": "webp",
+      "bytes": 261402,
+      "sha256": "881bd47e74b33c1283c5a2e60f2cb0f6f5f2c578c3b5887b2d716f1280e4936d",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Source painting: floor-cellar",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-floor-deep-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/floor-deep-v1-draft.webp",
+      "format": "webp",
+      "bytes": 283628,
+      "sha256": "69db58c8f72559cf7a49309fe6f34bc26a6a70916e37200bed2541f6661506bc",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Source painting: floor-deep",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-ice-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/ice-v1-draft.webp",
+      "format": "webp",
+      "bytes": 314148,
+      "sha256": "e1f2abc1366b5fc32a2927731d6e2c65dca01585def5c7878c22e1a5ae69287c",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3.1-flash-lite-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Source painting: ice",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-icon-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/icon-v1-draft.webp",
+      "format": "webp",
+      "bytes": 145122,
+      "sha256": "d530817430cacfc0e9f238ca473f30c7e66211928495d406487442dc4d4f07ca",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: icon",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-interface-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/interface-v1-draft.webp",
+      "format": "webp",
+      "bytes": 133236,
+      "sha256": "8ebc4bcd7dbe52ccec3c18f224690083a8b97fcc6779f58559fa152e23f89a7a",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: interface",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-lab-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/lab-v1-draft.webp",
+      "format": "webp",
+      "bytes": 258564,
+      "sha256": "f97e156b15414dd3b73b8077b283dd67a9482f36786e7c6a948ce6fd530196ec",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Source painting: lab",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-logo-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/logo-v1-draft.webp",
+      "format": "webp",
+      "bytes": 124856,
+      "sha256": "a24b4255cc1c3914c42e98d5f9d73740c4f36f10a4e59a0b44414af4c26a21cc",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: logo",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-props-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/props-v1-draft.webp",
+      "format": "webp",
+      "bytes": 238518,
+      "sha256": "bb25b10e80e12d84b1192968c4b4f1ec3711c6c5f5dcd49becf15094e4715f2b",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Source painting: props",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-spoon-0-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/spoon-0-v1-draft.webp",
+      "format": "webp",
+      "bytes": 228088,
+      "sha256": "980b338a8811d2bd31ed96dfaebaf889c0591910d648db17c22b73bd88393b29",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Source painting: spoon-0",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-spoon-1-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/spoon-1-v1-draft.webp",
+      "format": "webp",
+      "bytes": 221492,
+      "sha256": "d19f65f40ee34f89dc05cdef0da0f48c6ec68e73980eb8c3733060997aea6bdc",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Source painting: spoon-1",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-spoon-2-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/spoon-2-v1-draft.webp",
+      "format": "webp",
+      "bytes": 224102,
+      "sha256": "48720e28ec49d87be2f31b4ebbe6f3be757879450b59596d8467fd9b6c24df7b",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Source painting: spoon-2",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-spoon-3-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/spoon-3-v1-draft.webp",
+      "format": "webp",
+      "bytes": 217628,
+      "sha256": "ca933ab0ddbae5fabc2083889f3e280898f6ce9c3cb4ea8f096967a3adc2b600",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Source painting: spoon-3",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-spoon-4-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/spoon-4-v1-draft.webp",
+      "format": "webp",
+      "bytes": 228620,
+      "sha256": "e14ccb1e412b76c96a65466d9ec6c722a81ef13f02e466705997e923dec6f87c",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [
+        "char.finch",
+        "char.brick",
+        "char.mags",
+        "char.pip",
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Source painting: spoon-4",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-spoon-mended-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/spoon-mended-v1-draft.webp",
+      "format": "webp",
+      "bytes": 223540,
+      "sha256": "49a4ca6058681f3fef05834a0edde453d125e0ea8c8434581a7c3b9e7717f4b5",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Source painting: spoon-mended",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-title-tall-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/title-tall-v1-draft.webp",
+      "format": "webp",
+      "bytes": 149238,
+      "sha256": "f776b4d117b6a8f63f7af230cb954190f1e89c9dcc1fc4aec7197d63d8a26240",
+      "project_paths": [],
+      "dimensions": [
+        768,
+        1024
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [
+        "char.boom",
+        "char.pip"
+      ],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Source painting: title-tall",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-title-wide-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/title-wide-v1-draft.webp",
+      "format": "webp",
+      "bytes": 196288,
+      "sha256": "f65ed19c88fca248c830968de48ef5284a3d44f890adcd1341899f10ad780dfa",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [
+        "char.boom",
+        "char.pip"
+      ],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Source painting: title-wide",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-vials-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/vials-v1-draft.webp",
+      "format": "webp",
+      "bytes": 162816,
+      "sha256": "ffe148298b2d24ce5b3f56f32eeb8db467f4579249438d78e51c70e3ac87c76d",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Source painting: vials",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-master-walls-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/walls-v1-draft.webp",
+      "format": "webp",
+      "bytes": 359888,
+      "sha256": "be67b2f895a298e1a5e42520c33147a0837edeb8359a2618b55ac49a73b2bdf0",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Google gemini-3-pro-image through Bash.tv, for Barrel of Trouble. Saved as WebP from the original PNG. See style/barrel-of-trouble/generation.json.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Source painting: walls",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-boom-front-1",
+      "path": "assets/web/barrel-of-trouble/boom/front-1.webp",
+      "format": "webp",
+      "bytes": 28086,
+      "sha256": "eb782462ff1e4fede15ddd65a658e7be2650f20f40fdee2225ea3dcae7a7d662",
+      "project_paths": [],
+      "dimensions": [
+        340,
+        330
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Boom: front-1",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-boom-front-2",
+      "path": "assets/web/barrel-of-trouble/boom/front-2.webp",
+      "format": "webp",
+      "bytes": 27414,
+      "sha256": "9822122303822a610c8f73c5ea9b62c5451e6456a2438782bda944ac590b2310",
+      "project_paths": [],
+      "dimensions": [
+        340,
+        330
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Boom: front-2",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-boom-front-3",
+      "path": "assets/web/barrel-of-trouble/boom/front-3.webp",
+      "format": "webp",
+      "bytes": 24964,
+      "sha256": "cbfca77dd0335bfca82f240a245fa308668356d786a90ca159842d9de7d50c4b",
+      "project_paths": [],
+      "dimensions": [
+        340,
+        330
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Boom: front-3",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-boom-side-1",
+      "path": "assets/web/barrel-of-trouble/boom/side-1.webp",
+      "format": "webp",
+      "bytes": 20206,
+      "sha256": "d0a13261233a643a2acf5c0e02e028a8f878223efd79405d2212f3bd0bddf792",
+      "project_paths": [],
+      "dimensions": [
+        340,
+        330
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Boom: side-1",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-boom-side-2",
+      "path": "assets/web/barrel-of-trouble/boom/side-2.webp",
+      "format": "webp",
+      "bytes": 23424,
+      "sha256": "68e246a33339d2713ffd944653113d17710871cba614fa1568cd89c4f43c8faa",
+      "project_paths": [],
+      "dimensions": [
+        340,
+        330
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Boom: side-2",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-boom-side-3",
+      "path": "assets/web/barrel-of-trouble/boom/side-3.webp",
+      "format": "webp",
+      "bytes": 21500,
+      "sha256": "3a1e994659d80c572ff348b1f77ca448c1d4e60854a91628e0224a9c4fe68a81",
+      "project_paths": [],
+      "dimensions": [
+        340,
+        330
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Boom: side-3",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-boom-back-1",
+      "path": "assets/web/barrel-of-trouble/boom/back-1.webp",
+      "format": "webp",
+      "bytes": 25026,
+      "sha256": "ab9a620058f598061c3a73bee23e731afcaf1dec0d3de59abbe802304f35248c",
+      "project_paths": [],
+      "dimensions": [
+        340,
+        330
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Boom: back-1",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-boom-back-2",
+      "path": "assets/web/barrel-of-trouble/boom/back-2.webp",
+      "format": "webp",
+      "bytes": 25506,
+      "sha256": "7162a92300ba9bd7c5502e09c69c5d2452c2d6341410917720f516fe8f9f67d6",
+      "project_paths": [],
+      "dimensions": [
+        340,
+        330
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Boom: back-2",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-boom-back-3",
+      "path": "assets/web/barrel-of-trouble/boom/back-3.webp",
+      "format": "webp",
+      "bytes": 24582,
+      "sha256": "875fcf5af31750ac512a89076b51941070f396242d163846801d82d8c7d9d102",
+      "project_paths": [],
+      "dimensions": [
+        340,
+        330
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Boom: back-3",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-boom-blink",
+      "path": "assets/web/barrel-of-trouble/boom/blink.webp",
+      "format": "webp",
+      "bytes": 26604,
+      "sha256": "70e3624578543509ed15f2d9405ae798801a36c05d8497a0589fa389859d9e90",
+      "project_paths": [],
+      "dimensions": [
+        380,
+        330
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Boom: blink",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-boom-goggles",
+      "path": "assets/web/barrel-of-trouble/boom/goggles.webp",
+      "format": "webp",
+      "bytes": 28626,
+      "sha256": "181e9b2b9562e2908b75c8ed35d7271f8e9b0be45bdeca4d74e9359f65757fae",
+      "project_paths": [],
+      "dimensions": [
+        380,
+        330
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Boom: goggles",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-boom-place",
+      "path": "assets/web/barrel-of-trouble/boom/place.webp",
+      "format": "webp",
+      "bytes": 26732,
+      "sha256": "afe7bf451196f03deda6ef2ff80a822b13fa3943b7638b84aba1205ffef92575",
+      "project_paths": [],
+      "dimensions": [
+        380,
+        330
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Boom: place",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-boom-push",
+      "path": "assets/web/barrel-of-trouble/boom/push.webp",
+      "format": "webp",
+      "bytes": 24668,
+      "sha256": "192a1d81811567e3f0db7faf7742637a137ea30ef9c3f54b501f25c96db67dc8",
+      "project_paths": [],
+      "dimensions": [
+        380,
+        330
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Boom: push",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-boom-side-goggles",
+      "path": "assets/web/barrel-of-trouble/boom/side-goggles.webp",
+      "format": "webp",
+      "bytes": 20228,
+      "sha256": "d68436d88605db03176e2bfa45abc5963c2c886b99eeea71a773a01df1bfb102",
+      "project_paths": [],
+      "dimensions": [
+        380,
+        330
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Boom: side-goggles",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-boom-hurt",
+      "path": "assets/web/barrel-of-trouble/boom/hurt.webp",
+      "format": "webp",
+      "bytes": 30226,
+      "sha256": "a7352ce5f062450ba762c5ada438b0931bb3fc2bba39f3fb596da891b5162d1a",
+      "project_paths": [],
+      "dimensions": [
+        380,
+        330
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Boom: hurt",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-boom-down",
+      "path": "assets/web/barrel-of-trouble/boom/down.webp",
+      "format": "webp",
+      "bytes": 21938,
+      "sha256": "6a1b86d906f99c295c47dd2cd7962b43cb742b8c41f396bb9ce76ec0b53293d9",
+      "project_paths": [],
+      "dimensions": [
+        380,
+        330
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Boom: down",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-boom-cheer",
+      "path": "assets/web/barrel-of-trouble/boom/cheer.webp",
+      "format": "webp",
+      "bytes": 32052,
+      "sha256": "04424a70f8821f01ec9b5ce1729cdf07c689f3924803c4ff256680c39af19665",
+      "project_paths": [],
+      "dimensions": [
+        380,
+        330
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Boom: cheer",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-boom-drink",
+      "path": "assets/web/barrel-of-trouble/boom/drink.webp",
+      "format": "webp",
+      "bytes": 29904,
+      "sha256": "93ae20c33d1addc523c41ac92261fefcd0ef7765be72848fbecf54daa4d43b93",
+      "project_paths": [],
+      "dimensions": [
+        380,
+        330
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Boom: drink",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-creatures-damp-1",
+      "path": "assets/web/barrel-of-trouble/creatures/damp-1.webp",
+      "format": "webp",
+      "bytes": 21302,
+      "sha256": "af433a2ea91f79391bb6ecbc1c7446e80f41963a09c6df095b951a31be0b83e9",
+      "project_paths": [],
+      "dimensions": [
+        298,
+        225
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Creatures: damp-1",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-creatures-damp-2",
+      "path": "assets/web/barrel-of-trouble/creatures/damp-2.webp",
+      "format": "webp",
+      "bytes": 18388,
+      "sha256": "bb1ab4bb5964a60eb3777e3ac586ffe56c6bbaed78e7830820b8b191c450c02a",
+      "project_paths": [],
+      "dimensions": [
+        258,
+        270
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Creatures: damp-2",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-creatures-damp-3",
+      "path": "assets/web/barrel-of-trouble/creatures/damp-3.webp",
+      "format": "webp",
+      "bytes": 14226,
+      "sha256": "610c915f55cab8ef379b1db3ec507751bb82618cc399d5949ca0a8442e81510a",
+      "project_paths": [],
+      "dimensions": [
+        312,
+        134
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Creatures: damp-3",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-creatures-wick-1",
+      "path": "assets/web/barrel-of-trouble/creatures/wick-1.webp",
+      "format": "webp",
+      "bytes": 15734,
+      "sha256": "901674f00634536d3ae9293cdc4805488aa7b52cdfaa963ae01a3618dc5fd960",
+      "project_paths": [],
+      "dimensions": [
+        113,
+        270
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Creatures: wick-1",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-creatures-wick-2",
+      "path": "assets/web/barrel-of-trouble/creatures/wick-2.webp",
+      "format": "webp",
+      "bytes": 16920,
+      "sha256": "28a4265f66480304008b1cc4b97c75b766203526e12075224578b1e99059782f",
+      "project_paths": [],
+      "dimensions": [
+        142,
+        270
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Creatures: wick-2",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-creatures-wick-3",
+      "path": "assets/web/barrel-of-trouble/creatures/wick-3.webp",
+      "format": "webp",
+      "bytes": 20078,
+      "sha256": "7d17f21cc6df3a13efe360710d4d0ccd429655f80be76f5bc7ce191647917ac3",
+      "project_paths": [],
+      "dimensions": [
+        184,
+        270
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Creatures: wick-3",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-creatures-barrel-crab-1",
+      "path": "assets/web/barrel-of-trouble/creatures/barrel-crab-1.webp",
+      "format": "webp",
+      "bytes": 20116,
+      "sha256": "044c07ad880b466c97f284dd455fde381902e9c957926bb8fca2137ed237713b",
+      "project_paths": [],
+      "dimensions": [
+        301,
+        270
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Creatures: barrel-crab-1",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-creatures-barrel-crab-2",
+      "path": "assets/web/barrel-of-trouble/creatures/barrel-crab-2.webp",
+      "format": "webp",
+      "bytes": 28786,
+      "sha256": "b24e34012e8e52bfcee59c1dfb12796fd171bd7e19f9223dc87ed57f2c3b5aaa",
+      "project_paths": [],
+      "dimensions": [
+        291,
+        252
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Creatures: barrel-crab-2",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-creatures-barrel-crab-3",
+      "path": "assets/web/barrel-of-trouble/creatures/barrel-crab-3.webp",
+      "format": "webp",
+      "bytes": 30786,
+      "sha256": "ec2399d32e7dcd0c933f738314cb7021c2bae87bb388cddc70d6d27e9761df0c",
+      "project_paths": [],
+      "dimensions": [
+        291,
+        248
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Creatures: barrel-crab-3",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-bottles-gathering-powder",
+      "path": "assets/web/barrel-of-trouble/bottles/gathering-powder.webp",
+      "format": "webp",
+      "bytes": 22906,
+      "sha256": "a9d4a77216d75043197b0cd052f22428b479418bb45fc050d5932ac10b5b9f7d",
+      "project_paths": [],
+      "dimensions": [
+        218,
+        230
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Bottles: gathering-powder",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-bottles-double-charge",
+      "path": "assets/web/barrel-of-trouble/bottles/double-charge.webp",
+      "format": "webp",
+      "bytes": 20170,
+      "sha256": "0c779c19cd8c48308d98b9a0d8fc27f6e4d357bbcb9e92329ac9e732a4bcbd0c",
+      "project_paths": [],
+      "dimensions": [
+        213,
+        230
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Bottles: double-charge",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-bottles-frost-salts",
+      "path": "assets/web/barrel-of-trouble/bottles/frost-salts.webp",
+      "format": "webp",
+      "bytes": 11564,
+      "sha256": "366ec5998cc8aa7686b313907dbc87782f3b2eaef39efb0ab5749aaee8b1aa64",
+      "project_paths": [],
+      "dimensions": [
+        109,
+        230
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Bottles: frost-salts",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-bottles-rubber-flask",
+      "path": "assets/web/barrel-of-trouble/bottles/rubber-flask.webp",
+      "format": "webp",
+      "bytes": 14250,
+      "sha256": "dd1220644ca61cb2a94946ad7bf98a2909701712e41f3a6d5b093b687ac2b585",
+      "project_paths": [],
+      "dimensions": [
+        151,
+        230
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Bottles: rubber-flask",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-bottles-scatter-charge",
+      "path": "assets/web/barrel-of-trouble/bottles/scatter-charge.webp",
+      "format": "webp",
+      "bytes": 12960,
+      "sha256": "4086035672d0e5cd900621b9e32d22a8b78b1314b6fdf046694763d665d16661",
+      "project_paths": [],
+      "dimensions": [
+        124,
+        230
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Bottles: scatter-charge",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-bottles-bottled-lightning",
+      "path": "assets/web/barrel-of-trouble/bottles/bottled-lightning.webp",
+      "format": "webp",
+      "bytes": 11266,
+      "sha256": "5d00e4d0675f11927b29f6c5e79f3056cd317d7ff405a146df9796024cba4947",
+      "project_paths": [],
+      "dimensions": [
+        132,
+        230
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Bottles: bottled-lightning",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-bottles-swapping-draught",
+      "path": "assets/web/barrel-of-trouble/bottles/swapping-draught.webp",
+      "format": "webp",
+      "bytes": 16248,
+      "sha256": "4c20b91d4d42564d8232d85bca320c52c4e1a7c21551bcf60ebaae7d3fa91924",
+      "project_paths": [],
+      "dimensions": [
+        137,
+        230
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Bottles: swapping-draught",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-bottles-wall-breaker",
+      "path": "assets/web/barrel-of-trouble/bottles/wall-breaker.webp",
+      "format": "webp",
+      "bytes": 8100,
+      "sha256": "5ea00c492434b3eb36fc681425a35cc3d312aa458a84e19fedd2b96886b2ee1d",
+      "project_paths": [],
+      "dimensions": [
+        52,
+        230
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Bottles: wall-breaker",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-bottles-big-shove",
+      "path": "assets/web/barrel-of-trouble/bottles/big-shove.webp",
+      "format": "webp",
+      "bytes": 15252,
+      "sha256": "9df1bfd579e3a9fa461dfa32369e4df4fe8fdce7b6599dcd91943cbeb2e528dc",
+      "project_paths": [],
+      "dimensions": [
+        205,
+        230
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Bottles: big-shove",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-bottles-leaky-cork",
+      "path": "assets/web/barrel-of-trouble/bottles/leaky-cork.webp",
+      "format": "webp",
+      "bytes": 15296,
+      "sha256": "00da46475abc4ae914a1f5be5906fc8f54680c67d6ac662aaa5b925c7a29a04d",
+      "project_paths": [],
+      "dimensions": [
+        164,
+        230
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Bottles: leaky-cork",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-bottles-fireproof-apron",
+      "path": "assets/web/barrel-of-trouble/bottles/fireproof-apron.webp",
+      "format": "webp",
+      "bytes": 12200,
+      "sha256": "76239b8f111a7e2f968ab1bcc3b579cb7974d70ce281ea4f685d2651c0f2e0cc",
+      "project_paths": [],
+      "dimensions": [
+        113,
+        230
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Bottles: fireproof-apron",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-bottles-spare-flask",
+      "path": "assets/web/barrel-of-trouble/bottles/spare-flask.webp",
+      "format": "webp",
+      "bytes": 12274,
+      "sha256": "048453338971ca41d6721567d00865a358ccc32b58f4282f55f6ee2064c0ff5f",
+      "project_paths": [],
+      "dimensions": [
+        149,
+        230
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Bottles: spare-flask",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-barrels-powder",
+      "path": "assets/web/barrel-of-trouble/barrels/powder.webp",
+      "format": "webp",
+      "bytes": 20206,
+      "sha256": "a289effc69450b5a0363a75d94f030d84301e7dcc0a38ddcb48bec9b606494a2",
+      "project_paths": [],
+      "dimensions": [
+        189,
+        250
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Barrels: powder",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-barrels-frost",
+      "path": "assets/web/barrel-of-trouble/barrels/frost.webp",
+      "format": "webp",
+      "bytes": 22558,
+      "sha256": "01dbf82643432957200ccce088eef56653338e3935eb4a7eb83223bc81ec0a6d",
+      "project_paths": [],
+      "dimensions": [
+        175,
+        250
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Barrels: frost",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-barrels-oil",
+      "path": "assets/web/barrel-of-trouble/barrels/oil.webp",
+      "format": "webp",
+      "bytes": 20072,
+      "sha256": "845b8761acf342625314d6baeca0e6d491f78a84fec28535bbfa2c6905353a25",
+      "project_paths": [],
+      "dimensions": [
+        178,
+        250
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Barrels: oil",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-barrels-pull",
+      "path": "assets/web/barrel-of-trouble/barrels/pull.webp",
+      "format": "webp",
+      "bytes": 21270,
+      "sha256": "af812254032449bbb7e48a8334d7c0009f64e806d71a34d1dc8a05b0cc7b8aa1",
+      "project_paths": [],
+      "dimensions": [
+        189,
+        250
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Barrels: pull",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-barrels-powder-roll-1",
+      "path": "assets/web/barrel-of-trouble/barrels/powder-roll-1.webp",
+      "format": "webp",
+      "bytes": 17378,
+      "sha256": "b7108f066457131abb3b7c11831991bc8a1a55f4bcf3816655d3b0d3d962ad78",
+      "project_paths": [],
+      "dimensions": [
+        266,
+        190
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Barrels: powder-roll-1",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-barrels-powder-roll-2",
+      "path": "assets/web/barrel-of-trouble/barrels/powder-roll-2.webp",
+      "format": "webp",
+      "bytes": 15820,
+      "sha256": "0655e0c4e99bfe1e05bdcbf339cca7c36e27d9c35760dac16a9137570647b6bb",
+      "project_paths": [],
+      "dimensions": [
+        264,
+        190
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Barrels: powder-roll-2",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-barrels-powder-roll-3",
+      "path": "assets/web/barrel-of-trouble/barrels/powder-roll-3.webp",
+      "format": "webp",
+      "bytes": 15132,
+      "sha256": "6710be5379a51e297b861332db610bef0fcc577ef810ab46c8d38af0e99049e3",
+      "project_paths": [],
+      "dimensions": [
+        267,
+        190
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Barrels: powder-roll-3",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-barrels-frost-roll-1",
+      "path": "assets/web/barrel-of-trouble/barrels/frost-roll-1.webp",
+      "format": "webp",
+      "bytes": 23248,
+      "sha256": "454481b67e74d63f0f75187aec7861c49d01d709a087b1be7f0af6c7cadf5810",
+      "project_paths": [],
+      "dimensions": [
+        255,
+        190
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Barrels: frost-roll-1",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-barrels-frost-roll-2",
+      "path": "assets/web/barrel-of-trouble/barrels/frost-roll-2.webp",
+      "format": "webp",
+      "bytes": 20750,
+      "sha256": "ca5e710f4a8e8c6ddfbc668c396849fa3e6e515f8725217139bd8c29e523011c",
+      "project_paths": [],
+      "dimensions": [
+        256,
+        190
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Barrels: frost-roll-2",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-barrels-frost-roll-3",
+      "path": "assets/web/barrel-of-trouble/barrels/frost-roll-3.webp",
+      "format": "webp",
+      "bytes": 19326,
+      "sha256": "3d3b60a2b9738a5fc3435a67a881d10e258baf9c47d25e0b62ee53f365779ed0",
+      "project_paths": [],
+      "dimensions": [
+        263,
+        190
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Barrels: frost-roll-3",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-barrels-oil-roll-1",
+      "path": "assets/web/barrel-of-trouble/barrels/oil-roll-1.webp",
+      "format": "webp",
+      "bytes": 16940,
+      "sha256": "0569b53aeefcfa1570ec2ccd5c0a13526be20d0b23d8ef5d4bd29cf96539b309",
+      "project_paths": [],
+      "dimensions": [
+        256,
+        190
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Barrels: oil-roll-1",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-barrels-oil-roll-2",
+      "path": "assets/web/barrel-of-trouble/barrels/oil-roll-2.webp",
+      "format": "webp",
+      "bytes": 16074,
+      "sha256": "04017a28d17dbd3b7e9f47140f77c349192f81cbd9511db991fa60822486159a",
+      "project_paths": [],
+      "dimensions": [
+        257,
+        190
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Barrels: oil-roll-2",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-barrels-oil-roll-3",
+      "path": "assets/web/barrel-of-trouble/barrels/oil-roll-3.webp",
+      "format": "webp",
+      "bytes": 15286,
+      "sha256": "9e7add5f6efcb58b89dde5de9cf2cae3beeeef4c3a1f241852ffaa101248ac99",
+      "project_paths": [],
+      "dimensions": [
+        261,
+        190
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Barrels: oil-roll-3",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-barrels-pull-roll-1",
+      "path": "assets/web/barrel-of-trouble/barrels/pull-roll-1.webp",
+      "format": "webp",
+      "bytes": 17744,
+      "sha256": "ce0a2a7eb510dbd89f369767757c07fd5388a93361759989acd24d185f4b271e",
+      "project_paths": [],
+      "dimensions": [
+        255,
+        190
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Barrels: pull-roll-1",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-barrels-pull-roll-2",
+      "path": "assets/web/barrel-of-trouble/barrels/pull-roll-2.webp",
+      "format": "webp",
+      "bytes": 16180,
+      "sha256": "179e028d7124bde1a0ad2aef8d2b8fa7f3494de4a0f47ce25c55387538855923",
+      "project_paths": [],
+      "dimensions": [
+        258,
+        190
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Barrels: pull-roll-2",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-barrels-pull-roll-3",
+      "path": "assets/web/barrel-of-trouble/barrels/pull-roll-3.webp",
+      "format": "webp",
+      "bytes": 15204,
+      "sha256": "92cb98e261adb32ab222c116bb5493f2e71f950abec71184497189a39caeb9d5",
+      "project_paths": [],
+      "dimensions": [
+        257,
+        190
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Barrels: pull-roll-3",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-wall-rack",
+      "path": "assets/web/barrel-of-trouble/cellar/wall-rack.webp",
+      "format": "webp",
+      "bytes": 30934,
+      "sha256": "7466570f507a7f3030e2fa5752f6505bc0b3b5652f12d08b7baef2e955575fd3",
+      "project_paths": [],
+      "dimensions": [
+        293,
+        239
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: wall-rack",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-wall-banner",
+      "path": "assets/web/barrel-of-trouble/cellar/wall-banner.webp",
+      "format": "webp",
+      "bytes": 16192,
+      "sha256": "5fd490c9aa0a4398da7aaffd75dfd4a4cb6375d4774af558a896949f62282ace",
+      "project_paths": [],
+      "dimensions": [
+        160,
+        250
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: wall-banner",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-wall-fox",
+      "path": "assets/web/barrel-of-trouble/cellar/wall-fox.webp",
+      "format": "webp",
+      "bytes": 21722,
+      "sha256": "60ea08a9d975693dd3ca3f8f865dde0ed2dd35b3a8768545fc5048559535794c",
+      "project_paths": [],
+      "dimensions": [
+        205,
+        244
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: wall-fox",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-wall-web",
+      "path": "assets/web/barrel-of-trouble/cellar/wall-web.webp",
+      "format": "webp",
+      "bytes": 38852,
+      "sha256": "0f22bc04d445b2f31e50348aaae688a64978143e926d08f0444a81e43b42bd3b",
+      "project_paths": [],
+      "dimensions": [
+        233,
+        250
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: wall-web",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-wall-window",
+      "path": "assets/web/barrel-of-trouble/cellar/wall-window.webp",
+      "format": "webp",
+      "bytes": 14036,
+      "sha256": "579d53584e5d7d343a75b9b77e5cc429f18b8bd02f211ff2bf89acb971801ca4",
+      "project_paths": [],
+      "dimensions": [
+        164,
+        213
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: wall-window",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-wall-shelf",
+      "path": "assets/web/barrel-of-trouble/cellar/wall-shelf.webp",
+      "format": "webp",
+      "bytes": 17084,
+      "sha256": "21c0b491f1180f70cd0e28b931408f0ee166eb582e4eb05024b06be48b3f0f5b",
+      "project_paths": [],
+      "dimensions": [
+        268,
+        143
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: wall-shelf",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-wall-lantern",
+      "path": "assets/web/barrel-of-trouble/cellar/wall-lantern.webp",
+      "format": "webp",
+      "bytes": 18500,
+      "sha256": "6fb84b3a51e384b4450f0f9942cd5c9dfbcd393d821ec45f969a1a5de06e9574",
+      "project_paths": [],
+      "dimensions": [
+        159,
+        237
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: wall-lantern",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-ground-candles",
+      "path": "assets/web/barrel-of-trouble/cellar/ground-candles.webp",
+      "format": "webp",
+      "bytes": 17980,
+      "sha256": "6e147e2e64193a94da0cd0748583100e8c07a6b4f9b280d27d6f667d5169fdb2",
+      "project_paths": [],
+      "dimensions": [
+        203,
+        191
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: ground-candles",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-ground-straw",
+      "path": "assets/web/barrel-of-trouble/cellar/ground-straw.webp",
+      "format": "webp",
+      "bytes": 18950,
+      "sha256": "85314b993d5632d94af5c90a0d1d964e06ed8d98a68b51132ddc72dea40c87dd",
+      "project_paths": [],
+      "dimensions": [
+        253,
+        124
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: ground-straw",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-ground-bottle",
+      "path": "assets/web/barrel-of-trouble/cellar/ground-bottle.webp",
+      "format": "webp",
+      "bytes": 10410,
+      "sha256": "883152b354d87c0985c884f150a78c12b7a91ffce245bda56ca2dda83032964f",
+      "project_paths": [],
+      "dimensions": [
+        212,
+        122
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: ground-bottle",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-ground-bricks",
+      "path": "assets/web/barrel-of-trouble/cellar/ground-bricks.webp",
+      "format": "webp",
+      "bytes": 15934,
+      "sha256": "7bafa553a9167e33c73b5e8898b057fa77900781311a450e441b87b04b57d447",
+      "project_paths": [],
+      "dimensions": [
+        239,
+        149
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: ground-bricks",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-ground-mush",
+      "path": "assets/web/barrel-of-trouble/cellar/ground-mush.webp",
+      "format": "webp",
+      "bytes": 23316,
+      "sha256": "0371a59314b8169f97a0c4fced75571b4dc521cd86ef5b0f692be31b2ba2f9b1",
+      "project_paths": [],
+      "dimensions": [
+        247,
+        237
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: ground-mush",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-ground-bones",
+      "path": "assets/web/barrel-of-trouble/cellar/ground-bones.webp",
+      "format": "webp",
+      "bytes": 16194,
+      "sha256": "09e7e0f67143b3a5741c32d9ea566e41e502a761e9954f7512b04256393f2211",
+      "project_paths": [],
+      "dimensions": [
+        214,
+        116
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: ground-bones",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-ground-grate",
+      "path": "assets/web/barrel-of-trouble/cellar/ground-grate.webp",
+      "format": "webp",
+      "bytes": 14280,
+      "sha256": "6fd229a3f7f41065504a7619c462c0271fe2f4b98035cc858ae51447d2cbbb12",
+      "project_paths": [],
+      "dimensions": [
+        216,
+        139
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: ground-grate",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-door",
+      "path": "assets/web/barrel-of-trouble/cellar/door.webp",
+      "format": "webp",
+      "bytes": 22164,
+      "sha256": "d4610719ff5207216dfd8c5edad0ae0d8425679dcb58e2541921a531fdafced4",
+      "project_paths": [],
+      "dimensions": [
+        212,
+        250
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: door",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-stair",
+      "path": "assets/web/barrel-of-trouble/cellar/stair.webp",
+      "format": "webp",
+      "bytes": 17100,
+      "sha256": "94b5ca6859cfb54d3e406c1479be59e2df7129a02da2252868301cc4d24bb6ee",
+      "project_paths": [],
+      "dimensions": [
+        260,
+        174
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: stair",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-chest",
+      "path": "assets/web/barrel-of-trouble/cellar/chest.webp",
+      "format": "webp",
+      "bytes": 24754,
+      "sha256": "9240ee466b1744646aacbad01528633c4af271d5f82ef1f1ba2159db091f6e42",
+      "project_paths": [],
+      "dimensions": [
+        263,
+        248
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: chest",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-chest-open",
+      "path": "assets/web/barrel-of-trouble/cellar/chest-open.webp",
+      "format": "webp",
+      "bytes": 28582,
+      "sha256": "59a8c31265e165fbba8e33e14c9fdcf615e987bb4890992dada59c9066fcd8dc",
+      "project_paths": [],
+      "dimensions": [
+        248,
+        250
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: chest-open",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-sign",
+      "path": "assets/web/barrel-of-trouble/cellar/sign.webp",
+      "format": "webp",
+      "bytes": 13066,
+      "sha256": "4801c9e9d4fed7453de9b33641f8818993ce50366ceb6fc8ae67984609c37584",
+      "project_paths": [],
+      "dimensions": [
+        195,
+        250
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: sign",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-bracket",
+      "path": "assets/web/barrel-of-trouble/cellar/bracket.webp",
+      "format": "webp",
+      "bytes": 16222,
+      "sha256": "32cd3f6ed6ea0318352105a920c9316ae6b78e9c71baa9fb12b74d4fb980d65a",
+      "project_paths": [],
+      "dimensions": [
+        142,
+        250
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: bracket",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-stool",
+      "path": "assets/web/barrel-of-trouble/cellar/stool.webp",
+      "format": "webp",
+      "bytes": 21328,
+      "sha256": "d19d72df6f9eeb3149d75e3e484c93a53ab9e3912da105949cb8289f674ac47f",
+      "project_paths": [],
+      "dimensions": [
+        194,
+        250
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: stool",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-iceblock",
+      "path": "assets/web/barrel-of-trouble/cellar/iceblock.webp",
+      "format": "webp",
+      "bytes": 19494,
+      "sha256": "c385728a059e6de0a750882b9a82b31ca23f9dfa44d565c83eee50221982bf26",
+      "project_paths": [],
+      "dimensions": [
+        222,
+        250
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: iceblock",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-flask",
+      "path": "assets/web/barrel-of-trouble/cellar/flask.webp",
+      "format": "webp",
+      "bytes": 14258,
+      "sha256": "cf730de4776733b5e1d00e97c2a8a0c226edc601e609715702a3a35db44b3071",
+      "project_paths": [],
+      "dimensions": [
+        163,
+        237
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: flask",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-flask-mini",
+      "path": "assets/web/barrel-of-trouble/cellar/flask-mini.webp",
+      "format": "webp",
+      "bytes": 10632,
+      "sha256": "ceedbf6c82438664ada4544ef159695de21c5ab060b2fde1d271cb15732460c7",
+      "project_paths": [],
+      "dimensions": [
+        131,
+        185
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: flask-mini",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-floor",
+      "path": "assets/web/barrel-of-trouble/cellar/floor.webp",
+      "format": "webp",
+      "bytes": 77168,
+      "sha256": "b039d2ad269b7551b60319d84d630939dd426a4a5ca894e7db40a656f9f1f25d",
+      "project_paths": [],
+      "dimensions": [
+        768,
+        768
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: floor",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-floor-deep",
+      "path": "assets/web/barrel-of-trouble/cellar/floor-deep.webp",
+      "format": "webp",
+      "bytes": 92878,
+      "sha256": "3e5954d26a8ab5cfe0559d03e0c9158bd4b072eecc2c329a518e21f26c5e1542",
+      "project_paths": [],
+      "dimensions": [
+        768,
+        768
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: floor-deep",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-floor-ice",
+      "path": "assets/web/barrel-of-trouble/cellar/floor-ice.webp",
+      "format": "webp",
+      "bytes": 82238,
+      "sha256": "25d2b8f1a996aeb57ff43c389534db86a20283143cf797da1352990f3634abbf",
+      "project_paths": [],
+      "dimensions": [
+        768,
+        768
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: floor-ice",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-wall-front",
+      "path": "assets/web/barrel-of-trouble/cellar/wall-front.webp",
+      "format": "webp",
+      "bytes": 44394,
+      "sha256": "a65efee74d03a688e27010e71c736eb2ced117180c8dba737426445a99b9b92b",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        252
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: wall-front",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-wall-cracked",
+      "path": "assets/web/barrel-of-trouble/cellar/wall-cracked.webp",
+      "format": "webp",
+      "bytes": 71494,
+      "sha256": "3dea0e33d627c0b9dc76cf5cd3083055c3f3de63a0529f9329bd297456903225",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        252
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: wall-cracked",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-wall-top",
+      "path": "assets/web/barrel-of-trouble/cellar/wall-top.webp",
+      "format": "webp",
+      "bytes": 38912,
+      "sha256": "1741023cf6da001b9d9888a72e279531b387b8cbd77211cc66eb15b10c7c2083",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        252
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: wall-top",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-cellar-wall-mossy",
+      "path": "assets/web/barrel-of-trouble/cellar/wall-mossy.webp",
+      "format": "webp",
+      "bytes": 74994,
+      "sha256": "d95941ad2ab9122d5e491d71478c42b146a0e092ac390ebbee20e3791d89ee13",
+      "project_paths": [],
+      "dimensions": [
+        1024,
+        252
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Cellar: wall-mossy",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-lab-rug",
+      "path": "assets/web/barrel-of-trouble/lab/rug.webp",
+      "format": "webp",
+      "bytes": 94994,
+      "sha256": "e2df0681aee3fdf7581b47539923e9d4f3e58336862f5d54bde4a8c6b3ad6619",
+      "project_paths": [],
+      "dimensions": [
+        796,
+        480
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Lab: rug",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-lab-bench",
+      "path": "assets/web/barrel-of-trouble/lab/bench.webp",
+      "format": "webp",
+      "bytes": 35342,
+      "sha256": "914814f6229844c35d9bc1e0b21dab205d9a861ed3c64d651dc9b4eafd3cfac1",
+      "project_paths": [],
+      "dimensions": [
+        314,
+        295
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Lab: bench",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-lab-shelf",
+      "path": "assets/web/barrel-of-trouble/lab/shelf.webp",
+      "format": "webp",
+      "bytes": 22244,
+      "sha256": "880a89f84460152914f9ab667abe4a1d199bfedc6b51e135a8afdb26b07da4c8",
+      "project_paths": [],
+      "dimensions": [
+        175,
+        305
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Lab: shelf",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-lab-lift",
+      "path": "assets/web/barrel-of-trouble/lab/lift.webp",
+      "format": "webp",
+      "bytes": 25116,
+      "sha256": "1133bc6f9fa036a6435f7137bd19873e5f511cebb3b8fb3e058c650139794717",
+      "project_paths": [],
+      "dimensions": [
+        252,
+        289
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Lab: lift",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-lab-board",
+      "path": "assets/web/barrel-of-trouble/lab/board.webp",
+      "format": "webp",
+      "bytes": 24832,
+      "sha256": "f469471daefc2ef650b74e0acef69f9dee220d7df6c2fe8b17fc196e3a73057c",
+      "project_paths": [],
+      "dimensions": [
+        230,
+        293
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Lab: board",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-tavern-1-morning",
+      "path": "assets/web/barrel-of-trouble/tavern/1-morning.webp",
+      "format": "webp",
+      "bytes": 112042,
+      "sha256": "488139d3ff27a460adf7d8aa407058ff6cc6af757abbeeb02babd1de01afdfd4",
+      "project_paths": [],
+      "dimensions": [
+        956,
+        690
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Tavern: 1-morning",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-tavern-2-floor",
+      "path": "assets/web/barrel-of-trouble/tavern/2-floor.webp",
+      "format": "webp",
+      "bytes": 107776,
+      "sha256": "046e43a7b7e79edbdb5beb1145375dac4f6268474fa5acc09a2c50bbf3e84624",
+      "project_paths": [],
+      "dimensions": [
+        956,
+        690
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Tavern: 2-floor",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-tavern-3-tables",
+      "path": "assets/web/barrel-of-trouble/tavern/3-tables.webp",
+      "format": "webp",
+      "bytes": 105442,
+      "sha256": "0be7c48e448f2ef613e1d445140884ebe248d1c6ad4935658fcf694faa146ff2",
+      "project_paths": [],
+      "dimensions": [
+        956,
+        690
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Tavern: 3-tables",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-tavern-4-bar",
+      "path": "assets/web/barrel-of-trouble/tavern/4-bar.webp",
+      "format": "webp",
+      "bytes": 104356,
+      "sha256": "b20558b93490689e1ed0e6852bfa4afec332cb4d4ef3664a52c075fdc2f64d0a",
+      "project_paths": [],
+      "dimensions": [
+        956,
+        690
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Tavern: 4-bar",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-tavern-5-mended",
+      "path": "assets/web/barrel-of-trouble/tavern/5-mended.webp",
+      "format": "webp",
+      "bytes": 114780,
+      "sha256": "a12470009beab0ac8c06ad65d72b7a2f518b12e5986ecfaa7e1d8d4004f0853f",
+      "project_paths": [],
+      "dimensions": [
+        956,
+        690
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.finch",
+        "char.brick",
+        "char.mags",
+        "char.pip",
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Tavern: 5-mended",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-title-title-wide",
+      "path": "assets/web/barrel-of-trouble/title/title-wide.webp",
+      "format": "webp",
+      "bytes": 267930,
+      "sha256": "891eb01a63cc642f7356c34d8f22540bcd476bd4415503c86fd7484846ba9665",
+      "project_paths": [],
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/. Enlarged with SeedVR2.",
+      "characters": [
+        "char.boom",
+        "char.pip"
+      ],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Title: title-wide",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-title-title-tall",
+      "path": "assets/web/barrel-of-trouble/title/title-tall.webp",
+      "format": "webp",
+      "bytes": 190984,
+      "sha256": "9c4ccd5fdb9268a088e2434cc61faf7226f31e3e7e53d75086862d4e706e825c",
+      "project_paths": [],
+      "dimensions": [
+        1536,
+        2048
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/. Enlarged with SeedVR2.",
+      "characters": [
+        "char.boom",
+        "char.pip"
+      ],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Title: title-tall",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-title-logo",
+      "path": "assets/web/barrel-of-trouble/title/logo.webp",
+      "format": "webp",
+      "bytes": 161608,
+      "sha256": "16bcae40e3db5edd3cd4acc1b7a6ad0c1a05ce57dea336df2e8debfaa45eeb60",
+      "project_paths": [],
+      "dimensions": [
+        802,
+        560
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "purpose": "Title: logo",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-title-icon",
+      "path": "assets/web/barrel-of-trouble/title/icon.webp",
+      "format": "webp",
+      "bytes": 49164,
+      "sha256": "7fd7a8868ef9d5c81a59aeb19a7b326bda111c2e413ae12648c37951139f7134",
+      "project_paths": [],
+      "dimensions": [
+        512,
+        512
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Cut from a source painting in assets/masters/barrel-of-trouble/.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [],
+      "purpose": "Title: icon",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-screens-title",
+      "path": "assets/web/barrel-of-trouble/screens/title.webp",
+      "format": "webp",
+      "bytes": 63254,
+      "sha256": "a5eb007da9596540a81a3847117123fb7e0674fc5a3242dabbc7739e6833f580",
+      "project_paths": [],
+      "dimensions": [
+        390,
+        844
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Screenshot of Barrel of Trouble in a test browser.",
+      "characters": [
+        "char.boom",
+        "char.pip"
+      ],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Screenshot: title",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-screens-opening",
+      "path": "assets/web/barrel-of-trouble/screens/opening.webp",
+      "format": "webp",
+      "bytes": 53890,
+      "sha256": "589b2253bbbe1de88ba741d54f9b8abf7e71ff5de0a6d26522f151235a562d23",
+      "project_paths": [],
+      "dimensions": [
+        390,
+        844
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Screenshot of Barrel of Trouble in a test browser.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Screenshot: opening",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-screens-lab-phone",
+      "path": "assets/web/barrel-of-trouble/screens/lab-phone.webp",
+      "format": "webp",
+      "bytes": 54190,
+      "sha256": "660b0e05de1068b7e19454fcb159f96ad9534768f474f4c8f55eb64cb91e9366",
+      "project_paths": [],
+      "dimensions": [
+        390,
+        844
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Screenshot of Barrel of Trouble in a test browser.",
+      "characters": [
+        "char.boom",
+        "char.pip",
+        "char.brick",
+        "char.nibbles"
+      ],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Screenshot: lab-phone",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-screens-lab",
+      "path": "assets/web/barrel-of-trouble/screens/lab.webp",
+      "format": "webp",
+      "bytes": 94648,
+      "sha256": "a1349fc90a6038420e4598b7be915ae62576c3d415371eb752116f7849ea4dda",
+      "project_paths": [],
+      "dimensions": [
+        1280,
+        720
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Screenshot of Barrel of Trouble in a test browser.",
+      "characters": [
+        "char.boom",
+        "char.pip",
+        "char.brick",
+        "char.nibbles"
+      ],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Screenshot: lab",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-screens-cellars",
+      "path": "assets/web/barrel-of-trouble/screens/cellars.webp",
+      "format": "webp",
+      "bytes": 101500,
+      "sha256": "37c2365a0150c4e0778ce0dcf432f5a2aafe29daf1465d52dd81c373a5517507",
+      "project_paths": [],
+      "dimensions": [
+        1280,
+        720
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Screenshot of Barrel of Trouble in a test browser.",
+      "characters": [
+        "char.boom"
+      ],
+      "items": [],
+      "locations": [
+        "loc.forgotten-cellars"
+      ],
+      "purpose": "Screenshot: cellars",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
+      ],
+      "approval_status": "draft",
+      "rights_status": "review-only"
+    },
+    {
+      "id": "asset.barrel-of-trouble-screens-results",
+      "path": "assets/web/barrel-of-trouble/screens/results.webp",
+      "format": "webp",
+      "bytes": 50806,
+      "sha256": "fb895d2993977625e44de538a0bfbe7263540b1428f549b6dfb96625ad933a2b",
+      "project_paths": [],
+      "dimensions": [
+        390,
+        844
+      ],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "provenance": "Screenshot of Barrel of Trouble in a test browser.",
+      "characters": [
+        "char.boom",
+        "char.brick",
+        "char.squeak"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crooked-spoon"
+      ],
+      "purpose": "Screenshot: results",
+      "used_in_game": false,
+      "used_in": [
+        "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
       "rights_status": "review-only"

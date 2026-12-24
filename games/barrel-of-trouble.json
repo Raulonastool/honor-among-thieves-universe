@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "game.barrel-of-trouble",
+  "name": "Barrel of Trouble",
+  "status": "playable, in review",
+  "genre": "Top-down arcade roguelite about chain explosions, phone and desktop",
+  "canonImpact": "repeatable-session",
+  "worldEra": "after-dungeon",
+  "universeVersion": "9af499ffd6a1a915c671ab19ed14677dcd715acf",
+  "leads": [
+    "char.boom"
+  ],
+  "characters": [
+    "char.boom",
+    "char.pip",
+    "char.brick",
+    "char.squeak",
+    "char.finch",
+    "char.velvet",
+    "char.mags",
+    "char.nibbles"
+  ],
+  "locations": [
+    "loc.crooked-spoon",
+    "loc.forgotten-cellars"
+  ],
+  "items": [
+    "item.goblet",
+    "item.boots",
+    "item.hourglass"
+  ],
+  "runtime": "independent",
+  "proposals": "canon/proposals/barrel-of-trouble.md",
+  "writing": "canon/proposals/barrel-of-trouble-writing.json",
+  "art": "style/barrel-of-trouble/README.md",
+  "record": "games/BARREL_OF_TROUBLE.md",
+  "notes": "Game code and player records are kept with the game, not in this kit."
+}
