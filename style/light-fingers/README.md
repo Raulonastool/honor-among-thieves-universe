@@ -1,6 +1,6 @@
 # Light Fingers art kit
 
-**Draft, for Raul's review. The pictures are not CC0;** see [what the license covers](../../LICENSE.md). Everything has a clear background unless noted, and was painted from masters in this kit.
+**Draft, for Raul's review. The pictures are CC0, so anyone can use them,** except the logos, icons and screenshots. See [what the license covers](../../LICENSE.md). Everything has a clear background unless noted, and was painted from masters in this kit.
 
 [Generation record](generation.json) • [Proposals](../../canon/proposals/light-fingers.md) • Source paintings in `assets/masters/light-fingers/`
 

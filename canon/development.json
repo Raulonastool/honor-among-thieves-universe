@@ -208,6 +208,15 @@
       "description": "Velvet can lie to a clever question. She finds it hard to lie to Brick, who simply believes her.",
       "status": "proposed",
       "source": "game.the-late-mr-tuttle"
+    },
+    {
+      "id": "rel.boom-squeak",
+      "from": "char.boom",
+      "to": "char.squeak",
+      "nature": "Debtor and reluctant friend",
+      "description": "Squeak bills Boom for everything, in detail, and worries about him more than he lets on.",
+      "status": "proposed",
+      "source": "game.barrel-of-trouble"
     }
   ],
   "locations": [
@@ -270,6 +279,13 @@
       "status": "proposed",
       "name": "Guildhall yard",
       "description": "Walled yard used for both burials and weddings, sometimes on the same day."
+    },
+    {
+      "id": "loc.forgotten-cellars",
+      "status": "proposed",
+      "name": "The Forgotten Cellars",
+      "description": "Old wine cellars under the Crooked Spoon, floor below floor, mossier the deeper they go. Whoever kept them left good notices and could not catch the hens.",
+      "source": "game.barrel-of-trouble"
     }
   ],
   "idAliases": {

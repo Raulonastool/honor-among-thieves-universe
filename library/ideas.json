@@ -1,0 +1,604 @@
+{
+  "schema": 1,
+  "note": "Made by tools/build-library.mjs. Edit canon/proposals/*.md and games/*.json instead.",
+  "ideas": [
+    {
+      "id": "BT-01",
+      "idea": "The Forgotten Cellars lie under the Crooked Spoon, floor below floor. They get older and mossier further down.",
+      "buildsOn": "The dungeon has many entrances",
+      "suggestedUse": "Any game",
+      "from": "game.barrel-of-trouble",
+      "source": "canon/proposals/barrel-of-trouble.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "BT-02",
+      "idea": "Boom blew a hole in the tavern floor. The repairs cost 1,500 gold.",
+      "buildsOn": "Boom opens things",
+      "suggestedUse": "Best kept to this game; the tavern is whole everywhere else",
+      "from": "game.barrel-of-trouble",
+      "source": "canon/proposals/barrel-of-trouble.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "BT-03",
+      "idea": "**The Damp:** a sulky puddle of cellar water. It goes to any lit fuse and puts it out.",
+      "buildsOn": "Nothing; new",
+      "suggestedUse": "Any game",
+      "from": "game.barrel-of-trouble",
+      "source": "canon/proposals/barrel-of-trouble.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "BT-04",
+      "idea": "**The Wick:** a walking candle. It lights whatever it passes.",
+      "buildsOn": "Nothing; new",
+      "suggestedUse": "Any game",
+      "from": "game.barrel-of-trouble",
+      "source": "canon/proposals/barrel-of-trouble.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "BT-05",
+      "idea": "**The Barrel Crab:** looks like one barrel too many until it gets up and charges.",
+      "buildsOn": "Nothing; new",
+      "suggestedUse": "Any game",
+      "from": "game.barrel-of-trouble",
+      "source": "canon/proposals/barrel-of-trouble.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "BT-06",
+      "idea": "Hens live in the cellars and swallow lit flasks. They are furious afterwards, and unharmed. Nobody knows whose they are.",
+      "buildsOn": "The Crookhaven chickens in Light Fingers",
+      "suggestedUse": "Any game",
+      "from": "game.barrel-of-trouble",
+      "source": "canon/proposals/barrel-of-trouble.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "BT-07",
+      "idea": "Whoever kept the cellars left careful notices on the walls. Every one is true. They never caught the hens.",
+      "buildsOn": "Nothing; new",
+      "suggestedUse": "Any game, as a person nobody has met",
+      "from": "game.barrel-of-trouble",
+      "source": "canon/proposals/barrel-of-trouble.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "BT-08",
+      "idea": "Old barrels in the cellars are told apart by color: red explodes, blue freezes, green spills oil that burns, purple pulls things in.",
+      "buildsOn": "Nothing; new",
+      "suggestedUse": "Any game",
+      "from": "game.barrel-of-trouble",
+      "source": "canon/proposals/barrel-of-trouble.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "BT-09",
+      "idea": "Twelve bottles by Pip that change what a flask does. Pip says they are not spells. They just work.",
+      "buildsOn": "Pip knows forty-seven spells and has cast two",
+      "suggestedUse": "Any game, especially Boom's Mostly Safe Laboratory",
+      "from": "game.barrel-of-trouble",
+      "source": "canon/proposals/barrel-of-trouble.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "BT-10",
+      "idea": "Brick holds the rope himself and lets nobody else do it.",
+      "buildsOn": "Nobody gets left behind",
+      "suggestedUse": "Any game",
+      "from": "game.barrel-of-trouble",
+      "source": "canon/proposals/barrel-of-trouble.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "BT-11",
+      "idea": "Finch puts himself in charge of repairs and cannot find the way out.",
+      "buildsOn": "Finch and his maps",
+      "suggestedUse": "Any game",
+      "from": "game.barrel-of-trouble",
+      "source": "canon/proposals/barrel-of-trouble.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "BT-12",
+      "idea": "Mags sings at the Crooked Spoon on Fridays.",
+      "buildsOn": "Mags is a bard",
+      "suggestedUse": "Any game",
+      "from": "game.barrel-of-trouble",
+      "source": "canon/proposals/barrel-of-trouble.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "BT-13",
+      "idea": "The Crier's Bell is loud enough to light barrels.",
+      "buildsOn": "The bell in Light Fingers, which wakes a street",
+      "suggestedUse": "Best kept to this game",
+      "from": "game.barrel-of-trouble",
+      "source": "canon/proposals/barrel-of-trouble.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "BT-14",
+      "idea": "Pip told Boom the barrel was empty. They saw a mark on the lid, guessed, and did not check. It meant \"keep upright\". They hide in the cellar until they can say so.",
+      "buildsOn": "Pip has a plan for everything except success",
+      "suggestedUse": "Best kept to this game",
+      "from": "game.barrel-of-trouble",
+      "source": "canon/proposals/barrel-of-trouble.md",
+      "spoiler": true,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "BT-15",
+      "idea": "Boom had noticed it was heavy. He is not angry: he would have opened it anyway, though maybe outside.",
+      "buildsOn": "rel.pip-boom",
+      "suggestedUse": "Best kept to this game",
+      "from": "game.barrel-of-trouble",
+      "source": "canon/proposals/barrel-of-trouble.md",
+      "spoiler": true,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "BT-16",
+      "idea": "The builders would not start until somebody signed for the money. Squeak signed for Boom, and told nobody until it was paid.",
+      "buildsOn": "Squeak and his contracts",
+      "suggestedUse": "Any game",
+      "from": "game.barrel-of-trouble",
+      "source": "canon/proposals/barrel-of-trouble.md",
+      "spoiler": true,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "BT-17",
+      "idea": "Pip's exam asked for three spells. They did their two, then tried a ward and lit all the candles. They were given two and a half.",
+      "buildsOn": "Forty-seven spells, two cast",
+      "suggestedUse": "Any game that wants it; it leaves the number at two",
+      "from": "game.barrel-of-trouble",
+      "source": "canon/proposals/barrel-of-trouble.md",
+      "spoiler": true,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "CC-01",
+      "idea": "After the dungeon, Squeak runs a delivery business and Brick does the carrying.",
+      "buildsOn": "Squeak's contracts; Brick carried everyone out, twice",
+      "suggestedUse": "Any game",
+      "from": "game.crookhaven-couriers",
+      "source": "canon/proposals/crookhaven-couriers.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "CC-02",
+      "idea": "Brick and Squeak work together by choice: Squeak signs the contracts and supervises, Brick carries.",
+      "buildsOn": "Their shipped voices. The Late Mr. Tuttle proposes the same friendship as `rel.squeak-brick`; use that one ID for both games",
+      "suggestedUse": "Any game",
+      "from": "game.crookhaven-couriers",
+      "source": "canon/proposals/crookhaven-couriers.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "CC-03",
+      "idea": "The Daily Vine reports on small local events as well as treasure.",
+      "buildsOn": "The established newspaper",
+      "suggestedUse": "Any game",
+      "from": "game.crookhaven-couriers",
+      "source": "canon/proposals/crookhaven-couriers.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "CC-04",
+      "idea": "Squeak's clause one: \"the crate goes on the red mat. The rest is commentary.\" It belongs to the delivery contract, not the party contract, where only clauses two and nine are known.",
+      "buildsOn": "`doc.contract`",
+      "suggestedUse": "Any game, as a separate contract",
+      "from": "game.crookhaven-couriers",
+      "source": "canon/proposals/crookhaven-couriers.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "CC-05",
+      "idea": "Mags owns a second lute, \"in case the first one gets tired.\"",
+      "buildsOn": "Her lute",
+      "suggestedUse": "Any game, as a running joke",
+      "from": "game.crookhaven-couriers",
+      "source": "canon/proposals/crookhaven-couriers.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "CC-06",
+      "idea": "The temple has a very small chapel and prized herb beds.",
+      "buildsOn": "`loc.temple`",
+      "suggestedUse": "Any game",
+      "from": "game.crookhaven-couriers",
+      "source": "canon/proposals/crookhaven-couriers.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "CC-07",
+      "idea": "Weekday regulars: the Spoon on Monday, Finch Tuesday, Nibbles Wednesday, Boom Thursday, Mags Friday, Pip Saturday, Velvet Sunday.",
+      "buildsOn": "Nothing; new",
+      "suggestedUse": "Best kept to this game",
+      "from": "game.crookhaven-couriers",
+      "source": "canon/proposals/crookhaven-couriers.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "CC-08",
+      "idea": "The eight building exteriors and the small standing figures.",
+      "buildsOn": "The draft town map and turnarounds",
+      "suggestedUse": "Any game in this franchise; art approved",
+      "from": "game.crookhaven-couriers",
+      "source": "canon/proposals/crookhaven-couriers.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "TT-01",
+      "idea": "Ambrose Tuttle, a tortoise who appraised treasure for the Guild for forty years and checks everybody's arithmetic.",
+      "buildsOn": "The appraiser who fainted at the rock is a separate, unnamed person",
+      "suggestedUse": "Any game",
+      "from": "game.the-late-mr-tuttle",
+      "source": "canon/proposals/late-mr-tuttle.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "TT-02",
+      "idea": "Registrar Pell, a kind heron who keeps the Guild's paperwork.",
+      "buildsOn": "The Adventurers' Guild",
+      "suggestedUse": "Any game",
+      "from": "game.the-late-mr-tuttle",
+      "source": "canon/proposals/late-mr-tuttle.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "TT-03",
+      "idea": "A mole gravedigger who assumes every visitor is the wedding.",
+      "buildsOn": "Nothing; new",
+      "suggestedUse": "Any game",
+      "from": "game.the-late-mr-tuttle",
+      "source": "canon/proposals/late-mr-tuttle.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "TT-04",
+      "idea": "The Guildhall after dark: a steep street, a crooked clock tower, a corridor, an appraiser's office and a yard for burials and weddings.",
+      "buildsOn": "`loc.guildhall`",
+      "suggestedUse": "Any night story",
+      "from": "game.the-late-mr-tuttle",
+      "source": "canon/proposals/late-mr-tuttle.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "TT-05",
+      "idea": "Guild rules 31, 32 and 40. Each is reasonable alone and terrible next to another.",
+      "buildsOn": "The Adventurers' Guild",
+      "suggestedUse": "Any game",
+      "from": "game.the-late-mr-tuttle",
+      "source": "canon/proposals/late-mr-tuttle.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "TT-06",
+      "idea": "Squeak narrates out loud when he investigates. Everybody can hear him.",
+      "buildsOn": "Squeak's voice",
+      "suggestedUse": "Any game",
+      "from": "game.the-late-mr-tuttle",
+      "source": "canon/proposals/late-mr-tuttle.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "TT-07",
+      "idea": "Squeak wears a long oilskin coat at night.",
+      "buildsOn": "Squeak's outfit",
+      "suggestedUse": "Any night story",
+      "from": "game.the-late-mr-tuttle",
+      "source": "canon/proposals/late-mr-tuttle.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "TT-08",
+      "idea": "Brick gets letters from his mother.",
+      "buildsOn": "Brick is sentimental",
+      "suggestedUse": "Any game",
+      "from": "game.the-late-mr-tuttle",
+      "source": "canon/proposals/late-mr-tuttle.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "TT-09",
+      "idea": "Finch privately admits he never knows which way the party is going.",
+      "buildsOn": "Finch and his maps",
+      "suggestedUse": "Any game",
+      "from": "game.the-late-mr-tuttle",
+      "source": "canon/proposals/late-mr-tuttle.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "TT-10",
+      "idea": "Velvet's pearls came from the dragon's hoard, and they are glass. She holds them when she is hiding something.",
+      "buildsOn": "Velvet's pearl necklace",
+      "suggestedUse": "Any game",
+      "from": "game.the-late-mr-tuttle",
+      "source": "canon/proposals/late-mr-tuttle.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "TT-11",
+      "idea": "Squeak and Brick work well together: Squeak tells the story, Brick says what happened.",
+      "buildsOn": "`rel.squeak-brick`",
+      "suggestedUse": "Any game",
+      "from": "game.the-late-mr-tuttle",
+      "source": "canon/proposals/late-mr-tuttle.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "LF-01",
+      "idea": "Finch picks pockets on the streets of Crookhaven by walking very close to people.",
+      "buildsOn": "He is a thief",
+      "suggestedUse": "Any game",
+      "from": "game.light-fingers",
+      "source": "canon/proposals/light-fingers.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "LF-02",
+      "idea": "Seventeen townsfolk, including a goose noble with a monocle, a bear baker, a goat mayor and a mastiff guard. None has a name yet.",
+      "buildsOn": "A town of animals",
+      "suggestedUse": "Any game",
+      "from": "game.light-fingers",
+      "source": "canon/proposals/light-fingers.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "LF-03",
+      "idea": "The mayor is a goat who wears a chain of office.",
+      "buildsOn": "`legacy-npc.mayor`, who has no recorded look",
+      "suggestedUse": "Any game",
+      "from": "game.light-fingers",
+      "source": "canon/proposals/light-fingers.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "LF-04",
+      "idea": "The town guard are mastiffs in blue tabards.",
+      "buildsOn": "Nothing; new",
+      "suggestedUse": "Any game",
+      "from": "game.light-fingers",
+      "source": "canon/proposals/light-fingers.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "LF-05",
+      "idea": "Finch has a rival: a raccoon in a green hood.",
+      "buildsOn": "Nothing; new",
+      "suggestedUse": "Any game",
+      "from": "game.light-fingers",
+      "source": "canon/proposals/light-fingers.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "LF-06",
+      "idea": "Seven district names: Market Row, Spoon Lane, Temple Steps, Guildhall Hill, Tinkers' End, The Old Ruins and Baker's Dawn.",
+      "buildsOn": "The places in the world bible, which leaves street names open",
+      "suggestedUse": "Best kept to this game",
+      "from": "game.light-fingers",
+      "source": "canon/proposals/light-fingers.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "LF-07",
+      "idea": "Gerald, a snail with his name painted on his shell.",
+      "buildsOn": "Nothing; new",
+      "suggestedUse": "Any game, as a cameo",
+      "from": "game.light-fingers",
+      "source": "canon/proposals/light-fingers.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "LF-08",
+      "idea": "Brick's notebook holds poems, mostly about rain.",
+      "buildsOn": "Brick writes poems",
+      "suggestedUse": "Any game",
+      "from": "game.light-fingers",
+      "source": "canon/proposals/light-fingers.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "LF-09",
+      "idea": "Clause nine is underlined twice in Squeak's contract.",
+      "buildsOn": "`doc.contract`",
+      "suggestedUse": "Any game",
+      "from": "game.light-fingers",
+      "source": "canon/proposals/light-fingers.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    },
+    {
+      "id": "LF-10",
+      "idea": "The Unqualified King reigned for nine days.",
+      "buildsOn": "`item.crown`",
+      "suggestedUse": "Any game",
+      "from": "game.light-fingers",
+      "source": "canon/proposals/light-fingers.md",
+      "spoiler": false,
+      "used": [],
+      "changed": [],
+      "skipped": []
+    }
+  ],
+  "others": [
+    {
+      "id": "item.boots",
+      "used": [],
+      "changed": [
+        {
+          "game": "game.barrel-of-trouble",
+          "note": "They only make Boom fast. They do not go two ways at once."
+        }
+      ],
+      "skipped": []
+    },
+    {
+      "id": "item.goblet",
+      "used": [],
+      "changed": [
+        {
+          "game": "game.barrel-of-trouble",
+          "note": "It makes the next flask bigger. Nobody drinks from it."
+        }
+      ],
+      "skipped": []
+    },
+    {
+      "id": "item.hourglass",
+      "used": [],
+      "changed": [
+        {
+          "game": "game.barrel-of-trouble",
+          "note": "It stops everything for six seconds, once."
+        }
+      ],
+      "skipped": []
+    },
+    {
+      "id": "rel.squeak-brick",
+      "used": [
+        {
+          "game": "game.crookhaven-couriers",
+          "note": "The same friendship as The Late Mr. Tuttle."
+        }
+      ],
+      "changed": [],
+      "skipped": []
+    }
+  ]
+}

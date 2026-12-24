@@ -1,0 +1,628 @@
+{
+  "schema": 1,
+  "reviewStatus": "draft",
+  "game": "game.barrel-of-trouble",
+  "note": "Exact prompts and references for every picture. Checksums of references made for this game are for the original PNG, not the WebP kept here.",
+  "generations": [
+    {
+      "assetId": "asset.barrel-of-trouble-master-barrels-roll-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/barrels-roll-v1-draft.webp",
+      "timestamp": "2026-12-23T02:50:38.066Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x1024",
+      "prompt": "A 3 by 4 game sprite sheet (3 columns, 4 rows) showing the four barrels from the top row of the reference lying on their sides and rolling, same art style and colours. In every cell the barrel lies perfectly horizontal, long axis left to right, seen from directly in front of its long side, all exactly the same size, evenly spaced, nothing overlapping. Row 1 the burgundy flame barrel, row 2 the frosty blue snowflake barrel, row 3 the dark green oil barrel, row 4 the purple spiral barrel. The three columns are three moments of the roll: column 1, the round plaque with its symbol is in the middle of the visible side; column 2, the plaque has rolled up to the top edge, half hidden and squashed; column 3, the plaque is out of sight and only plain staves and hoops are visible. Perfectly flat solid pure green #00FF00 background, no shadows, no text, no grid lines.",
+      "references": [
+        {
+          "path": "assets/masters/barrel-of-trouble/props-v1-draft.webp",
+          "sha256": "73b4e77944c3b4cac215bf6fddca680e1fff75bb5623995bc8afd1a2e63b0118"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hguif9acwic0s6r3r0d6atn.png",
+        "sha256": "1494cb984f6eb6baa0ecdd2f1bd7b5ca5611ebe3d483315f2fc9a9ca6f48fbe7",
+        "dimensions": [
+          1024,
+          1024
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-blasts-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/blasts-v1-draft.webp",
+      "timestamp": "2026-12-23T02:49:17.541Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x1024",
+      "prompt": "A 4 by 4 game effects sprite sheet, hand-inked storybook animation style matching the reference: confident dark ink outlines, painterly gouache cel shading. Each cell holds one separate roughly round effect, evenly spaced, fully inside its cell, nothing overlapping. Row 1, a fire explosion over time: small white-hot burst with spiky rays; big rolling fireball of yellow and orange; fireball breaking into orange flames with dark smoke curls; dissolving brown-grey smoke puff. Row 2: three different fluffy round grey-brown smoke clouds, then a pale tan dust cloud. Row 3, an ice explosion over time: white-blue burst with ice shards; big rolling pale blue frost cloud with crystals; thinning icy mist; then a low cluster of blue ice crystals. Row 4: a purple magic burst with swirls; a purple swirling vortex cloud; then two different upright orange flames, tall and flickering. Perfectly flat solid pure green #00FF00 background, no shadows, no text, no grid lines.",
+      "references": [
+        {
+          "path": "assets/masters/crookhaven/props-a-v1-draft.png",
+          "sha256": "3fcd3f5f480a6502fedd0d4db1b795a481841ef7d5f40c680c021ee575269a59"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hgui5ud39dr0o5x9p4s8q74.png",
+        "sha256": "bfa5d6dbe744343983e5b2fc9891afa03b2ee27c235d375403a9a5f0d3440bfc",
+        "dimensions": [
+          1024,
+          1024
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-boom-act-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/boom-act-v1-draft.webp",
+      "timestamp": "2026-12-23T02:50:38.066Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x1024",
+      "prompt": "A new 3 by 3 game sprite sheet of exactly the same toad character as the reference, same art style, same proportions, same outfit, same size in every cell, evenly spaced, nothing overlapping or cut off. All poses: Row 1: facing the viewer, eyes closed in a blink; facing the viewer with his brass goggles pulled down over his eyes, bracing, shoulders up; bending down facing the viewer to set something on the floor. Row 2: side profile facing right, pushing hard with both hands against something invisible, leaning forward; side profile facing right with goggles pulled down over his eyes; hurt, flung backwards in the air facing the viewer, singed and sooty, shocked open mouth, arms and legs out. Row 3: lying flat on his back on the floor knocked out with soot on his face, seen from the front and slightly above; cheering with both arms up and a huge grin; facing the viewer peacefully holding up a small glass vial in one hand, curious. Perfectly flat solid pure magenta #FF00FF background, no shadows, no text, no grid lines.",
+      "references": [
+        {
+          "path": "assets/masters/barrel-of-trouble/boom-walk-v1-draft.webp",
+          "sha256": "22de69319240e42b6af84802c510fce2c5d4a3a477883ee59f7a30d86cfa42be"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hguif8vmgi55h751ioo5zwq.png",
+        "sha256": "e4b6468ecebd3055ce77970e3322a8907001d3edfb0845f7053ac848388ad6bf",
+        "dimensions": [
+          1024,
+          1024
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-boom-walk-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/boom-walk-v1-draft.webp",
+      "timestamp": "2026-12-23T02:49:17.541Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x1024",
+      "prompt": "A 3 by 3 game sprite sheet in exactly the same art style, ink line weight, cel shading, chunky big-headed proportions and layout as the first reference, but the character is Boom the alchemist toad from the second reference: olive green spotted toad with a very wide head, goggles pushed up on his forehead, scorched brown leather apron, bandolier of tiny coloured vials, brown gloves, trousers and boots. Same character in all nine cells, same size, feet at the same height in each row, evenly spaced, nothing overlapping or cut off. Row 1: standing still facing the viewer; standing in pure side profile facing right; standing seen from behind. Row 2: mid-stride walking toward the viewer with the left leg forward; walking right in pure side profile with legs wide apart; walking away seen from behind, left leg forward. Row 3: the opposite step of each: walking toward the viewer with the right leg forward; walking right in side profile with legs passing close together; walking away seen from behind with the right leg forward. Slight view from above. Perfectly flat solid pure magenta #FF00FF background, no shadows, no text, no grid lines.",
+      "references": [
+        {
+          "path": "assets/masters/crookhaven/brick-sprites-v1-draft.png",
+          "sha256": "36503a413b77da6800442b5b16f1312ac4fb1d81ee6786130e5f9445647aca30"
+        },
+        {
+          "path": "assets/masters/concepts/turnarounds/boom-turnaround-v1-draft.png",
+          "sha256": "9a4e69e7448fbca9c4e1724103c6ac2b76518c7a50da69cafaa0f8bb2c9846c1"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hgui5t1jo4nbqypzxxzw6tt.png",
+        "sha256": "22de69319240e42b6af84802c510fce2c5d4a3a477883ee59f7a30d86cfa42be",
+        "dimensions": [
+          1024,
+          1024
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-clutter-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/clutter-v1-draft.webp",
+      "timestamp": "2026-12-23T02:50:38.066Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x1024",
+      "prompt": "A 4 by 4 game sprite sheet of old wine cellar set dressing in exactly the same hand-inked storybook style as the references. Evenly spaced, each fully inside its cell, nothing overlapping. Row 1, things that hang on or lean flat against a wall, seen straight on: a wide wine rack full of dusty bottles; a tattered burgundy banner with a gold crown; a crooked framed painting of a pompous fox; a big corner cobweb. Row 2, more wall pieces: a small barred arched window with moonlight; a shelf with jars, a skull and candles; a coil of rope and a lantern on a hook; an old iron-bound arched wooden double door with a big brass padlock. Row 3, small low floor things seen from slightly above: a cluster of melted candles, lit; a scatter of straw; a broken wine bottle with a red puddle; a pile of loose bricks and rubble. Row 4: a clump of glowing-capped cellar mushrooms; a small pile of old bones and a mouse skull; a round iron drain grate flat on the floor seen from above; a square stone staircase opening leading down into darkness seen from above and in front. Perfectly flat solid pure magenta #FF00FF background, no shadows, no text, no grid lines.",
+      "references": [
+        {
+          "path": "assets/masters/crookhaven/props-a-v1-draft.png",
+          "sha256": "3fcd3f5f480a6502fedd0d4db1b795a481841ef7d5f40c680c021ee575269a59"
+        },
+        {
+          "path": "assets/masters/barrel-of-trouble/walls-v1-draft.webp",
+          "sha256": "76a645cf9d27f92c863431f14a02643db99c6195fcfd908f2643681656d5d072"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hguif9chddd8p9p18wl7a3n.png",
+        "sha256": "d71767a62157f5ab9fc2f2c93d7c9f4395d2f56a17ea6f5d92695f82773549af",
+        "dimensions": [
+          1024,
+          1024
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-creatures-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/creatures-v1-draft.webp",
+      "timestamp": "2026-12-23T02:49:17.541Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x1024",
+      "prompt": "A 3 by 3 game sprite sheet of three original cellar creatures, in exactly the same hand-inked storybook style, line weight and painterly cel shading as the references. Evenly spaced, each fully inside its cell, nothing overlapping. Seen from slightly above, facing the viewer. Row 1, the Damp: a sulky living puddle of murky teal cellar water, rounded heavy blob with a drooping drip on top, half-lidded sad eyes, patches of moss and a tiny mushroom growing on it; poses: idle; stretched tall and eager with wide eyes; squashed flat and dizzy with open mouth. Row 2, the Wick: a grumpy walking stub of melted cream candle with little wax legs, wax drips like a beard, angry eyebrows, a lit flame on its head; poses: standing; hopping with both feet off the ground; dazed with its flame nearly out. Row 3, the Barrel Crab: a red hermit crab living inside an old oak barrel lying on its side; poses: hidden so it looks like an ordinary barrel with only two eyes glinting in the dark opening; popped out with stalk eyes, claws and legs showing, glaring; charging with claws raised, legs blurred, furious. Perfectly flat solid pure magenta #FF00FF background, no shadows, no text, no grid lines.",
+      "references": [
+        {
+          "path": "assets/masters/crookhaven/brick-sprites-v1-draft.png",
+          "sha256": "36503a413b77da6800442b5b16f1312ac4fb1d81ee6786130e5f9445647aca30"
+        },
+        {
+          "path": "assets/masters/crookhaven/props-a-v1-draft.png",
+          "sha256": "3fcd3f5f480a6502fedd0d4db1b795a481841ef7d5f40c680c021ee575269a59"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hgui5u5y3sv29lvf4arebn5.png",
+        "sha256": "3b5ca3e0f359a3d8e32f0b610da5e13e3aaee13dba3540ce606b1ce0db1ed1b6",
+        "dimensions": [
+          1024,
+          1024
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-floor-cellar-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/floor-cellar-v1-draft.webp",
+      "timestamp": "2026-12-23T02:50:38.066Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x1024",
+      "prompt": "Seamless tileable game floor texture filling the whole frame, seen from exactly straight above, one continuous uniform surface: old wine cellar flagstones, large irregular rectangular slabs with worn rounded corners, all in one muted palette of warm grey-brown with slight variation, thin dark ink outlines, fine hatching, a few hairline cracks, tiny tufts of moss in some joints. Hand-inked storybook gouache illustration. About seven slabs across. Perfectly even flat light, no vignette, low contrast, calm. The left edge continues into the right edge and the top into the bottom. No objects, no stains, no panels, no border, no text.",
+      "references": [],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hguif8yyvjelucrlmq2wsax.png",
+        "sha256": "9a4b8ffcb539defccc519d9aebc585551d0a760e1c55797dc5cf10fb5e4859de",
+        "dimensions": [
+          1024,
+          1024
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-floor-deep-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/floor-deep-v1-draft.webp",
+      "timestamp": "2026-12-23T02:50:38.066Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x1024",
+      "prompt": "Seamless tileable game floor texture filling the whole frame, seen from exactly straight above, one continuous uniform surface: ancient damp crypt paving, irregular broken flagstones in muted blue-green slate grey with slight variation, thin dark ink outlines, fine hatching, cracks, patches of soft moss spread evenly everywhere. Hand-inked storybook gouache illustration. About seven slabs across. Perfectly even flat light, no vignette, low contrast, calm. The left edge continues into the right edge and the top into the bottom. No objects, no panels, no border, no text.",
+      "references": [],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hguif92wqqir3incvpcciwr.png",
+        "sha256": "21f550e391571404973dee6455e83c3db1b39bd5669c8952e7412d67e0e1e2a1",
+        "dimensions": [
+          1024,
+          1024
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-ice-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/ice-v1-draft.webp",
+      "timestamp": "2026-12-23T02:52:38.864Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3.1-flash-lite-image",
+      "modelNote": "Tool default; not named in the request.",
+      "size": "1024x1024",
+      "prompt": "Seamless tileable texture filling the whole frame, seen from straight above: smooth frozen ice sheet over a dark stone floor, pale blue with white scratches, soft reflections and a few fine cracks, hand-inked storybook gouache illustration, even light, low contrast, no objects, no border, no text.",
+      "references": [],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hguiteihhys591jij58shvr.png",
+        "sha256": "20b6aaba9ce32852e52450e0d27dc8412a508b2cd3f8c19bee68c7bb09e3429f",
+        "dimensions": [
+          1024,
+          1024
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-icon-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/icon-v1-draft.webp",
+      "timestamp": "2026-12-23T02:50:38.066Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x1024",
+      "prompt": "Square app store icon, same character and art style as the reference: a tight close-up of the toad's grinning face peeking up out of an open oak powder barrel, brass goggles on his forehead reflecting fire, one gloved hand holding a glowing orange flask with a sparking fuse beside his cheek. Simple bold shapes that read at tiny size, big burst of orange explosion light behind on a deep burgundy and dark brown background. Full-bleed square, no rounded corners, no border, no text.",
+      "references": [
+        {
+          "path": "assets/masters/barrel-of-trouble/title-wide-v1-draft.webp",
+          "sha256": "b5782bf0d99f6738628dbd7e8f3859f4a1f1fa4e9cadd62849cb1ea6f8c57dc5"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hguif97mgxuy8xg1at827li.png",
+        "sha256": "270b9e3a3fbddcd88a0c039370ea99c8964cee91010d3255a8c11954ee8c7c34",
+        "dimensions": [
+          1024,
+          1024
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-interface-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/interface-v1-draft.webp",
+      "timestamp": "2026-12-23T02:50:38.066Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x1024",
+      "prompt": "Game interface art sheet in exactly the same hand-inked storybook style as the reference. From top to bottom, clearly separated, nothing overlapping: first, one very wide carved wooden sign plank painted deep burgundy red with worn edges, brass nail heads at both ends and a completely blank face, spanning nearly the full width; second, below it, two medium wide plain brown oak sign planks side by side with worn edges and nail heads, blank faces; third, a row of four icons of equal size: a plump glossy red heart, a cracked empty grey stone heart, a small pile of gold and silver coins, a round burgundy wax seal button with a raised ring and blank centre; fourth, a very wide strip of blank torn parchment paper with curled edges. Perfectly flat solid pure green #00FF00 background, no shadows, no text, no letters, no grid lines.",
+      "references": [
+        {
+          "path": "assets/masters/crookhaven/props-a-v1-draft.png",
+          "sha256": "3fcd3f5f480a6502fedd0d4db1b795a481841ef7d5f40c680c021ee575269a59"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hguif8t1hdaxws5y4mpe8cw.png",
+        "sha256": "6c79e83a91ec4c867a41d2233cb65dfddfa4919b9c456128a6b9979e81cd6805",
+        "dimensions": [
+          1024,
+          1024
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-lab-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/lab-v1-draft.webp",
+      "timestamp": "2026-12-23T02:52:38.864Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x1024",
+      "prompt": "Game sprite sheet in exactly the same hand-inked storybook style as the references, clearly separated, nothing overlapping. Top half: one very large wide oval rug lying flat, seen from above, taking the full width, deep burgundy with a gold woven border, moon and star and flask motifs, slightly singed at one edge. Bottom half, a row of four things: a cluttered alchemist's workbench seen from the front with flasks, burners, papers and a rack of tubes; a tall narrow bookcase crammed with books and jars; a square wooden lift platform with a rope at each corner, seen from above and slightly in front; a blackboard on an easel covered with meaningless chalk scribbles and little explosion doodles, no real letters. Perfectly flat solid pure green #00FF00 background, no shadows, no text, no grid lines.",
+      "references": [
+        {
+          "path": "assets/masters/crookhaven/props-a-v1-draft.png",
+          "sha256": "3fcd3f5f480a6502fedd0d4db1b795a481841ef7d5f40c680c021ee575269a59"
+        },
+        {
+          "path": "assets/masters/barrel-of-trouble/clutter-v1-draft.webp",
+          "sha256": "d71767a62157f5ab9fc2f2c93d7c9f4395d2f56a17ea6f5d92695f82773549af"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hguitefr8czhwk8q0ugeew3.png",
+        "sha256": "6472f410f944ffed925380ececa0a82ad3393b42f4ad7cacaf32254a3a3b4177",
+        "dimensions": [
+          1024,
+          1024
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-logo-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/logo-v1-draft.webp",
+      "timestamp": "2026-12-23T02:49:17.541Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x768",
+      "prompt": "A hand-lettered game logo in the same illustrated lettering style, gold colouring, ink outline and finish as the reference logo. It reads exactly, on three lines: \"Barrel\" then a small \"of\" then \"Trouble\". Chunky storybook fantasy serif letters, warm gold with darker amber lower halves and thick dark ink outline, slightly bouncing baseline. The letter \"o\" in \"Trouble\" is a small round oak barrel end with iron hoops and a sparking lit fuse curling out of it. The last letters are slightly singed with a wisp of smoke. Centred, large, fills the frame with a small margin. Perfectly flat solid pure green #00FF00 background, no shadow, no other text, no other objects.",
+      "references": [
+        {
+          "path": "assets/masters/light-fingers/logo-v1-draft.webp",
+          "sha256": "f2268e35271d69d8f34e8e652e25d246b9958711c312935725138b4994084b06"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hgui5u8ogad52b4dkxzzsn3.png",
+        "sha256": "9f23ee903d9fd7fab4d10c8d9bc8d64f99c1d518c600d3325b1ad4116289156d",
+        "dimensions": [
+          1024,
+          768
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-props-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/props-v1-draft.webp",
+      "timestamp": "2026-12-23T02:49:17.541Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x1024",
+      "prompt": "A 4 by 3 game sprite sheet (4 columns, 3 rows) of dungeon objects, in exactly the same hand-inked storybook style, line weight and painterly shading as the references. Evenly spaced, same scale, each fully inside its cell, nothing overlapping, seen from the front and slightly above. Row 1, four upright oak barrels with iron hoops, same shape and size, each with a big round painted plaque on the front: a burgundy-stained barrel with a flame symbol; a frosty pale blue barrel with a snowflake symbol and icicles; a dark green barrel with an oil drop symbol, dripping black oil; a purple barrel with a spiral symbol. Row 2: a closed treasure chest with brass bands; the same chest open and overflowing with gold; a round glass flask of glowing orange liquid with a cork and a short rope fuse, unlit; a tiny version of the same flask, smaller and squatter. Row 3: a wooden signpost with a blank parchment nailed to it; an iron wall torch bracket with no flame; a small sturdy wooden pedestal stool with a velvet cushion; a jagged clear block of pale blue ice, hollow looking. Perfectly flat solid pure green #00FF00 background, no shadows, no text, no letters, no grid lines.",
+      "references": [
+        {
+          "path": "assets/masters/crookhaven/props-a-v1-draft.png",
+          "sha256": "3fcd3f5f480a6502fedd0d4db1b795a481841ef7d5f40c680c021ee575269a59"
+        },
+        {
+          "path": "assets/masters/crookhaven/crates-v1-draft.png",
+          "sha256": "eb1e514c25b7106d2e43844ce96449e072209cdc96e0e0c4002c25a741b351fe"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hgui5uat16f750ybz3lh7fy.png",
+        "sha256": "73b4e77944c3b4cac215bf6fddca680e1fff75bb5623995bc8afd1a2e63b0118",
+        "dimensions": [
+          1024,
+          1024
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-spoon-0-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/spoon-0-v1-draft.webp",
+      "timestamp": "2026-12-23T03:15:31.200Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x768",
+      "prompt": "Keep the exact same tavern room, camera, layout and art style as the first reference, but just after an accidental explosion. A huge jagged round hole blown through the plank floor in the foreground centre with orange light and smoke rising from the dark cellar below; both tables and the stools on the right smashed to splinters; the bar on the left split in half with shelves hanging and bottles broken; a big ragged hole in the ceiling with night sky and stars visible and beams snapped; soot everywhere. The giant spoon still hangs, crooked, above the fireplace. The toad from the second reference (olive toad, goggles on forehead, scorched apron, vial bandolier) stands sooty at the edge of the hole, small in the picture, with a sheepish grin and a scorched empty barrel hoop in his hand. No other characters, no text, no border.",
+      "references": [
+        {
+          "path": "assets/masters/barrel-of-trouble/spoon-mended-v1-draft.webp",
+          "sha256": "2e340f9dc2b55b606139c850fe48f97c24ae9c45d8b4d8f4513ab29c227e8981"
+        },
+        {
+          "path": "assets/masters/barrel-of-trouble/title-wide-v1-draft.webp",
+          "sha256": "b5782bf0d99f6738628dbd7e8f3859f4a1f1fa4e9cadd62849cb1ea6f8c57dc5"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hguna91ohocyaxlqvikr8i9.png",
+        "sha256": "aa28bc70aa6e70d977a0beacb0fee7e7a7a2e9663a1f0af0dc4739824ebb2e5b",
+        "dimensions": [
+          1024,
+          768
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-spoon-1-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/spoon-1-v1-draft.webp",
+      "timestamp": "2026-12-23T03:16:14.660Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x768",
+      "prompt": "Edit this picture. Change only the floor: the hole is gone, neatly covered with fresh pale new planks nailed across it, no smoke or glow from below. The toad now kneels on the new planks holding a hammer, proud. Everything else stays exactly as it is: the broken tables, the broken bar, the hole in the ceiling, the soot, the camera and the art style. No text.",
+      "references": [
+        {
+          "path": "assets/masters/barrel-of-trouble/spoon-0-v1-draft.webp",
+          "sha256": "aa28bc70aa6e70d977a0beacb0fee7e7a7a2e9663a1f0af0dc4739824ebb2e5b"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hgunp1qtx0z3l0bvcfqn4k4.png",
+        "sha256": "51bcffb5566a70b9112d2d0c0b9ea4b77f6dc30760d8471c3c332266b0992b44",
+        "dimensions": [
+          1024,
+          768
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-spoon-2-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/spoon-2-v1-draft.webp",
+      "timestamp": "2026-12-23T03:16:14.660Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x768",
+      "prompt": "Edit the first picture. Two things are repaired: the hole in the floor is neatly covered with fresh pale new planks, no smoke or glow, and the two round tables and their stools on the right are whole again as in the second picture. The toad stands beside the tables carrying a stool. Still broken exactly as in the first picture: the split bar on the left with hanging shelves, and the big hole in the ceiling with the night sky. Same camera, same art style. No text.",
+      "references": [
+        {
+          "path": "assets/masters/barrel-of-trouble/spoon-0-v1-draft.webp",
+          "sha256": "aa28bc70aa6e70d977a0beacb0fee7e7a7a2e9663a1f0af0dc4739824ebb2e5b"
+        },
+        {
+          "path": "assets/masters/barrel-of-trouble/spoon-mended-v1-draft.webp",
+          "sha256": "2e340f9dc2b55b606139c850fe48f97c24ae9c45d8b4d8f4513ab29c227e8981"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hgunsavlbabp0s3p9w4hfps.png",
+        "sha256": "c8a6071638657704593d42876c64c875ac2c037b3b7e217892107c853b3fa595",
+        "dimensions": [
+          1024,
+          768
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-spoon-3-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/spoon-3-v1-draft.webp",
+      "timestamp": "2026-12-23T03:16:14.660Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x768",
+      "prompt": "Edit the second picture, keeping its whole bar with bottles, its whole tables and its floor, with fresh pale new planks patched into the middle of the floor. One thing is still broken, exactly as in the first picture: the big ragged hole in the ceiling with snapped beams, night sky and stars, and a little snow falling through it. The toad from the first picture leans on the bar holding up an umbrella. Same camera, same art style. No text.",
+      "references": [
+        {
+          "path": "assets/masters/barrel-of-trouble/spoon-0-v1-draft.webp",
+          "sha256": "aa28bc70aa6e70d977a0beacb0fee7e7a7a2e9663a1f0af0dc4739824ebb2e5b"
+        },
+        {
+          "path": "assets/masters/barrel-of-trouble/spoon-mended-v1-draft.webp",
+          "sha256": "2e340f9dc2b55b606139c850fe48f97c24ae9c45d8b4d8f4513ab29c227e8981"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hgunvrm8az70uuxxm0kunek.png",
+        "sha256": "0987e2b829311241d2cfde1c1faef998bda420450eeff0e70a2f7c6ec5615bff",
+        "dimensions": [
+          1024,
+          768
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-spoon-4-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/spoon-4-v1-draft.webp",
+      "timestamp": "2026-12-23T03:15:31.200Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x768",
+      "prompt": "Keep the exact same tavern room, camera, layout and art style as the first reference, everything whole and mended, now with a happy party in it. The fox, badger, bird bard and small grey wizard mouse from the second reference sit and stand around the tables on the right with tankards, cheering. The toad alchemist from the third reference (olive toad, brass goggles on forehead, scorched apron, bandolier of vials) stands proudly in the middle of the floor with both arms up. One new plank patch in the floor is a slightly different colour. Warm firelight, celebration. No text, no letters, no border.",
+      "references": [
+        {
+          "path": "assets/masters/barrel-of-trouble/spoon-mended-v1-draft.webp",
+          "sha256": "2e340f9dc2b55b606139c850fe48f97c24ae9c45d8b4d8f4513ab29c227e8981"
+        },
+        {
+          "path": "assets/masters/environments/title.png",
+          "sha256": "348354aeb32c7f838d1cc120218343db486b17ffa148c5f8b0b36400158fe6c1"
+        },
+        {
+          "path": "assets/masters/barrel-of-trouble/title-wide-v1-draft.webp",
+          "sha256": "b5782bf0d99f6738628dbd7e8f3859f4a1f1fa4e9cadd62849cb1ea6f8c57dc5"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hguna94eot5ho6kuhfom8ur.png",
+        "sha256": "458c38738dbc4f4f175fae13fc8f79d99951f4f928b70f1955e469209cfbfc08",
+        "dimensions": [
+          1024,
+          768
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-spoon-mended-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/spoon-mended-v1-draft.webp",
+      "timestamp": "2026-12-23T03:13:18.229Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x768",
+      "prompt": "The empty interior of a cosy crooked storybook tavern, in exactly the art style of the first reference: animated-feature look, clean ink outlines, cel shading with soft painterly texture, warm firelight. Straight-on wide view like a stage set, with clearly separated parts: a sturdy wooden bar with shelves of bottles and tankards along the LEFT third; a stone fireplace with a lit fire at the back centre; two round wooden tables with stools on the RIGHT third; a wide open plank floor across the whole foreground centre; big timber roof beams and a complete wooden ceiling with hanging lanterns across the top; a giant crooked wooden spoon hung above the fireplace. Everything whole, polished and in good repair. No people, no animals, no text, no letters, no border.",
+      "references": [
+        {
+          "path": "assets/masters/environments/title.png",
+          "sha256": "348354aeb32c7f838d1cc120218343db486b17ffa148c5f8b0b36400158fe6c1"
+        },
+        {
+          "path": "assets/masters/environments/tavern-1.png",
+          "sha256": "d45d8bff919c6da85f1f5364f76f47dc17ba6ac9da28e1eafb0c3d9df52462e6"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hgumunvsyi2bexbsvxbo4dv.png",
+        "sha256": "2e340f9dc2b55b606139c850fe48f97c24ae9c45d8b4d8f4513ab29c227e8981",
+        "dimensions": [
+          1024,
+          768
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-title-tall-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/title-tall-v1-draft.webp",
+      "timestamp": "2026-12-23T02:50:38.066Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "768x1024",
+      "prompt": "The same scene, character and art style as the reference, recomposed as a tall portrait phone title screen. The toad strides toward us in the centre of the picture, full body visible, his feet no lower than three quarters of the way down, holding up the glowing flask with its lit fuse. Behind him the row of powder barrels explodes in a chain down the vaulted cellar, the small wizard mouse hides behind a crate. The top third is only dark vaulted stone arches and drifting smoke, empty space for a title. The bottom fifth is only empty shadowy flagstone floor for buttons. Full-bleed, no text, no letters, no border.",
+      "references": [
+        {
+          "path": "assets/masters/barrel-of-trouble/title-wide-v1-draft.webp",
+          "sha256": "b5782bf0d99f6738628dbd7e8f3859f4a1f1fa4e9cadd62849cb1ea6f8c57dc5"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hguif95caq9nvfr8oswn1ha.png",
+        "sha256": "048c3e9df10a2f4b8a8e0560a398127d610a0e48d3cbfe2c0bab7c36a9624f2c",
+        "dimensions": [
+          768,
+          1024
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-title-wide-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/title-wide-v1-draft.webp",
+      "timestamp": "2026-12-23T02:49:17.541Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x768",
+      "prompt": "Key art for a storybook arcade game, in exactly the art style of the first and third references: animated-feature look, clean ink outlines, cel shading with soft painterly texture, warm firelight, gold rim light. Scene: a vaulted stone wine cellar deep underground. Boom the alchemist toad from the second reference (olive spotted toad, wide head, brass goggles on forehead, scorched leather apron, bandolier of coloured vials, gloves, boots) stands large on the RIGHT third of the picture, mid-stride toward us, delighted wide toad grin, holding up a round glass flask of glowing orange liquid with a sparking lit fuse, which lights his face. Behind him a long row of oak powder barrels is exploding one after another in a chain, orange fireballs, flying staves, bricks and gold coins, billowing smoke. In the far background a small grey wizard mouse in a blue pointed hat covers their ears behind a crate. The LEFT half is calmer and darker: receding stone arches, shadow and drifting smoke, empty space for a title. Full-bleed, no text, no letters, no border, no logo.",
+      "references": [
+        {
+          "path": "assets/masters/environments/title.png",
+          "sha256": "348354aeb32c7f838d1cc120218343db486b17ffa148c5f8b0b36400158fe6c1"
+        },
+        {
+          "path": "assets/masters/concepts/turnarounds/boom-turnaround-v1-draft.png",
+          "sha256": "9a4e69e7448fbca9c4e1724103c6ac2b76518c7a50da69cafaa0f8bb2c9846c1"
+        },
+        {
+          "path": "assets/masters/crookhaven/title-wide-v1-draft.png",
+          "sha256": "33d8188ba7f76ed3f975949be1f4774964bc983c497fa3597ce359d104aa475e"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hgui5u1p3tgt2600w7iywqu.png",
+        "sha256": "b5782bf0d99f6738628dbd7e8f3859f4a1f1fa4e9cadd62849cb1ea6f8c57dc5",
+        "dimensions": [
+          1024,
+          768
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-vials-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/vials-v1-draft.webp",
+      "timestamp": "2026-12-23T02:50:38.066Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x1024",
+      "prompt": "A 4 by 3 game item sheet (4 columns, 3 rows) of twelve different corked potion bottles in exactly the same hand-inked storybook style as the orange flask in the reference. Each has its own distinct silhouette, colour and contents, no labels. Evenly spaced, same height, nothing overlapping. Row 1: a heart-shaped purple bottle with metal nails and coins stuck to the outside as if magnetised; a pink double bottle, two identical bulbs joined side by side; a tall pale blue frosted bottle with icicles; a rubbery round pink-red bottle bouncing on a spring base. Row 2: a yellow-orange pod-shaped bottle containing four tiny baby flasks; a bright yellow zigzag-shaped bottle with lightning inside; an indigo hourglass-shaped bottle with a swirl of light looping between both halves; a long thin crimson bottle shaped like a spike with an arrow-sharp glass tip on top. Row 3: a stocky cream-peach square bottle with two stubby glass elbow handles sticking out; an olive green crooked bottle dripping oil from a crack; a small brown bottle wearing a tiny scorched leather apron; a green bottle peeking out of a stitched cloth pocket. Perfectly flat solid pure magenta #FF00FF background, no shadows, no text, no letters, no grid lines.",
+      "references": [
+        {
+          "path": "assets/masters/barrel-of-trouble/props-v1-draft.webp",
+          "sha256": "73b4e77944c3b4cac215bf6fddca680e1fff75bb5623995bc8afd1a2e63b0118"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hguif8qm12nup0cd0medy0t.png",
+        "sha256": "997c139b1f54aee97875cd6445b386afdc3c8727c1b96a23337f241b0f444fca",
+        "dimensions": [
+          1024,
+          1024
+        ]
+      }
+    },
+    {
+      "assetId": "asset.barrel-of-trouble-master-walls-v1-draft",
+      "path": "assets/masters/barrel-of-trouble/walls-v1-draft.webp",
+      "timestamp": "2026-12-23T02:49:17.541Z",
+      "provider": "Google Gemini API via Bash.tv",
+      "model": "gemini-3-pro-image",
+      "size": "1024x1024",
+      "prompt": "Game texture sheet made of four full-width horizontal strips of exactly equal height stacked from top to bottom, each strip filling the full width edge to edge, hand-inked storybook gouache style matching the reference. Strip 1: the front face of a sturdy cellar wall of big warm brown-grey stone blocks, a heavy lighter coping stone course along its top edge, moss and shadow along its base, inked outlines. Strip 2: the front face of a weak crumbling wall of pale sandy bricks, same coping on top, covered with big obvious black cracks, missing bricks and rubble at the base. Strip 3: the flat top of the same stone wall seen from straight above, dark slate-plum cobbled stones, quiet and low contrast. Strip 4: front face of an old ivy-covered greenish stone wall with the same coping. Every strip tiles left to right. Even lighting. No text, no objects, no gaps between strips.",
+      "references": [
+        {
+          "path": "assets/masters/crookhaven/walls-v1-draft.png",
+          "sha256": "efc27096fee4c509443148ac3a8cd108d05443581e96c01150b0de5a476ac0d3"
+        }
+      ],
+      "originalPng": {
+        "url": "https://user-uploads.bashcdn.com/agent-generated/03hgui5t4qk1a39159l4rjyq0.png",
+        "sha256": "76a645cf9d27f92c863431f14a02643db99c6195fcfd908f2643681656d5d072",
+        "dimensions": [
+          1024,
+          1024
+        ]
+      }
+    },
+    {
+      "path": "assets/web/barrel-of-trouble/title/title-wide.webp",
+      "timestamp": "2026-12-23T03:00:06.349Z",
+      "provider": "fal via Bash.tv",
+      "model": "fal-ai/seedvr/upscale/image",
+      "parameters": {
+        "upscale_factor": 2
+      },
+      "references": [
+        {
+          "path": "assets/masters/barrel-of-trouble/title-wide-v1-draft.webp"
+        }
+      ],
+      "note": "Enlarged only; no prompt."
+    },
+    {
+      "path": "assets/web/barrel-of-trouble/title/title-tall.webp",
+      "timestamp": "2026-12-23T03:00:06.349Z",
+      "provider": "fal via Bash.tv",
+      "model": "fal-ai/seedvr/upscale/image",
+      "parameters": {
+        "upscale_factor": 2
+      },
+      "references": [
+        {
+          "path": "assets/masters/barrel-of-trouble/title-tall-v1-draft.webp"
+        }
+      ],
+      "note": "Enlarged only; no prompt."
+    }
+  ]
+}

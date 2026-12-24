@@ -13,5 +13,8 @@ const factions=new Set(w.factions.map(x=>x.id));for(const target of Object.value
 const assets=new Map(a.assets.map(x=>[x.path,x]));
 for(const x of c.playable)for(const p of Object.values(x.art.portraits))for(const f of [p.master,p.web])if(!assets.has(f))errors.push('Missing portrait manifest entry '+f);
 for(const x of a.assets){const f=path.resolve(root,x.path);if(!f.startsWith(root+path.sep)||!fs.existsSync(f)){errors.push('Missing/unsafe asset '+x.path);continue}const b=fs.readFileSync(f);if(x.bytes!==b.length)errors.push('Size mismatch '+x.path);if(x.sha256&&crypto.createHash('sha256').update(b).digest('hex')!==x.sha256)errors.push('Checksum mismatch '+x.path)}
+for(const x of a.assets)if(!a.kinds?.[x.kind]||!x.label)errors.push('Missing kind or label '+x.path);
+for(const x of a.assets)for(const id of x.characters||[])if(id.startsWith('char.')&&!chars.has(id))errors.push('Unknown character '+id+' on '+x.path);
+for(const x of a.assets)if((x.license==='CC0-1.0')!==(x.rights_status==='cc0'))errors.push('License and rights status disagree '+x.path);
 if(a.count!==a.assets.length)errors.push('Asset count mismatch');
 if(errors.length){console.error(errors.join('\n'));process.exitCode=1}else console.log('Validated '+chars.size+' characters, '+d.relationships.length+' relationships, '+a.assets.length+' assets.');

@@ -36,5 +36,10 @@
   "writing": "canon/proposals/light-fingers-writing.json",
   "art": "style/light-fingers/README.md",
   "record": "games/LIGHT_FINGERS.md",
-  "notes": "Game code and player records are kept with the game, not in this kit."
+  "notes": "Game code and player records are kept with the game, not in this kit.",
+  "ideas": {
+    "used": [],
+    "changed": [],
+    "skipped": []
+  }
 }

@@ -36,5 +36,15 @@
   "proposals": "canon/proposals/crookhaven-couriers.md",
   "writing": "canon/proposals/crookhaven-couriers-writing.json",
   "art": "style/crookhaven/README.md",
-  "notes": "Game code, puzzles and player records are kept with the game, not in this kit."
+  "notes": "Game code, puzzles and player records are kept with the game, not in this kit.",
+  "ideas": {
+    "used": [
+      {
+        "id": "rel.squeak-brick",
+        "note": "The same friendship as The Late Mr. Tuttle."
+      }
+    ],
+    "changed": [],
+    "skipped": []
+  }
 }
