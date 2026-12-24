@@ -2,7 +2,9 @@
 
 A shared box of characters, places, ideas, writing and art for making new games in the world of Honor Among Thieves. Take what helps, change it, leave the rest, and put something back if you like.
 
-**The eight characters stay recognizable. Everything else is open.**
+**It is made to be remixed.** Honor Among Thieves was inspired by Dom Hofmann's work from the 2021 era, including Blitmap, Loot and Corruptions. Build on it, and profit from what you build.
+
+**In games that belong to this world, the eight characters stay recognizable. Everything else is open.**
 
 ## Pick what you need
 | I want to | Go to |
@@ -27,9 +29,9 @@ A shared box of characters, places, ideas, writing and art for making new games 
 The original [audit](UNIVERSE_AUDIT.md), [character registry](CHARACTERS.json), [world registry](WORLD.json), source and reference history are preserved. Proposed development fields are separate from shipped facts. Check the kit with `node tools/validate-universe.mjs` and `node tools/build-library.mjs --check` in a full checkout.
 
 ## Rights
-**The characters, lore and writing are CC0: free for anyone to use, change and sell.** Pictures, music and code are not included yet. [See exactly what is covered](LICENSE.md).
+**The characters, lore, writing and 526 pictures are CC0. Remix them, sell what you make, and don't ask first.** Logos, screenshots, the roses, music and code are not included. [See exactly what is covered](LICENSE.md).
 
-Fonts: SIL OFL (assets/licenses). Blitmap #1 Rose: CC0; the tribute remains specific to the original game. Original title artwork and The Rogue's Waltz: owner-confirmed for franchise use (see CON-15/16 in decision log). Other generated art has per-file provenance and outstanding provider-term checks as applicable. [Asset manifest](ASSET_MANIFEST.json).
+Fonts use the SIL Open Font License. The Blitmap rose is already CC0 from its creator; its place in the original game is a personal tribute. Every file's origin and fingerprint are in the [asset manifest](ASSET_MANIFEST.json).
 
 ## Visual worldbuilding v0.2 (development)
 - [Eight character model sheets](style/characters/README.md)

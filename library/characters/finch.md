@@ -39,7 +39,7 @@ Optional. Use them, change them or leave them.
 | LF-05 | Finch has a rival: a raccoon in a green hood. | Light Fingers | Any game | Not yet |
 
 ## Pictures
-**Words are free for anyone to use. Pictures and music are not openly licensed yet.** See [what you can use](../../LICENSE.md). Start new art from the reference drawing, never from words alone.
+**Free for anyone to use, change and sell,** except pictures marked *not included*. See [what you can use](../../LICENSE.md). Start new art from the reference drawing, never from words alone.
 
 **Reference drawings** · draft
 

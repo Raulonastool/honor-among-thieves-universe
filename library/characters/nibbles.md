@@ -35,7 +35,7 @@ Optional. Use them, change them or leave them.
 | CC-07 | Weekday regulars: the Spoon on Monday, Finch Tuesday, Nibbles Wednesday, Boom Thursday, Mags Friday, Pip Saturday, Velvet Sunday. | Crookhaven Couriers | Best kept to this game | Not yet |
 
 ## Pictures
-**Words are free for anyone to use. Pictures and music are not openly licensed yet.** See [what you can use](../../LICENSE.md). Start new art from the reference drawing, never from words alone.
+**Free for anyone to use, change and sell,** except pictures marked *not included*. See [what you can use](../../LICENSE.md). Start new art from the reference drawing, never from words alone.
 
 **Reference drawings** · draft
 

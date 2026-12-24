@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "date": "2026-12-24",
+  "decisions": [
+    {
+      "id": "CON-23",
+      "decision": "526 pictures are dedicated to the public domain under CC0 1.0. They are the files whose license is CC0-1.0 in ASSET_MANIFEST.json. Remixing and selling are encouraged.",
+      "status": "established",
+      "basis": "Direct Raul owner confirmation in conversation, after reviewing both picture lists and the tool terms."
+    },
+    {
+      "id": "CON-24",
+      "decision": "28 pictures are not included: 13 logos and app icons, 8 screenshots, and 7 files showing the roses or the original title painting. Music and code are not included.",
+      "status": "established",
+      "basis": "Direct Raul owner confirmation in conversation."
+    }
+  ],
+  "leftOut": {
+    "Screenshots": [
+      "assets/web/light-fingers/screens/title.webp",
+      "assets/web/light-fingers/screens/street.webp",
+      "assets/web/barrel-of-trouble/screens/title.webp",
+      "assets/web/barrel-of-trouble/screens/opening.webp",
+      "assets/web/barrel-of-trouble/screens/lab-phone.webp",
+      "assets/web/barrel-of-trouble/screens/lab.webp",
+      "assets/web/barrel-of-trouble/screens/cellars.webp",
+      "assets/web/barrel-of-trouble/screens/results.webp"
+    ],
+    "The roses, and the title painting with the framed rose": [
+      "assets/masters/alternates/rose-b.png",
+      "assets/masters/environments/title.png",
+      "assets/masters/treasures/rose.png",
+      "assets/web/art/title-sm.webp",
+      "assets/web/art/title.webp",
+      "assets/web/blitmap/rose-1.svg",
+      "assets/web/loot/rose.webp"
+    ],
+    "Logos and app icons": [
+      "assets/masters/icon.png",
+      "assets/masters/itch-cover.png",
+      "assets/masters/thumbnail.png",
+      "assets/masters/alternates/icon-alt2.png",
+      "assets/masters/alternates/icon-alt3.png",
+      "assets/web/emblem.webp",
+      "assets/web/favicon.svg",
+      "assets/masters/light-fingers/logo-v1-draft.webp",
+      "assets/web/light-fingers/town/logo.webp",
+      "assets/masters/barrel-of-trouble/icon-v1-draft.webp",
+      "assets/masters/barrel-of-trouble/logo-v1-draft.webp",
+      "assets/web/barrel-of-trouble/title/logo.webp",
+      "assets/web/barrel-of-trouble/title/icon.webp"
+    ]
+  }
+}

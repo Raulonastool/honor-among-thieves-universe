@@ -3,7 +3,7 @@
 
 Pieces to build with, sorted by what they are instead of which game made them.
 
-**Words are free for anyone to use. Pictures and music are not openly licensed yet.** See [what you can use](../LICENSE.md).
+**Free for anyone to use, change and sell,** except pictures marked *not included*. See [what you can use](../LICENSE.md).
 
 ## Characters
 Each page has what to keep the same, how they talk, and every picture of them alone.
@@ -20,13 +20,13 @@ Each page has what to keep the same, how they talk, and every picture of them al
 | [Places](places.md) | 30 buildings, rooms and views |
 | [Objects and items](objects-and-items.md) | 75 objects and 59 items |
 | [Surfaces, interface and titles](surfaces-and-interface.md) | 16 textures, 15 icons and emblems, and title art |
-| Music | [The Rogue's Waltz](../assets/web/audio/rogues-waltz.mp3) and its [midnight version](../assets/web/audio/rogues-waltz-midnight-v1.mp3) |
+| Music (*not included*) | [The Rogue's Waltz](../assets/web/audio/rogues-waltz.mp3) and its [midnight version](../assets/web/audio/rogues-waltz-midnight-v1.mp3) |
 
 **What the labels mean:** *approved* means Raul has approved the art. *Draft* means he hasn't yet. *Original* means it came with the original game or has no review recorded.
 
 ## For bots
 - [ideas.json](ideas.json): every idea, where it started and who used, changed or skipped it.
-- [ASSET_MANIFEST.json](../ASSET_MANIFEST.json): every file. Filter by `kind`, `characters`, `locations`, `transparent` and `approval_status`.
+- [ASSET_MANIFEST.json](../ASSET_MANIFEST.json): every file. Filter by `kind`, `characters`, `locations`, `transparent`, `license` and `approval_status`.
 - Animation strips and source paintings are in the manifest but not shown on these pages. The [art kits](../style/README.md) describe frame sizes.
 
 [Add something](../CONTRIBUTING.md)

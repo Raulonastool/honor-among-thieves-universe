@@ -39,7 +39,7 @@ function grid(list,base,w=90,cols=6){
   let s='';const by={};for(const a of list)(by[home(a)+'|'+status(a)]??=[]).push(a);
   const rank=k=>k.startsWith('Reference')?0:k.startsWith('Honor')?1:k.startsWith('Older')?3:2;
   for(const [k,v] of Object.entries(by).sort((a,b)=>rank(a[0])-rank(b[0]))){const [g,st]=k.split('|');s+=`\n**${g}** · ${st}\n\n|${'   |'.repeat(cols)}\n|${'---|'.repeat(cols)}\n`;
-    for(let i=0;i<v.length;i+=cols){const r=v.slice(i,i+cols);s+='| '+r.map(a=>`<a href="${base+a.path}"><img src="${base+a.path}" width="${w}" alt="${esc(a.label)}"></a><br>${esc(a.label)}`).join(' | ')+' |'+'  |'.repeat(cols-r.length)+'\n'}}
+    for(let i=0;i<v.length;i+=cols){const r=v.slice(i,i+cols);s+='| '+r.map(a=>`<a href="${base+a.path}"><img src="${base+a.path}" width="${w}" alt="${esc(a.label)}"></a><br>${esc(a.label)}${a.license==='CC0-1.0'?'':'<br>*not included*'}`).join(' | ')+' |'+'  |'.repeat(cols-r.length)+'\n'}}
   return s||'\nNothing yet.\n';
 }
 const pic=a=>/\.(webp|png|svg)$/.test(a.path);
@@ -48,7 +48,7 @@ const A=(k,f=()=>1)=>M.assets.filter(a=>a.kind===k&&pic(a)&&isWeb(a)&&f(a));
 const names=a=>a.map(x=>gname[x.game]||x.game).join(', ');
 const heard=i=>[i.used.length&&'Used by '+names(i.used),...i.changed.map(x=>`Changed in ${gname[x.game]}: ${x.note}`),...i.skipped.map(x=>`Skipped by ${gname[x.game]}: ${x.note}`)].filter(Boolean).join('<br>')||'Not yet';
 const table=l=>`| ID | Idea | Started in | Use it in | Picked up since |\n|---|---|---|---|---|\n`+l.map(i=>`| ${i.id} | ${i.idea} | ${gname[i.from]||i.from} | ${i.suggestedUse} | ${heard(i)} |`).join('\n')+'\n';
-const RIGHTS=b=>`**Words are free for anyone to use. Pictures and music are not openly licensed yet.** See [what you can use](${b}LICENSE.md).`;
+const RIGHTS=b=>`**Free for anyone to use, change and sell,** except pictures marked *not included*. See [what you can use](${b}LICENSE.md).`;
 
 // One page per character
 for(const c of C){
@@ -130,13 +130,13 @@ Each page has what to keep the same, how they talk, and every picture of them al
 | [Places](places.md) | ${cnt('place')} buildings, rooms and views |
 | [Objects and items](objects-and-items.md) | ${cnt('object')} objects and ${cnt('item')} items |
 | [Surfaces, interface and titles](surfaces-and-interface.md) | ${cnt('surface')} textures, ${cnt('interface')} icons and emblems, and title art |
-| Music | [The Rogue's Waltz](../assets/web/audio/rogues-waltz.mp3) and its [midnight version](../assets/web/audio/rogues-waltz-midnight-v1.mp3) |
+| Music (*not included*) | [The Rogue's Waltz](../assets/web/audio/rogues-waltz.mp3) and its [midnight version](../assets/web/audio/rogues-waltz-midnight-v1.mp3) |
 
 **What the labels mean:** *approved* means Raul has approved the art. *Draft* means he hasn't yet. *Original* means it came with the original game or has no review recorded.
 
 ## For bots
 - [ideas.json](ideas.json): every idea, where it started and who used, changed or skipped it.
-- [ASSET_MANIFEST.json](../ASSET_MANIFEST.json): every file. Filter by \`kind\`, \`characters\`, \`locations\`, \`transparent\` and \`approval_status\`.
+- [ASSET_MANIFEST.json](../ASSET_MANIFEST.json): every file. Filter by \`kind\`, \`characters\`, \`locations\`, \`transparent\`, \`license\` and \`approval_status\`.
 - Animation strips and source paintings are in the manifest but not shown on these pages. The [art kits](../style/README.md) describe frame sizes.
 
 [Add something](../CONTRIBUTING.md)

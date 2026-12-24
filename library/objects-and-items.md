@@ -3,7 +3,7 @@
 
 Props to fill a room, and things to carry, steal or drink.
 
-**Words are free for anyone to use. Pictures and music are not openly licensed yet.** See [what you can use](../LICENSE.md).
+**Free for anyone to use, change and sell,** except pictures marked *not included*. See [what you can use](../LICENSE.md).
 
 ## Objects
 
@@ -48,7 +48,7 @@ Props to fill a room, and things to carry, steal or drink.
 |   |   |   |   |   |   |
 |---|---|---|---|---|---|
 | <a href="../assets/web/loot/boots.webp"><img src="../assets/web/loot/boots.webp" width="80" alt="Boots"></a><br>Boots | <a href="../assets/web/loot/bread.webp"><img src="../assets/web/loot/bread.webp" width="80" alt="Bread"></a><br>Bread | <a href="../assets/web/loot/crown.webp"><img src="../assets/web/loot/crown.webp" width="80" alt="Crown"></a><br>Crown | <a href="../assets/web/loot/dagger.webp"><img src="../assets/web/loot/dagger.webp" width="80" alt="Dagger"></a><br>Dagger | <a href="../assets/web/loot/goblet.webp"><img src="../assets/web/loot/goblet.webp" width="80" alt="Goblet"></a><br>Goblet | <a href="../assets/web/loot/hourglass.webp"><img src="../assets/web/loot/hourglass.webp" width="80" alt="Hourglass"></a><br>Hourglass |
-| <a href="../assets/web/loot/rock.webp"><img src="../assets/web/loot/rock.webp" width="80" alt="Rock"></a><br>Rock | <a href="../assets/web/loot/rose.webp"><img src="../assets/web/loot/rose.webp" width="80" alt="Rose"></a><br>Rose | <a href="../assets/web/loot/sword.webp"><img src="../assets/web/loot/sword.webp" width="80" alt="Sword"></a><br>Sword |  |  |  |
+| <a href="../assets/web/loot/rock.webp"><img src="../assets/web/loot/rock.webp" width="80" alt="Rock"></a><br>Rock | <a href="../assets/web/loot/rose.webp"><img src="../assets/web/loot/rose.webp" width="80" alt="Rose"></a><br>Rose<br>*not included* | <a href="../assets/web/loot/sword.webp"><img src="../assets/web/loot/sword.webp" width="80" alt="Sword"></a><br>Sword |  |  |  |
 
 **Light Fingers** · draft
 

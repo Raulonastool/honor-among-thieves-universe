@@ -59,5 +59,6 @@ The first rebuilds the pages in `library/`. Please don't edit those by hand.
 
 ## Rights
 - **Only add work that is yours to give.** Words added to `canon/`, `games/` and `style/` become free for anyone to use, and that cannot be undone.
-- **Pictures are not openly licensed yet.** [See what is covered](LICENSE.md).
+- **Pictures are free too, once you mark them.** Set `"license": "CC0-1.0"` and `"rights_status": "cc0"` on art you are happy to give away. That also cannot be undone. Check the terms of any tool you used first.
+- You can sell what you make with this kit. [See what is covered](LICENSE.md).
 - Leave out player names, scores, private messages and keys.

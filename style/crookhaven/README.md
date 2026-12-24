@@ -1,6 +1,6 @@
 # Crookhaven art kit
 
-**Art from Crookhaven Couriers, approved by Raul on 22 December 2026.** **The pictures are not CC0;** see [what the license covers](../../LICENSE.md). They are prepared for games in this franchise: the pieces have clear backgrounds and share one ink-and-watercolor style (tier B).
+**Art from Crookhaven Couriers, approved by Raul on 22 December 2026.** **The pictures are CC0, so anyone can use them.** See [what the license covers](../../LICENSE.md). The pieces have clear backgrounds and share one ink-and-watercolor style (tier B).
 
 [Prompts and references](generation.json) • [Proposals](../../canon/proposals/crookhaven-couriers.md) • Full-size originals in `assets/masters/crookhaven/`
 

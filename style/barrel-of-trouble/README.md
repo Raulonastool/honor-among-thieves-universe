@@ -1,6 +1,6 @@
 # Barrel of Trouble art kit
 
-**Draft, for Raul's review. The pictures are not CC0;** see [what the license covers](../../LICENSE.md). Game pieces have a clear background unless noted. Most were painted from masters in this kit; the plain floor and ice textures were made from words alone.
+**Draft, for Raul's review. The pictures are CC0, so anyone can use them,** except the logos, icons and screenshots. See [what the license covers](../../LICENSE.md). Game pieces have a clear background unless noted. Most were painted from masters in this kit; the plain floor and ice textures were made from words alone.
 
 [Generation record, with every exact prompt](generation.json) • [Proposals](../../canon/proposals/barrel-of-trouble.md) • Source paintings in `assets/masters/barrel-of-trouble/`
 

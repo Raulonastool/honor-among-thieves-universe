@@ -3,7 +3,7 @@
 
 Floors, walls, icons and title art.
 
-**Words are free for anyone to use. Pictures and music are not openly licensed yet.** See [what you can use](../LICENSE.md).
+**Free for anyone to use, change and sell,** except pictures marked *not included*. See [what you can use](../LICENSE.md).
 
 ## Surfaces
 
@@ -34,7 +34,7 @@ Floors, walls, icons and title art.
 |   |   |   |   |   |   |
 |---|---|---|---|---|---|
 | <a href="../assets/vector/icons/coin.svg"><img src="../assets/vector/icons/coin.svg" width="70" alt="Coin"></a><br>Coin | <a href="../assets/vector/icons/forfeit.svg"><img src="../assets/vector/icons/forfeit.svg" width="70" alt="Forfeit"></a><br>Forfeit | <a href="../assets/vector/icons/guard.svg"><img src="../assets/vector/icons/guard.svg" width="70" alt="Guard"></a><br>Guard | <a href="../assets/vector/icons/help.svg"><img src="../assets/vector/icons/help.svg" width="70" alt="Help"></a><br>Help | <a href="../assets/vector/icons/paw.svg"><img src="../assets/vector/icons/paw.svg" width="70" alt="Paw"></a><br>Paw | <a href="../assets/vector/icons/seal.svg"><img src="../assets/vector/icons/seal.svg" width="70" alt="Seal"></a><br>Seal |
-| <a href="../assets/vector/icons/shield.svg"><img src="../assets/vector/icons/shield.svg" width="70" alt="Shield"></a><br>Shield | <a href="../assets/vector/icons/sound_off.svg"><img src="../assets/vector/icons/sound_off.svg" width="70" alt="Sound off"></a><br>Sound off | <a href="../assets/vector/icons/sound_on.svg"><img src="../assets/vector/icons/sound_on.svg" width="70" alt="Sound on"></a><br>Sound on | <a href="../assets/vector/icons/steal.svg"><img src="../assets/vector/icons/steal.svg" width="70" alt="Steal"></a><br>Steal | <a href="../assets/web/emblem.webp"><img src="../assets/web/emblem.webp" width="70" alt="Emblem"></a><br>Emblem | <a href="../assets/web/favicon.svg"><img src="../assets/web/favicon.svg" width="70" alt="Favicon"></a><br>Favicon |
+| <a href="../assets/vector/icons/shield.svg"><img src="../assets/vector/icons/shield.svg" width="70" alt="Shield"></a><br>Shield | <a href="../assets/vector/icons/sound_off.svg"><img src="../assets/vector/icons/sound_off.svg" width="70" alt="Sound off"></a><br>Sound off | <a href="../assets/vector/icons/sound_on.svg"><img src="../assets/vector/icons/sound_on.svg" width="70" alt="Sound on"></a><br>Sound on | <a href="../assets/vector/icons/steal.svg"><img src="../assets/vector/icons/steal.svg" width="70" alt="Steal"></a><br>Steal | <a href="../assets/web/emblem.webp"><img src="../assets/web/emblem.webp" width="70" alt="Emblem"></a><br>Emblem<br>*not included* | <a href="../assets/web/favicon.svg"><img src="../assets/web/favicon.svg" width="70" alt="Favicon"></a><br>Favicon<br>*not included* |
 | <a href="../assets/web/emblems/guard.webp"><img src="../assets/web/emblems/guard.webp" width="70" alt="Guard"></a><br>Guard | <a href="../assets/web/emblems/help.webp"><img src="../assets/web/emblems/help.webp" width="70" alt="Help"></a><br>Help | <a href="../assets/web/emblems/steal.webp"><img src="../assets/web/emblems/steal.webp" width="70" alt="Steal"></a><br>Steal |  |  |  |
 
 ## Titles
@@ -43,7 +43,7 @@ Floors, walls, icons and title art.
 
 |   |   |   |   |
 |---|---|---|---|
-| <a href="../assets/web/art/title-sm.webp"><img src="../assets/web/art/title-sm.webp" width="160" alt="Title sm"></a><br>Title sm | <a href="../assets/web/art/title.webp"><img src="../assets/web/art/title.webp" width="160" alt="Title"></a><br>Title |  |  |
+| <a href="../assets/web/art/title-sm.webp"><img src="../assets/web/art/title-sm.webp" width="160" alt="Title sm"></a><br>Title sm<br>*not included* | <a href="../assets/web/art/title.webp"><img src="../assets/web/art/title.webp" width="160" alt="Title"></a><br>Title<br>*not included* |  |  |
 
 **The Late Mr. Tuttle** · draft
 
@@ -61,13 +61,13 @@ Floors, walls, icons and title art.
 
 |   |   |   |   |
 |---|---|---|---|
-| <a href="../assets/web/light-fingers/town/logo.webp"><img src="../assets/web/light-fingers/town/logo.webp" width="160" alt="Logo"></a><br>Logo | <a href="../assets/web/light-fingers/screens/title.webp"><img src="../assets/web/light-fingers/screens/title.webp" width="160" alt="Title"></a><br>Title |  |  |
+| <a href="../assets/web/light-fingers/town/logo.webp"><img src="../assets/web/light-fingers/town/logo.webp" width="160" alt="Logo"></a><br>Logo<br>*not included* | <a href="../assets/web/light-fingers/screens/title.webp"><img src="../assets/web/light-fingers/screens/title.webp" width="160" alt="Title"></a><br>Title<br>*not included* |  |  |
 
 **Barrel of Trouble** · draft
 
 |   |   |   |   |
 |---|---|---|---|
-| <a href="../assets/web/barrel-of-trouble/title/title-wide.webp"><img src="../assets/web/barrel-of-trouble/title/title-wide.webp" width="160" alt="Title wide"></a><br>Title wide | <a href="../assets/web/barrel-of-trouble/title/title-tall.webp"><img src="../assets/web/barrel-of-trouble/title/title-tall.webp" width="160" alt="Title tall"></a><br>Title tall | <a href="../assets/web/barrel-of-trouble/title/logo.webp"><img src="../assets/web/barrel-of-trouble/title/logo.webp" width="160" alt="Logo"></a><br>Logo | <a href="../assets/web/barrel-of-trouble/title/icon.webp"><img src="../assets/web/barrel-of-trouble/title/icon.webp" width="160" alt="Icon"></a><br>Icon |
-| <a href="../assets/web/barrel-of-trouble/screens/title.webp"><img src="../assets/web/barrel-of-trouble/screens/title.webp" width="160" alt="Title"></a><br>Title |  |  |  |
+| <a href="../assets/web/barrel-of-trouble/title/title-wide.webp"><img src="../assets/web/barrel-of-trouble/title/title-wide.webp" width="160" alt="Title wide"></a><br>Title wide | <a href="../assets/web/barrel-of-trouble/title/title-tall.webp"><img src="../assets/web/barrel-of-trouble/title/title-tall.webp" width="160" alt="Title tall"></a><br>Title tall | <a href="../assets/web/barrel-of-trouble/title/logo.webp"><img src="../assets/web/barrel-of-trouble/title/logo.webp" width="160" alt="Logo"></a><br>Logo<br>*not included* | <a href="../assets/web/barrel-of-trouble/title/icon.webp"><img src="../assets/web/barrel-of-trouble/title/icon.webp" width="160" alt="Icon"></a><br>Icon<br>*not included* |
+| <a href="../assets/web/barrel-of-trouble/screens/title.webp"><img src="../assets/web/barrel-of-trouble/screens/title.webp" width="160" alt="Title"></a><br>Title<br>*not included* |  |  |  |
 
 [Back to the library](README.md)

@@ -3,7 +3,7 @@
 
 Buildings, rooms and views.
 
-**Words are free for anyone to use. Pictures and music are not openly licensed yet.** See [what you can use](../LICENSE.md).
+**Free for anyone to use, change and sell,** except pictures marked *not included*. See [what you can use](../LICENSE.md).
 
 ## Places
 
