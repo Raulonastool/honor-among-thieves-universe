@@ -20,5 +20,10 @@
     "item.hourglass"
   ],
   "runtime": "independent",
-  "notes": "Playable: the opening, the locked room, Finch and Velvet. All new lore is proposed. The solution is withheld from this public repository."
+  "notes": "Playable: the opening, the locked room, Finch and Velvet. All new lore is proposed. The solution is withheld from this public repository.",
+  "ideas": {
+    "used": [],
+    "changed": [],
+    "skipped": []
+  }
 }

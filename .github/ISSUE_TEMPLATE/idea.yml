@@ -1,0 +1,28 @@
+name: Share an idea
+description: A person, place, creature, object, rule or story for anyone to use
+title: "Idea: "
+body:
+  - type: textarea
+    attributes:
+      label: What is the idea?
+      description: One or two plain sentences are enough.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Does it build on anything?
+      description: A character, a place or an idea number such as BT-03. Leave blank if it is new.
+  - type: dropdown
+    attributes:
+      label: Does it give away a story?
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Sharing
+      options:
+        - label: This is my own work, and I'm happy for the words to be free for anyone to use (CC0). This can't be undone.
+          required: true

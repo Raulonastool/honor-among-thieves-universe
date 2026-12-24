@@ -2,7 +2,9 @@
 
 **This is an [open-ended universe](canon/OPEN_UNIVERSE.md).** Invent freely inside your game, and choose whatever is the most fun. Contradictions are fine. `proposed` means "free to use, not required". Ask only about the eight characters, the tributes or rights.
 
-**Read first:** [canon governance](canon/README.md) and [decisions](canon/decisions/2026-12-21-franchise-foundation.json), then the [world bible](canon/WORLD_BIBLE.md), [character bible](canon/CHARACTER_BIBLE.md), [visual sheets](style/characters/README.md), root registries and art direction. The original audit is historical evidence.
+**Find things in [the library](library/README.md).** Read the page for every character you use. Look through [ideas.json](library/ideas.json) before inventing something similar, and filter [ASSET_MANIFEST.json](ASSET_MANIFEST.json) by `kind` and `characters` before making new art.
+
+**Then read:** [canon governance](canon/README.md) and [decisions](canon/decisions/2026-12-21-franchise-foundation.json), then the [world bible](canon/WORLD_BIBLE.md), [character bible](canon/CHARACTER_BIBLE.md), [visual sheets](style/characters/README.md), root registries and art direction. The original audit is historical evidence.
 
 ## Rules
 1. **Label new lore `proposed` when you add it to this kit.** It is optional: use it, change it or skip it. See [how something becomes canon](canon/README.md#how-something-becomes-canon).
@@ -48,10 +50,12 @@ Always attach a master from `assets/masters/`. Never prompt a known character fr
 - Flagship characters have no mechanical powers by design. Spin-offs may propose game-specific abilities without silently canonizing them.
 
 ## Asset naming
-`<character>-<expression>.png`, lowercase. Expressions: `neutral`, `smug`, `shocked`, `angry`. Add every new file to the manifest with origin and licence.
+`<character>-<expression>.png`, lowercase. Expressions: `neutral`, `smug`, `shocked`, `angry`. Add every new file to the manifest with its origin, licence, `kind` and `label`. The kinds are listed at the end of the manifest.
 
 ## Starter prompt for a new space
-> Build a new game in the Honor Among Thieves universe. First read UNIVERSE_AUDIT.md, AGENT_GUIDELINES.md, ART_DIRECTION.md and CHARACTERS.json from the attached kit. Treat "established" facts as fixed, list any conflict that affects this game before building, and label new lore as proposed. The game is: [idea].
+> Build a new game in the Honor Among Thieves universe: https://github.com/Raulonastool/honor-among-thieves-universe. Read AGENT_GUIDELINES.md, canon/OPEN_UNIVERSE.md and library/README.md, then the library page for each character in the game. Keep the eight characters recognizable. Use, change or skip any other idea, and invent your own. Reuse existing art where it fits. When the game is playable, offer to send its new ideas and art back by following CONTRIBUTING.md. The game is: [idea].
 
 ## New game handoff
+**Follow [Contributing](CONTRIBUTING.md).** Record which ideas the game used, changed or skipped, sort the art by what it shows, then run `node tools/build-library.mjs`. Do not edit the pages in `library/` by hand.
+
 Pin an approved kit release/commit and record required character, item and asset IDs in a game manifest. Copy approved assets into the build. Keep game code and user data separate. Share new ideas via a review branch, including evidence and visual provenance; no live game changes from this kit. Do not treat a proposed relationship or body drawing as fixed history. Use `node tools/validate-universe.mjs` in a full checkout. See [roadmap](games/ROADMAP.md).

@@ -34,5 +34,23 @@
   "writing": "canon/proposals/barrel-of-trouble-writing.json",
   "art": "style/barrel-of-trouble/README.md",
   "record": "games/BARREL_OF_TROUBLE.md",
-  "notes": "Game code and player records are kept with the game, not in this kit."
+  "notes": "Game code and player records are kept with the game, not in this kit.",
+  "ideas": {
+    "used": [],
+    "changed": [
+      {
+        "id": "item.boots",
+        "note": "They only make Boom fast. They do not go two ways at once."
+      },
+      {
+        "id": "item.goblet",
+        "note": "It makes the next flask bigger. Nobody drinks from it."
+      },
+      {
+        "id": "item.hourglass",
+        "note": "It stops everything for six seconds, once."
+      }
+    ],
+    "skipped": []
+  }
 }

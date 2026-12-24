@@ -1,0 +1,22 @@
+name: I used, changed or skipped something
+description: Tell other makers what you did with an idea or some art
+title: "Used in: "
+body:
+  - type: input
+    attributes:
+      label: What are you making?
+      description: Its name, and a link if you have one.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What did you use, change or skip?
+      description: Idea numbers help, such as LF-07. If you changed or skipped something, say how or why.
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Sharing
+      options:
+        - label: This is my own work, and I'm happy for the words to be free for anyone to use (CC0). This can't be undone.
+          required: true

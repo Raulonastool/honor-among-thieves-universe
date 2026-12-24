@@ -19,7 +19,9 @@
       "characters": [],
       "items": [],
       "purpose": "Licence",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "font",
+      "label": "Ofl alegreya"
     },
     {
       "id": "asset.licenses-ofl-caveat-txt",
@@ -33,7 +35,9 @@
       "characters": [],
       "items": [],
       "purpose": "Licence",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "font",
+      "label": "Ofl caveat"
     },
     {
       "id": "asset.licenses-ofl-imfellenglish-txt",
@@ -47,7 +51,9 @@
       "characters": [],
       "items": [],
       "purpose": "Licence",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "font",
+      "label": "Ofl imfellenglish"
     },
     {
       "id": "asset.licenses-ofl-imfellenglishsc-txt",
@@ -61,7 +67,9 @@
       "characters": [],
       "items": [],
       "purpose": "Licence",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "font",
+      "label": "Ofl imfellenglishsc"
     },
     {
       "id": "asset.licenses-ofl-unifrakturmaguntia-txt",
@@ -75,7 +83,9 @@
       "characters": [],
       "items": [],
       "purpose": "Licence",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "font",
+      "label": "Ofl unifrakturmaguntia"
     },
     {
       "id": "asset.masters-icon-png",
@@ -95,7 +105,10 @@
       "characters": [],
       "items": [],
       "purpose": "App icon (paw-shake over a coin)",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "title",
+      "label": "Icon",
+      "transparent": false
     },
     {
       "id": "asset.masters-itch-cover-png",
@@ -110,7 +123,10 @@
       "characters": [],
       "items": [],
       "purpose": "itch.io cover",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "title",
+      "label": "Itch cover",
+      "transparent": false
     },
     {
       "id": "asset.masters-thumbnail-png",
@@ -128,7 +144,10 @@
       "characters": [],
       "items": [],
       "purpose": "Link preview card",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "title",
+      "label": "Thumbnail",
+      "transparent": false
     },
     {
       "id": "asset.masters-alternates-finch-smug-test-png",
@@ -149,7 +168,10 @@
       ],
       "items": [],
       "purpose": "Unused alternate",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "history",
+      "label": "Finch smug test",
+      "transparent": false
     },
     {
       "id": "asset.masters-alternates-icon-alt2-png",
@@ -169,7 +191,10 @@
       "characters": [],
       "items": [],
       "purpose": "Unused alternate",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "history",
+      "label": "Icon alt2",
+      "transparent": false
     },
     {
       "id": "asset.masters-alternates-icon-alt3-png",
@@ -189,7 +214,10 @@
       "characters": [],
       "items": [],
       "purpose": "Unused alternate",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "history",
+      "label": "Icon alt3",
+      "transparent": false
     },
     {
       "id": "asset.masters-alternates-mags-neutral-first-attempt-png",
@@ -208,7 +236,10 @@
       ],
       "items": [],
       "purpose": "Unused alternate",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "history",
+      "label": "Mags neutral first attempt",
+      "transparent": false
     },
     {
       "id": "asset.masters-alternates-rose-b-png",
@@ -227,7 +258,10 @@
       "characters": [],
       "items": [],
       "purpose": "Unused alternate",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "history",
+      "label": "Rose b",
+      "transparent": false
     },
     {
       "id": "asset.masters-emblems-guard-png",
@@ -246,7 +280,10 @@
       "characters": [],
       "items": [],
       "purpose": "Action emblem: guard",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "interface",
+      "label": "Guard",
+      "transparent": false
     },
     {
       "id": "asset.masters-emblems-help-png",
@@ -265,7 +302,10 @@
       "characters": [],
       "items": [],
       "purpose": "Action emblem: help",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "interface",
+      "label": "Help",
+      "transparent": false
     },
     {
       "id": "asset.masters-emblems-steal-png",
@@ -284,7 +324,10 @@
       "characters": [],
       "items": [],
       "purpose": "Action emblem: steal",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "interface",
+      "label": "Steal",
+      "transparent": false
     },
     {
       "id": "asset.masters-environments-tavern-1-png",
@@ -306,7 +349,10 @@
         "loc.crooked-spoon (inferred)"
       ],
       "purpose": "Scene background",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "place",
+      "label": "Tavern 1",
+      "transparent": false
     },
     {
       "id": "asset.masters-environments-tavern-2-png",
@@ -328,7 +374,10 @@
         "loc.crooked-spoon (inferred)"
       ],
       "purpose": "Scene background",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "place",
+      "label": "Tavern 2",
+      "transparent": false
     },
     {
       "id": "asset.masters-environments-title-png",
@@ -354,7 +403,10 @@
       ],
       "purpose": "Scene background",
       "used_in_game": null,
-      "rights_status": "owner-confirmed"
+      "rights_status": "owner-confirmed",
+      "kind": "title",
+      "label": "Title",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-boom-angry-png",
@@ -375,7 +427,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Boom angry",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-boom-neutral-png",
@@ -396,7 +451,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Boom neutral",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-boom-shocked-png",
@@ -417,7 +475,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Boom shocked",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-boom-smug-png",
@@ -438,7 +499,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Boom smug",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-brick-angry-png",
@@ -459,7 +523,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Brick angry",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-brick-neutral-png",
@@ -480,7 +547,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Brick neutral",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-brick-shocked-png",
@@ -501,7 +571,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Brick shocked",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-brick-smug-png",
@@ -522,7 +595,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Brick smug",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-finch-angry-png",
@@ -543,7 +619,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Finch angry",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-finch-neutral-png",
@@ -564,7 +643,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Finch neutral",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-finch-shocked-png",
@@ -585,7 +667,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Finch shocked",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-finch-smug-png",
@@ -606,7 +691,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Finch smug",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-mags-angry-png",
@@ -627,7 +715,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Mags angry",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-mags-neutral-png",
@@ -648,7 +739,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Mags neutral",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-mags-shocked-png",
@@ -669,7 +763,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Mags shocked",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-mags-smug-png",
@@ -690,7 +787,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Mags smug",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-nibbles-angry-png",
@@ -711,7 +811,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Nibbles angry",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-nibbles-neutral-png",
@@ -732,7 +835,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Nibbles neutral",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-nibbles-shocked-png",
@@ -753,7 +859,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Nibbles shocked",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-nibbles-smug-png",
@@ -774,7 +883,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Nibbles smug",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-pip-angry-png",
@@ -795,7 +907,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Pip angry",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-pip-neutral-png",
@@ -816,7 +931,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Pip neutral",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-pip-shocked-png",
@@ -837,7 +955,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Pip shocked",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-pip-smug-png",
@@ -858,7 +979,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Pip smug",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-squeak-angry-png",
@@ -879,7 +1003,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Squeak angry",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-squeak-neutral-png",
@@ -900,7 +1027,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Squeak neutral",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-squeak-shocked-png",
@@ -921,7 +1051,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Squeak shocked",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-squeak-smug-png",
@@ -942,7 +1075,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Squeak smug",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-velvet-angry-png",
@@ -963,7 +1099,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Velvet angry",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-velvet-neutral-png",
@@ -984,7 +1123,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Velvet neutral",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-velvet-shocked-png",
@@ -1005,7 +1147,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Velvet shocked",
+      "transparent": false
     },
     {
       "id": "asset.masters-portraits-velvet-smug-png",
@@ -1026,7 +1171,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "character",
+      "label": "Velvet smug",
+      "transparent": false
     },
     {
       "id": "asset.masters-treasures-boots-png",
@@ -1047,7 +1195,10 @@
         "item.boots"
       ],
       "purpose": "Treasure card art",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "item",
+      "label": "Boots",
+      "transparent": false
     },
     {
       "id": "asset.masters-treasures-bread-png",
@@ -1068,7 +1219,10 @@
         "item.bread"
       ],
       "purpose": "Treasure card art",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "item",
+      "label": "Bread",
+      "transparent": false
     },
     {
       "id": "asset.masters-treasures-crown-png",
@@ -1089,7 +1243,10 @@
         "item.crown"
       ],
       "purpose": "Treasure card art",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "item",
+      "label": "Crown",
+      "transparent": false
     },
     {
       "id": "asset.masters-treasures-dagger-png",
@@ -1110,7 +1267,10 @@
         "item.dagger"
       ],
       "purpose": "Treasure card art",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "item",
+      "label": "Dagger",
+      "transparent": false
     },
     {
       "id": "asset.masters-treasures-goblet-png",
@@ -1131,7 +1291,10 @@
         "item.goblet"
       ],
       "purpose": "Treasure card art",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "item",
+      "label": "Goblet",
+      "transparent": false
     },
     {
       "id": "asset.masters-treasures-hourglass-png",
@@ -1152,7 +1315,10 @@
         "item.hourglass"
       ],
       "purpose": "Treasure card art",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "item",
+      "label": "Hourglass",
+      "transparent": false
     },
     {
       "id": "asset.masters-treasures-rock-png",
@@ -1173,7 +1339,10 @@
         "item.rock"
       ],
       "purpose": "Treasure card art",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "item",
+      "label": "Rock",
+      "transparent": false
     },
     {
       "id": "asset.masters-treasures-rose-png",
@@ -1194,7 +1363,10 @@
         "item.rose"
       ],
       "purpose": "Treasure card art",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "item",
+      "label": "Rose",
+      "transparent": false
     },
     {
       "id": "asset.masters-treasures-sword-png",
@@ -1215,7 +1387,10 @@
         "item.sword"
       ],
       "purpose": "Treasure card art",
-      "used_in_game": null
+      "used_in_game": null,
+      "kind": "item",
+      "label": "Sword",
+      "transparent": false
     },
     {
       "id": "asset.vector-characters-boom-angry-svg",
@@ -1233,7 +1408,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Boom angry"
     },
     {
       "id": "asset.vector-characters-boom-happy-svg",
@@ -1251,7 +1428,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Boom happy"
     },
     {
       "id": "asset.vector-characters-boom-neutral-svg",
@@ -1269,7 +1448,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Boom neutral"
     },
     {
       "id": "asset.vector-characters-boom-sad-svg",
@@ -1287,7 +1468,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Boom sad"
     },
     {
       "id": "asset.vector-characters-boom-shocked-svg",
@@ -1305,7 +1488,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Boom shocked"
     },
     {
       "id": "asset.vector-characters-boom-smug-svg",
@@ -1323,7 +1508,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Boom smug"
     },
     {
       "id": "asset.vector-characters-brick-angry-svg",
@@ -1341,7 +1528,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Brick angry"
     },
     {
       "id": "asset.vector-characters-brick-happy-svg",
@@ -1359,7 +1548,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Brick happy"
     },
     {
       "id": "asset.vector-characters-brick-neutral-svg",
@@ -1377,7 +1568,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Brick neutral"
     },
     {
       "id": "asset.vector-characters-brick-sad-svg",
@@ -1395,7 +1588,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Brick sad"
     },
     {
       "id": "asset.vector-characters-brick-shocked-svg",
@@ -1413,7 +1608,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Brick shocked"
     },
     {
       "id": "asset.vector-characters-brick-smug-svg",
@@ -1431,7 +1628,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Brick smug"
     },
     {
       "id": "asset.vector-characters-finch-angry-svg",
@@ -1449,7 +1648,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Finch angry"
     },
     {
       "id": "asset.vector-characters-finch-happy-svg",
@@ -1467,7 +1668,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Finch happy"
     },
     {
       "id": "asset.vector-characters-finch-neutral-svg",
@@ -1485,7 +1688,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Finch neutral"
     },
     {
       "id": "asset.vector-characters-finch-sad-svg",
@@ -1503,7 +1708,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Finch sad"
     },
     {
       "id": "asset.vector-characters-finch-shocked-svg",
@@ -1521,7 +1728,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Finch shocked"
     },
     {
       "id": "asset.vector-characters-finch-smug-svg",
@@ -1539,7 +1748,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Finch smug"
     },
     {
       "id": "asset.vector-characters-mags-angry-svg",
@@ -1557,7 +1768,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Mags angry"
     },
     {
       "id": "asset.vector-characters-mags-happy-svg",
@@ -1575,7 +1788,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Mags happy"
     },
     {
       "id": "asset.vector-characters-mags-neutral-svg",
@@ -1593,7 +1808,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Mags neutral"
     },
     {
       "id": "asset.vector-characters-mags-sad-svg",
@@ -1611,7 +1828,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Mags sad"
     },
     {
       "id": "asset.vector-characters-mags-shocked-svg",
@@ -1629,7 +1848,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Mags shocked"
     },
     {
       "id": "asset.vector-characters-mags-smug-svg",
@@ -1647,7 +1868,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Mags smug"
     },
     {
       "id": "asset.vector-characters-nibbles-angry-svg",
@@ -1665,7 +1888,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Nibbles angry"
     },
     {
       "id": "asset.vector-characters-nibbles-happy-svg",
@@ -1683,7 +1908,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Nibbles happy"
     },
     {
       "id": "asset.vector-characters-nibbles-neutral-svg",
@@ -1701,7 +1928,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Nibbles neutral"
     },
     {
       "id": "asset.vector-characters-nibbles-sad-svg",
@@ -1719,7 +1948,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Nibbles sad"
     },
     {
       "id": "asset.vector-characters-nibbles-shocked-svg",
@@ -1737,7 +1968,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Nibbles shocked"
     },
     {
       "id": "asset.vector-characters-nibbles-smug-svg",
@@ -1755,7 +1988,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Nibbles smug"
     },
     {
       "id": "asset.vector-characters-pip-angry-svg",
@@ -1773,7 +2008,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Pip angry"
     },
     {
       "id": "asset.vector-characters-pip-happy-svg",
@@ -1791,7 +2028,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Pip happy"
     },
     {
       "id": "asset.vector-characters-pip-neutral-svg",
@@ -1809,7 +2048,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Pip neutral"
     },
     {
       "id": "asset.vector-characters-pip-sad-svg",
@@ -1827,7 +2068,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Pip sad"
     },
     {
       "id": "asset.vector-characters-pip-shocked-svg",
@@ -1845,7 +2088,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Pip shocked"
     },
     {
       "id": "asset.vector-characters-pip-smug-svg",
@@ -1863,7 +2108,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Pip smug"
     },
     {
       "id": "asset.vector-characters-squeak-angry-svg",
@@ -1881,7 +2128,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Squeak angry"
     },
     {
       "id": "asset.vector-characters-squeak-happy-svg",
@@ -1899,7 +2148,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Squeak happy"
     },
     {
       "id": "asset.vector-characters-squeak-neutral-svg",
@@ -1917,7 +2168,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Squeak neutral"
     },
     {
       "id": "asset.vector-characters-squeak-sad-svg",
@@ -1935,7 +2188,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Squeak sad"
     },
     {
       "id": "asset.vector-characters-squeak-shocked-svg",
@@ -1953,7 +2208,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Squeak shocked"
     },
     {
       "id": "asset.vector-characters-squeak-smug-svg",
@@ -1971,7 +2228,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Squeak smug"
     },
     {
       "id": "asset.vector-characters-velvet-angry-svg",
@@ -1989,7 +2248,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Velvet angry"
     },
     {
       "id": "asset.vector-characters-velvet-happy-svg",
@@ -2007,7 +2268,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Velvet happy"
     },
     {
       "id": "asset.vector-characters-velvet-neutral-svg",
@@ -2025,7 +2288,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Velvet neutral"
     },
     {
       "id": "asset.vector-characters-velvet-sad-svg",
@@ -2043,7 +2308,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Velvet sad"
     },
     {
       "id": "asset.vector-characters-velvet-shocked-svg",
@@ -2061,7 +2328,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Velvet shocked"
     },
     {
       "id": "asset.vector-characters-velvet-smug-svg",
@@ -2079,7 +2348,9 @@
       ],
       "items": [],
       "purpose": "Older drawn character, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "character",
+      "label": "Velvet smug"
     },
     {
       "id": "asset.vector-icons-coin-svg",
@@ -2095,7 +2366,9 @@
       "characters": [],
       "items": [],
       "purpose": "Interface icon",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "interface",
+      "label": "Coin"
     },
     {
       "id": "asset.vector-icons-forfeit-svg",
@@ -2111,7 +2384,9 @@
       "characters": [],
       "items": [],
       "purpose": "Interface icon",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "interface",
+      "label": "Forfeit"
     },
     {
       "id": "asset.vector-icons-guard-svg",
@@ -2127,7 +2402,9 @@
       "characters": [],
       "items": [],
       "purpose": "Interface icon",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "interface",
+      "label": "Guard"
     },
     {
       "id": "asset.vector-icons-help-svg",
@@ -2143,7 +2420,9 @@
       "characters": [],
       "items": [],
       "purpose": "Interface icon",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "interface",
+      "label": "Help"
     },
     {
       "id": "asset.vector-icons-paw-svg",
@@ -2159,7 +2438,9 @@
       "characters": [],
       "items": [],
       "purpose": "Interface icon",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "interface",
+      "label": "Paw"
     },
     {
       "id": "asset.vector-icons-seal-svg",
@@ -2175,7 +2456,9 @@
       "characters": [],
       "items": [],
       "purpose": "Interface icon",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "interface",
+      "label": "Seal"
     },
     {
       "id": "asset.vector-icons-shield-svg",
@@ -2191,7 +2474,9 @@
       "characters": [],
       "items": [],
       "purpose": "Interface icon",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "interface",
+      "label": "Shield"
     },
     {
       "id": "asset.vector-icons-sound-off-svg",
@@ -2207,7 +2492,9 @@
       "characters": [],
       "items": [],
       "purpose": "Interface icon",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "interface",
+      "label": "Sound off"
     },
     {
       "id": "asset.vector-icons-sound-on-svg",
@@ -2223,7 +2510,9 @@
       "characters": [],
       "items": [],
       "purpose": "Interface icon",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "interface",
+      "label": "Sound on"
     },
     {
       "id": "asset.vector-icons-steal-svg",
@@ -2239,7 +2528,9 @@
       "characters": [],
       "items": [],
       "purpose": "Interface icon",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "interface",
+      "label": "Steal"
     },
     {
       "id": "asset.vector-treasures-legacy-bread-svg",
@@ -2255,7 +2546,9 @@
       "characters": [],
       "items": [],
       "purpose": "Version 1 heist treasure, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "item",
+      "label": "Bread"
     },
     {
       "id": "asset.vector-treasures-legacy-cheese-svg",
@@ -2271,7 +2564,9 @@
       "characters": [],
       "items": [],
       "purpose": "Version 1 heist treasure, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "item",
+      "label": "Cheese"
     },
     {
       "id": "asset.vector-treasures-legacy-flush-svg",
@@ -2287,7 +2582,9 @@
       "characters": [],
       "items": [],
       "purpose": "Version 1 heist treasure, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "item",
+      "label": "Flush"
     },
     {
       "id": "asset.vector-treasures-legacy-goose-svg",
@@ -2303,7 +2600,9 @@
       "characters": [],
       "items": [],
       "purpose": "Version 1 heist treasure, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "item",
+      "label": "Goose"
     },
     {
       "id": "asset.vector-treasures-legacy-pants-svg",
@@ -2319,7 +2618,9 @@
       "characters": [],
       "items": [],
       "purpose": "Version 1 heist treasure, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "item",
+      "label": "Pants"
     },
     {
       "id": "asset.vector-treasures-legacy-tub-svg",
@@ -2335,7 +2636,9 @@
       "characters": [],
       "items": [],
       "purpose": "Version 1 heist treasure, not shown in the game",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "item",
+      "label": "Tub"
     },
     {
       "id": "asset.web-emblem-webp",
@@ -2353,7 +2656,10 @@
       "characters": [],
       "items": [],
       "purpose": "Small logo, unused",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "interface",
+      "label": "Emblem",
+      "transparent": false
     },
     {
       "id": "asset.web-favicon-svg",
@@ -2372,7 +2678,9 @@
       "characters": [],
       "items": [],
       "purpose": "Old favicon, unused",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "interface",
+      "label": "Favicon"
     },
     {
       "id": "asset.web-fonts-css",
@@ -2389,7 +2697,9 @@
       "characters": [],
       "items": [],
       "purpose": "Font definitions",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "font",
+      "label": "Fonts"
     },
     {
       "id": "asset.web-art-tavern-1-webp",
@@ -2410,7 +2720,10 @@
         "loc.crooked-spoon (inferred)"
       ],
       "purpose": "Scene background",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "place",
+      "label": "Tavern 1",
+      "transparent": false
     },
     {
       "id": "asset.web-art-tavern-2-webp",
@@ -2431,7 +2744,10 @@
         "loc.crooked-spoon (inferred)"
       ],
       "purpose": "Scene background",
-      "used_in_game": false
+      "used_in_game": false,
+      "kind": "place",
+      "label": "Tavern 2",
+      "transparent": false
     },
     {
       "id": "asset.web-art-title-sm-webp",
@@ -2458,7 +2774,10 @@
       ],
       "purpose": "Scene background",
       "used_in_game": true,
-      "rights_status": "owner-confirmed"
+      "rights_status": "owner-confirmed",
+      "kind": "title",
+      "label": "Title sm",
+      "transparent": false
     },
     {
       "id": "asset.web-art-title-webp",
@@ -2485,7 +2804,10 @@
       ],
       "purpose": "Scene background",
       "used_in_game": true,
-      "rights_status": "owner-confirmed"
+      "rights_status": "owner-confirmed",
+      "kind": "title",
+      "label": "Title",
+      "transparent": false
     },
     {
       "id": "asset.web-audio-rogues-waltz-mp3",
@@ -2504,7 +2826,9 @@
       "items": [],
       "purpose": "Main theme",
       "used_in_game": true,
-      "rights_status": "owner-confirmed"
+      "rights_status": "owner-confirmed",
+      "kind": "audio",
+      "label": "Rogues waltz"
     },
     {
       "id": "asset.web-blitmap-rose-1-svg",
@@ -2523,7 +2847,9 @@
       "characters": [],
       "items": [],
       "purpose": "Tribute rose and dedication letter",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "tribute",
+      "label": "Rose 1"
     },
     {
       "id": "asset.web-emblems-guard-webp",
@@ -2541,7 +2867,10 @@
       "characters": [],
       "items": [],
       "purpose": "Action emblem: guard",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "interface",
+      "label": "Guard",
+      "transparent": true
     },
     {
       "id": "asset.web-emblems-help-webp",
@@ -2559,7 +2888,10 @@
       "characters": [],
       "items": [],
       "purpose": "Action emblem: help",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "interface",
+      "label": "Help",
+      "transparent": true
     },
     {
       "id": "asset.web-emblems-steal-webp",
@@ -2577,7 +2909,10 @@
       "characters": [],
       "items": [],
       "purpose": "Action emblem: steal",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "interface",
+      "label": "Steal",
+      "transparent": true
     },
     {
       "id": "asset.web-fonts-alegreya-0ee75427-woff2",
@@ -2594,7 +2929,9 @@
       "characters": [],
       "items": [],
       "purpose": "Typeface",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "font",
+      "label": "Alegreya 0ee75427"
     },
     {
       "id": "asset.web-fonts-alegreya-7a9abc4d-woff2",
@@ -2611,7 +2948,9 @@
       "characters": [],
       "items": [],
       "purpose": "Typeface",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "font",
+      "label": "Alegreya 7a9abc4d"
     },
     {
       "id": "asset.web-fonts-alegreya-b77f9030-woff2",
@@ -2628,7 +2967,9 @@
       "characters": [],
       "items": [],
       "purpose": "Typeface",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "font",
+      "label": "Alegreya b77f9030"
     },
     {
       "id": "asset.web-fonts-alegreya-c2482863-woff2",
@@ -2645,7 +2986,9 @@
       "characters": [],
       "items": [],
       "purpose": "Typeface",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "font",
+      "label": "Alegreya c2482863"
     },
     {
       "id": "asset.web-fonts-caveat-91c0cab6-woff2",
@@ -2662,7 +3005,9 @@
       "characters": [],
       "items": [],
       "purpose": "Typeface",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "font",
+      "label": "Caveat 91c0cab6"
     },
     {
       "id": "asset.web-fonts-caveat-f3868b1a-woff2",
@@ -2679,7 +3024,9 @@
       "characters": [],
       "items": [],
       "purpose": "Typeface",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "font",
+      "label": "Caveat f3868b1a"
     },
     {
       "id": "asset.web-fonts-imfellenglish-0b909da5-woff2",
@@ -2696,7 +3043,9 @@
       "characters": [],
       "items": [],
       "purpose": "Typeface",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "font",
+      "label": "Imfellenglish 0b909da5"
     },
     {
       "id": "asset.web-fonts-imfellenglish-fc2e7aa0-woff2",
@@ -2713,7 +3062,9 @@
       "characters": [],
       "items": [],
       "purpose": "Typeface",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "font",
+      "label": "Imfellenglish fc2e7aa0"
     },
     {
       "id": "asset.web-fonts-imfellenglishsc-156088d1-woff2",
@@ -2730,7 +3081,9 @@
       "characters": [],
       "items": [],
       "purpose": "Typeface",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "font",
+      "label": "Imfellenglishsc 156088d1"
     },
     {
       "id": "asset.web-fonts-unifrakturmaguntia-30531c89-woff2",
@@ -2747,7 +3100,9 @@
       "characters": [],
       "items": [],
       "purpose": "Typeface",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "font",
+      "label": "Unifrakturmaguntia 30531c89"
     },
     {
       "id": "asset.web-loot-boots-webp",
@@ -2767,7 +3122,10 @@
         "item.boots"
       ],
       "purpose": "Treasure card art",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "item",
+      "label": "Boots",
+      "transparent": false
     },
     {
       "id": "asset.web-loot-bread-webp",
@@ -2787,7 +3145,10 @@
         "item.bread"
       ],
       "purpose": "Treasure card art",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "item",
+      "label": "Bread",
+      "transparent": false
     },
     {
       "id": "asset.web-loot-crown-webp",
@@ -2807,7 +3168,10 @@
         "item.crown"
       ],
       "purpose": "Treasure card art",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "item",
+      "label": "Crown",
+      "transparent": false
     },
     {
       "id": "asset.web-loot-dagger-webp",
@@ -2827,7 +3191,10 @@
         "item.dagger"
       ],
       "purpose": "Treasure card art",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "item",
+      "label": "Dagger",
+      "transparent": false
     },
     {
       "id": "asset.web-loot-goblet-webp",
@@ -2847,7 +3214,10 @@
         "item.goblet"
       ],
       "purpose": "Treasure card art",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "item",
+      "label": "Goblet",
+      "transparent": false
     },
     {
       "id": "asset.web-loot-hourglass-webp",
@@ -2867,7 +3237,10 @@
         "item.hourglass"
       ],
       "purpose": "Treasure card art",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "item",
+      "label": "Hourglass",
+      "transparent": false
     },
     {
       "id": "asset.web-loot-rock-webp",
@@ -2887,7 +3260,10 @@
         "item.rock"
       ],
       "purpose": "Treasure card art",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "item",
+      "label": "Rock",
+      "transparent": false
     },
     {
       "id": "asset.web-loot-rose-webp",
@@ -2907,7 +3283,10 @@
         "item.rose"
       ],
       "purpose": "Treasure card art",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "item",
+      "label": "Rose",
+      "transparent": false
     },
     {
       "id": "asset.web-loot-sword-webp",
@@ -2927,7 +3306,10 @@
         "item.sword"
       ],
       "purpose": "Treasure card art",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "item",
+      "label": "Sword",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-boom-angry-webp",
@@ -2947,7 +3329,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Boom angry",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-boom-neutral-webp",
@@ -2967,7 +3352,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Boom neutral",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-boom-shocked-webp",
@@ -2987,7 +3375,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Boom shocked",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-boom-smug-webp",
@@ -3007,7 +3398,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Boom smug",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-brick-angry-webp",
@@ -3027,7 +3421,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Brick angry",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-brick-neutral-webp",
@@ -3047,7 +3444,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Brick neutral",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-brick-shocked-webp",
@@ -3067,7 +3467,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Brick shocked",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-brick-smug-webp",
@@ -3087,7 +3490,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Brick smug",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-finch-angry-webp",
@@ -3107,7 +3513,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Finch angry",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-finch-neutral-webp",
@@ -3127,7 +3536,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Finch neutral",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-finch-shocked-webp",
@@ -3147,7 +3559,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Finch shocked",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-finch-smug-webp",
@@ -3167,7 +3582,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Finch smug",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-mags-angry-webp",
@@ -3187,7 +3605,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Mags angry",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-mags-neutral-webp",
@@ -3207,7 +3628,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Mags neutral",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-mags-shocked-webp",
@@ -3227,7 +3651,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Mags shocked",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-mags-smug-webp",
@@ -3247,7 +3674,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Mags smug",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-nibbles-angry-webp",
@@ -3267,7 +3697,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Nibbles angry",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-nibbles-neutral-webp",
@@ -3287,7 +3720,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Nibbles neutral",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-nibbles-shocked-webp",
@@ -3307,7 +3743,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Nibbles shocked",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-nibbles-smug-webp",
@@ -3327,7 +3766,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Nibbles smug",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-pip-angry-webp",
@@ -3347,7 +3789,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Pip angry",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-pip-neutral-webp",
@@ -3367,7 +3812,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Pip neutral",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-pip-shocked-webp",
@@ -3387,7 +3835,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Pip shocked",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-pip-smug-webp",
@@ -3407,7 +3858,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Pip smug",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-squeak-angry-webp",
@@ -3427,7 +3881,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Squeak angry",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-squeak-neutral-webp",
@@ -3447,7 +3904,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Squeak neutral",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-squeak-shocked-webp",
@@ -3467,7 +3927,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Squeak shocked",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-squeak-smug-webp",
@@ -3487,7 +3950,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Squeak smug",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-velvet-angry-webp",
@@ -3507,7 +3973,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Velvet angry",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-velvet-neutral-webp",
@@ -3527,7 +3996,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Velvet neutral",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-velvet-shocked-webp",
@@ -3547,7 +4019,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Velvet shocked",
+      "transparent": false
     },
     {
       "id": "asset.web-portraits-velvet-smug-webp",
@@ -3567,7 +4042,10 @@
       ],
       "items": [],
       "purpose": "Character portrait",
-      "used_in_game": true
+      "used_in_game": true,
+      "kind": "character",
+      "label": "Velvet smug",
+      "transparent": false
     },
     {
       "id": "asset.party-lineup-1-draft",
@@ -3583,8 +4061,8 @@
       "license": "Generated for owner project with ChatGPT; draft, not authorized for public reuse or production until reviewed.",
       "provenance": "ChatGPT image generation on 2026-12-21 Central time using four existing web neutral portraits; see style/characters/lineup-generation.json.",
       "characters": [
-        "char.finch",
         "char.brick",
+        "char.finch",
         "char.mags",
         "char.pip"
       ],
@@ -3593,7 +4071,10 @@
       "purpose": "Draft full-body design lineup, concept review only",
       "used_in_game": false,
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Party lineup 1",
+      "transparent": false
     },
     {
       "id": "asset.party-lineup-2-draft",
@@ -3609,17 +4090,20 @@
       "license": "Generated for owner project with ChatGPT; draft, not authorized for public reuse or production until reviewed.",
       "provenance": "ChatGPT image generation on 2026-12-21 Central time using four existing web neutral portraits; see style/characters/lineup-generation.json.",
       "characters": [
-        "char.velvet",
         "char.boom",
         "char.nibbles",
-        "char.squeak"
+        "char.squeak",
+        "char.velvet"
       ],
       "items": [],
       "locations": [],
       "purpose": "Draft full-body design lineup, concept review only",
       "used_in_game": false,
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Party lineup 2",
+      "transparent": false
     },
     {
       "id": "asset.finch-model-v2-draft",
@@ -3642,7 +4126,10 @@
       "purpose": "Individual four-view character model sheet",
       "used_in_game": false,
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Finch turnaround",
+      "transparent": false
     },
     {
       "id": "asset.brick-model-v2-draft",
@@ -3665,7 +4152,10 @@
       "purpose": "Individual four-view character model sheet",
       "used_in_game": false,
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Brick turnaround",
+      "transparent": false
     },
     {
       "id": "asset.mags-model-v2-draft",
@@ -3688,7 +4178,10 @@
       "purpose": "Individual four-view character model sheet",
       "used_in_game": false,
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Mags turnaround",
+      "transparent": false
     },
     {
       "id": "asset.pip-model-v2-draft",
@@ -3711,7 +4204,10 @@
       "purpose": "Individual four-view character model sheet",
       "used_in_game": false,
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Pip turnaround",
+      "transparent": false
     },
     {
       "id": "asset.velvet-model-v2-draft",
@@ -3734,7 +4230,10 @@
       "purpose": "Individual four-view character model sheet",
       "used_in_game": false,
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Velvet turnaround",
+      "transparent": false
     },
     {
       "id": "asset.boom-model-v2-draft",
@@ -3757,7 +4256,10 @@
       "purpose": "Individual four-view character model sheet",
       "used_in_game": false,
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Boom turnaround",
+      "transparent": false
     },
     {
       "id": "asset.nibbles-model-v2-draft",
@@ -3780,7 +4282,10 @@
       "purpose": "Individual four-view character model sheet",
       "used_in_game": false,
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Nibbles turnaround",
+      "transparent": false
     },
     {
       "id": "asset.squeak-model-v2-draft",
@@ -3803,7 +4308,10 @@
       "purpose": "Individual four-view character model sheet",
       "used_in_game": false,
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Squeak turnaround",
+      "transparent": false
     },
     {
       "id": "asset.scale-model-v2-draft",
@@ -3819,21 +4327,24 @@
       "license": "Created with ChatGPT for the owner project; review-only draft, no general public license granted.",
       "provenance": "ChatGPT image generation using recorded existing project reference images; see style/visual-development-v2-generation.json.",
       "characters": [
-        "char.finch",
-        "char.brick",
-        "char.mags",
-        "char.pip",
-        "char.velvet",
         "char.boom",
+        "char.brick",
+        "char.finch",
+        "char.mags",
         "char.nibbles",
-        "char.squeak"
+        "char.pip",
+        "char.squeak",
+        "char.velvet"
       ],
       "items": [],
       "locations": [],
       "purpose": "Relative height and proportion comparison",
       "used_in_game": false,
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Party scale",
+      "transparent": false
     },
     {
       "id": "asset.ensemble-model-v2-draft",
@@ -3849,14 +4360,14 @@
       "license": "Created with ChatGPT for the owner project; review-only draft, no general public license granted.",
       "provenance": "ChatGPT image generation using recorded existing project reference images; see style/visual-development-v2-generation.json.",
       "characters": [
-        "char.finch",
-        "char.brick",
-        "char.mags",
-        "char.pip",
-        "char.velvet",
         "char.boom",
+        "char.brick",
+        "char.finch",
+        "char.mags",
         "char.nibbles",
-        "char.squeak"
+        "char.pip",
+        "char.squeak",
+        "char.velvet"
       ],
       "items": [],
       "locations": [
@@ -3865,7 +4376,10 @@
       "purpose": "New group narrative illustration",
       "used_in_game": false,
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Crooked spoon ensemble",
+      "transparent": false
     },
     {
       "id": "asset.map-model-v2-draft",
@@ -3888,7 +4402,10 @@
       "purpose": "Crookhaven illustrated geography concept",
       "used_in_game": false,
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Crookhaven town map",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-master-street",
@@ -3916,7 +4433,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Street",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-master-arrival",
@@ -3946,7 +4466,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Arrival",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-master-corridor",
@@ -3973,7 +4496,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Corridor",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-master-office",
@@ -4002,7 +4528,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Office",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-master-grave",
@@ -4031,7 +4560,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Grave",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-master-tuttle-close",
@@ -4060,7 +4592,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Ambrose Tuttle",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-master-pell-neutral",
@@ -4087,7 +4622,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Registrar Pell",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-master-squeak-neutral",
@@ -4114,7 +4652,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Squeak neutral",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-master-brick-tired",
@@ -4141,7 +4682,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Brick tired",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-master-finch-neutral",
@@ -4168,7 +4712,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Finch neutral",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-master-velvet-neutral",
@@ -4197,7 +4744,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Velvet neutral",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-master-thumbnail",
@@ -4227,7 +4777,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "title",
+      "label": "Thumbnail",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-arrival",
@@ -4257,7 +4810,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Arrival",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-brick-shocked",
@@ -4284,7 +4840,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Brick shocked",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-brick-smug",
@@ -4311,7 +4870,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Brick smug",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-brick-tired",
@@ -4338,7 +4900,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Brick tired",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-chimney",
@@ -4367,7 +4932,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Chimney",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-coatstand",
@@ -4397,7 +4965,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Coatstand",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-corridor",
@@ -4424,7 +4995,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Corridor",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-finch-neutral",
@@ -4451,7 +5025,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Finch neutral",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-finch-shocked",
@@ -4478,7 +5055,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Finch shocked",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-finch-smug",
@@ -4505,7 +5085,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Finch smug",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-finch-soft",
@@ -4532,7 +5115,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Finch soft",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-grave",
@@ -4561,7 +5147,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Grave",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-office",
@@ -4590,7 +5179,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Office",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-pell-neutral",
@@ -4617,7 +5209,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Registrar Pell",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-squeak-angry",
@@ -4644,7 +5239,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Squeak angry",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-squeak-brooding",
@@ -4671,7 +5269,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Squeak brooding",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-squeak-neutral",
@@ -4698,7 +5299,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Squeak neutral",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-squeak-shocked",
@@ -4725,7 +5329,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Squeak shocked",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-squeak-smug",
@@ -4752,7 +5359,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Squeak smug",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-street",
@@ -4780,7 +5390,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Street",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-tuttle-close",
@@ -4809,7 +5422,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Ambrose Tuttle",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-velvet-neutral",
@@ -4838,7 +5454,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Velvet neutral",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-velvet-pearls",
@@ -4867,7 +5486,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Velvet pearls",
+      "transparent": false
     },
     {
       "id": "asset.late-mr-tuttle-web-velvet-soft",
@@ -4896,7 +5518,10 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Velvet soft",
+      "transparent": false
     },
     {
       "id": "asset.web-audio-rogues-waltz-midnight-v1-mp3",
@@ -4916,7 +5541,9 @@
         "game.the-late-mr-tuttle"
       ],
       "approval_status": "draft",
-      "rights_status": "derived-from-owner-confirmed"
+      "rights_status": "derived-from-owner-confirmed",
+      "kind": "audio",
+      "label": "Rogues waltz midnight v1"
     },
     {
       "id": "asset.crookhaven-brick-sprites-master",
@@ -4942,7 +5569,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Brick sprites",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-customers-a-master",
@@ -4970,7 +5600,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Customers a",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-customers-b-master",
@@ -4998,7 +5631,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Customers b",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-customers-pip-master",
@@ -5024,7 +5660,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Customers pip",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-crates-master",
@@ -5048,7 +5687,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Crates",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-props-a-master",
@@ -5077,7 +5719,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Props a",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-floors-master",
@@ -5101,7 +5746,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Floors",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-walls-master",
@@ -5125,7 +5773,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Walls",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-buildings-a-master",
@@ -5154,7 +5805,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Buildings a",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-buildings-b-master",
@@ -5183,7 +5837,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Buildings b",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-title-wide-master",
@@ -5212,7 +5869,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "title",
+      "label": "Title wide",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-title-tall-master",
@@ -5241,7 +5901,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "title",
+      "label": "Title tall",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-key-art-master",
@@ -5270,7 +5933,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "title",
+      "label": "Key art",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-brick-push-d",
@@ -5296,7 +5962,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Push, front",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-brick-push-r",
@@ -5322,7 +5991,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Push, right",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-brick-push-u",
@@ -5348,7 +6020,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Push, back",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-brick-stand-d",
@@ -5374,7 +6049,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Stand, front",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-brick-stand-r",
@@ -5400,7 +6078,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Stand, right",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-brick-stand-u",
@@ -5426,7 +6107,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Stand, back",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-brick-walk-d",
@@ -5452,7 +6136,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Walk, front",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-brick-walk-r",
@@ -5478,7 +6165,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Walk, right",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-brick-walk-u",
@@ -5504,7 +6194,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Walk, back",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-crate-crown",
@@ -5528,7 +6221,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Crown: treasure",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-crate-flask",
@@ -5552,7 +6248,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Flask: Boom",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-crate-lute",
@@ -5576,7 +6275,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Lute: Mags",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-crate-map",
@@ -5600,7 +6302,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Map: Finch",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-crate-mask",
@@ -5624,7 +6329,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Cat mask: Velvet",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-crate-moon",
@@ -5648,7 +6356,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Moon and star: Pip",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-crate-quill",
@@ -5672,7 +6383,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Quill: Squeak, the Guildhall",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-crate-spoon",
@@ -5696,7 +6410,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Spoon: the tavern",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-crate-sun",
@@ -5720,7 +6437,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Sun: Nibbles",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-npc-boom",
@@ -5746,7 +6466,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Boom",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-npc-finch",
@@ -5772,7 +6495,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Finch",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-npc-mags",
@@ -5798,7 +6524,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Mags",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-npc-nibbles",
@@ -5824,7 +6553,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Nibbles",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-npc-pip",
@@ -5850,7 +6582,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Pip",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-npc-squeak",
@@ -5876,7 +6611,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Squeak",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-npc-velvet",
@@ -5902,7 +6640,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Velvet",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-prop-barrels",
@@ -5926,7 +6667,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Barrels",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-prop-books",
@@ -5950,7 +6694,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Star-globe and books",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-prop-column",
@@ -5974,7 +6721,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Ruined column",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-prop-cypress",
@@ -5998,7 +6748,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Cypress",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-prop-herbs",
@@ -6022,7 +6775,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Herb bed",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-prop-maple",
@@ -6046,7 +6802,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Maple",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-prop-stall-green",
@@ -6070,7 +6829,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Green stall",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-prop-stall-red",
@@ -6094,7 +6856,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Red stall",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-prop-still",
@@ -6118,7 +6883,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Alchemy still",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-building-spoon",
@@ -6144,7 +6912,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Crooked Spoon",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-building-market",
@@ -6170,7 +6941,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Market",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-building-temple",
@@ -6196,7 +6970,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Temple",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-building-workshop",
@@ -6222,7 +6999,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Boom's workshop",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-building-guildhall",
@@ -6248,7 +7028,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Guildhall",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-building-attic",
@@ -6274,7 +7057,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Pip's attic",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-building-ruins",
@@ -6300,7 +7086,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Old ruins",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-building-press",
@@ -6326,7 +7115,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Daily Vine print room",
+      "transparent": true
     },
     {
       "id": "asset.crookhaven-texture-cobble",
@@ -6350,7 +7142,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "surface",
+      "label": "Cobble",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-texture-flags",
@@ -6374,7 +7169,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "surface",
+      "label": "Flags",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-texture-boards",
@@ -6398,7 +7196,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "surface",
+      "label": "Boards",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-texture-ruin",
@@ -6422,7 +7223,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "surface",
+      "label": "Ruin",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-texture-rubble",
@@ -6446,7 +7250,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "surface",
+      "label": "Rubble",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-texture-ashlar",
@@ -6470,7 +7277,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "surface",
+      "label": "Ashlar",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-texture-shingle",
@@ -6494,7 +7304,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "surface",
+      "label": "Shingle",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-texture-ivy",
@@ -6518,7 +7331,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "surface",
+      "label": "Ivy",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-scene-title-wide",
@@ -6547,7 +7363,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "title",
+      "label": "Title wide",
+      "transparent": false
     },
     {
       "id": "asset.crookhaven-scene-title-tall",
@@ -6576,7 +7395,10 @@
         "game.crookhaven-couriers"
       ],
       "approval_status": "approved",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "title",
+      "label": "Title tall",
+      "transparent": false
     },
     {
       "id": "asset.light-fingers-master-aristocrat0-v1-draft",
@@ -6600,7 +7422,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Aristocrat0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-clouds-v1-draft",
@@ -6624,7 +7449,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Clouds",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-cobble-v1-draft",
@@ -6648,7 +7476,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Cobble",
+      "transparent": false
     },
     {
       "id": "asset.light-fingers-master-enormous0-v1-draft",
@@ -6672,7 +7503,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Enormous0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-f-boom-lady-v1-draft",
@@ -6698,7 +7532,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "F boom lady",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-f-brick-mags-v1-draft",
@@ -6725,7 +7562,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "F brick mags",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-f-pip-squeak-v1-draft",
@@ -6752,7 +7592,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "F pip squeak",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-f-velvet-nibbles-v1-draft",
@@ -6779,7 +7622,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "F velvet nibbles",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-finch-acts-v1-draft",
@@ -6805,7 +7651,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Finch acts",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-finch-run-v1-draft",
@@ -6831,7 +7680,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Finch run",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-finch-walk-v1-draft",
@@ -6857,7 +7709,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Finch walk",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-fisher0-v1-draft",
@@ -6881,7 +7736,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Fisher0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-gate-v1-draft",
@@ -6905,7 +7763,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Gate",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-guard0-v1-draft",
@@ -6929,7 +7790,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Guard0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-logo-v1-draft",
@@ -6953,7 +7817,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "title",
+      "label": "Logo",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-loot-a-v1-draft",
@@ -6977,7 +7844,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Loot a",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-loot-b-v1-draft",
@@ -7001,7 +7871,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Loot b",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-mayor0-v1-draft",
@@ -7025,7 +7898,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Mayor0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-merchant0-v1-draft",
@@ -7049,7 +7925,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Merchant0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-movers-v1-draft",
@@ -7073,7 +7952,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Movers",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-nervous0-v1-draft",
@@ -7097,7 +7979,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Nervous0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-pensioner0-v1-draft",
@@ -7121,7 +8006,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Pensioner0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-props-a-v1-draft",
@@ -7145,7 +8033,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Props a",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-rival0-v1-draft",
@@ -7169,7 +8060,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Rival0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-skyline-v1-draft",
@@ -7193,7 +8087,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Skyline",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-town-a-v1-draft",
@@ -7217,7 +8114,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Town a",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-town-b-v1-draft",
@@ -7241,7 +8141,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Town b",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-v-hen-boar-v1-draft",
@@ -7265,7 +8168,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "V hen boar",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-v-heron-squirrel-v1-draft",
@@ -7289,7 +8195,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "V heron squirrel",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-v-shrew-cow-v1-draft",
@@ -7313,7 +8222,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "V shrew cow",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-master-washer0-v1-draft",
@@ -7337,7 +8249,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Washer0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-cast-boom",
@@ -7363,7 +8278,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Boom",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-cast-brick",
@@ -7389,7 +8307,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Brick",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-cast-finch-acts",
@@ -7415,7 +8336,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Finch acts",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-cast-finch-front",
@@ -7441,7 +8365,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Finch front",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-cast-finch-run",
@@ -7467,7 +8394,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Finch run",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-cast-finch-walk",
@@ -7493,7 +8423,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Finch walk",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-cast-mags",
@@ -7519,7 +8452,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Mags",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-cast-nibbles",
@@ -7545,7 +8481,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Nibbles",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-cast-pip",
@@ -7571,7 +8510,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Pip",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-cast-squeak",
@@ -7597,7 +8539,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Squeak",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-cast-velvet",
@@ -7623,7 +8568,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Velvet",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-folk-aristocrat0",
@@ -7647,7 +8595,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Aristocrat0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-folk-aristocrat1",
@@ -7671,7 +8622,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Aristocrat1",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-folk-enormous0",
@@ -7695,7 +8649,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Enormous0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-folk-fisher0",
@@ -7719,7 +8676,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Fisher0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-folk-fisher1",
@@ -7743,7 +8703,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Fisher1",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-folk-guard0",
@@ -7767,7 +8730,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Guard0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-folk-mayor0",
@@ -7791,7 +8757,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Mayor0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-folk-merchant0",
@@ -7815,7 +8784,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Merchant0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-folk-merchant1",
@@ -7839,7 +8811,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Merchant1",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-folk-nervous0",
@@ -7863,7 +8838,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Nervous0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-folk-nervous1",
@@ -7887,7 +8865,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Nervous1",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-folk-pensioner0",
@@ -7911,7 +8892,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Pensioner0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-folk-pensioner1",
@@ -7935,7 +8919,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Pensioner1",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-folk-rival0",
@@ -7959,7 +8946,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Rival0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-folk-washer0",
@@ -7983,7 +8973,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Washer0",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-folk-washer1",
@@ -8007,7 +9000,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Washer1",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-folk-washer2",
@@ -8031,7 +9027,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Washer2",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-props-barrel",
@@ -8055,7 +9054,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Barrel",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-props-barrels",
@@ -8079,7 +9081,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Barrels",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-props-cart",
@@ -8103,7 +9108,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Cart",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-props-chicken",
@@ -8127,7 +9135,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "creature",
+      "label": "Chicken",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-props-crates",
@@ -8151,7 +9162,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Crates",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-props-fountain",
@@ -8175,7 +9189,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Fountain",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-props-herbs",
@@ -8199,7 +9216,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Herbs",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-props-lamp",
@@ -8223,7 +9243,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Lamp",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-props-stall-green",
@@ -8247,7 +9270,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Stall green",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-props-stall-red",
@@ -8271,7 +9297,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Stall red",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-props-wagon",
@@ -8295,7 +9324,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Wagon",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-town-attic",
@@ -8321,7 +9353,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Pip’s attic",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-town-clouds",
@@ -8345,7 +9380,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Clouds",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-town-gate",
@@ -8369,7 +9407,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "District gate",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-town-guildhall",
@@ -8395,7 +9436,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Guildhall",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-town-logo",
@@ -8419,7 +9463,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "title",
+      "label": "Logo",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-town-market",
@@ -8445,7 +9492,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Market",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-town-skyline",
@@ -8469,7 +9519,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Skyline",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-town-spoon",
@@ -8495,7 +9548,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Crooked Spoon",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-town-temple",
@@ -8521,7 +9577,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Temple",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-town-workshop",
@@ -8547,7 +9606,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "Boom’s workshop",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-bell",
@@ -8571,7 +9633,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Bell",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-candle",
@@ -8595,7 +9660,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Candle",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-cheese",
@@ -8619,7 +9687,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Cheese",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-clause",
@@ -8643,7 +9714,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Clause",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-complaint",
@@ -8667,7 +9741,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Complaint",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-copper",
@@ -8691,7 +9768,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Copper",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-deed",
@@ -8715,7 +9795,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Deed",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-divorce",
@@ -8739,7 +9822,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Divorce",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-egg",
@@ -8763,7 +9849,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Egg",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-feather",
@@ -8787,7 +9876,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Feather",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-fishy",
@@ -8811,7 +9903,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Fishy",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-glasses",
@@ -8835,7 +9930,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Glasses",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-key",
@@ -8859,7 +9957,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Key",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-ladle",
@@ -8883,7 +9984,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Ladle",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-mayorchain",
@@ -8907,7 +10011,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Mayorchain",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-monocle",
@@ -8931,7 +10038,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Monocle",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-morals",
@@ -8955,7 +10065,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Morals",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-mustache",
@@ -8979,7 +10092,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Mustache",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-notebook",
@@ -9003,7 +10119,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Notebook",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-pearls",
@@ -9027,7 +10146,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Pearls",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-pie",
@@ -9051,7 +10173,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Pie",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-pocketwatch",
@@ -9075,7 +10200,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Pocketwatch",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-portrait",
@@ -9099,7 +10227,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Portrait",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-sausage",
@@ -9123,7 +10254,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Sausage",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-silver",
@@ -9147,7 +10281,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Silver",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-smallpurse",
@@ -9171,7 +10308,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Smallpurse",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-snail",
@@ -9195,7 +10335,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Snail",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-sock",
@@ -9219,7 +10362,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Sock",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-spoon",
@@ -9243,7 +10389,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Spoon",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-teeth",
@@ -9267,7 +10416,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Teeth",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-tooth",
@@ -9291,7 +10443,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Tooth",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-loot-wig",
@@ -9315,7 +10470,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Wig",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-tex-cobble",
@@ -9339,7 +10497,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "surface",
+      "label": "Cobble",
+      "transparent": false
     },
     {
       "id": "asset.light-fingers-screens-title",
@@ -9367,7 +10528,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "title",
+      "label": "Title",
+      "transparent": false
     },
     {
       "id": "asset.light-fingers-screens-street",
@@ -9395,7 +10559,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "screenshot",
+      "label": "Street",
+      "transparent": false
     },
     {
       "id": "asset.light-fingers-stills-aristocrat0",
@@ -9419,7 +10586,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Goose noble",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-aristocrat1",
@@ -9443,7 +10613,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Pheasant noble",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-enormous0",
@@ -9467,7 +10640,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Bear baker",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-fisher0",
@@ -9491,7 +10667,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Otter fisher",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-fisher1",
@@ -9515,7 +10694,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Heron messenger",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-guard0",
@@ -9539,7 +10721,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Mastiff guard",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-mayor0",
@@ -9563,7 +10748,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Goat mayor",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-merchant0",
@@ -9587,7 +10775,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Beaver merchant",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-merchant1",
@@ -9611,7 +10802,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Boar merchant",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-nervous0",
@@ -9635,7 +10829,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Hedgehog",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-nervous1",
@@ -9659,7 +10856,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Squirrel",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-pensioner0",
@@ -9683,7 +10883,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Tortoise pensioner",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-pensioner1",
@@ -9707,7 +10910,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Shrew pensioner",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-rival0",
@@ -9731,7 +10937,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Raccoon rival thief",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-washer0",
@@ -9755,7 +10964,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Sheep washerwoman",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-washer1",
@@ -9779,7 +10991,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Hen",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-washer2",
@@ -9803,7 +11018,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "person",
+      "label": "Cow milkmaid",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-brick",
@@ -9829,7 +11047,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Brick",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-mags",
@@ -9855,7 +11076,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Mags",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-pip",
@@ -9881,7 +11105,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Pip",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-velvet",
@@ -9907,7 +11134,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Velvet",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-boom",
@@ -9933,7 +11163,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Boom",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-nibbles",
@@ -9959,7 +11192,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Nibbles",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-squeak",
@@ -9985,7 +11221,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Squeak",
+      "transparent": true
     },
     {
       "id": "asset.light-fingers-stills-finch",
@@ -10011,7 +11250,10 @@
         "game.light-fingers"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Finch",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-master-barrels-roll-v1-draft",
@@ -10037,7 +11279,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Barrels roll",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-blasts-v1-draft",
@@ -10061,7 +11306,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Blasts",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-boom-act-v1-draft",
@@ -10087,7 +11335,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Boom act",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-boom-walk-v1-draft",
@@ -10113,7 +11364,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Boom walk",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-clutter-v1-draft",
@@ -10139,7 +11393,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Clutter",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-creatures-v1-draft",
@@ -10165,7 +11422,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Creatures",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-floor-cellar-v1-draft",
@@ -10191,7 +11451,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Floor cellar",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-floor-deep-v1-draft",
@@ -10217,7 +11480,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Floor deep",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-ice-v1-draft",
@@ -10243,7 +11509,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Ice",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-icon-v1-draft",
@@ -10269,7 +11538,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "title",
+      "label": "Icon",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-interface-v1-draft",
@@ -10293,7 +11565,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Interface",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-lab-v1-draft",
@@ -10319,7 +11594,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Lab",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-logo-v1-draft",
@@ -10343,7 +11621,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "title",
+      "label": "Logo",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-props-v1-draft",
@@ -10369,7 +11650,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Props",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-spoon-0-v1-draft",
@@ -10397,7 +11681,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Spoon 0",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-spoon-1-v1-draft",
@@ -10425,7 +11712,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Spoon 1",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-spoon-2-v1-draft",
@@ -10453,7 +11743,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Spoon 2",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-spoon-3-v1-draft",
@@ -10481,7 +11774,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Spoon 3",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-spoon-4-v1-draft",
@@ -10513,7 +11809,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Spoon 4",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-spoon-mended-v1-draft",
@@ -10539,7 +11838,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Spoon mended",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-title-tall-v1-draft",
@@ -10568,7 +11870,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "title",
+      "label": "Title tall",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-title-wide-v1-draft",
@@ -10597,7 +11902,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "title",
+      "label": "Title wide",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-vials-v1-draft",
@@ -10621,7 +11929,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Vials",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-master-walls-v1-draft",
@@ -10647,7 +11958,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "source",
+      "label": "Walls",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-boom-front-1",
@@ -10673,7 +11987,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Front 1",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-boom-front-2",
@@ -10699,7 +12016,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Front 2",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-boom-front-3",
@@ -10725,7 +12045,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Front 3",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-boom-side-1",
@@ -10751,7 +12074,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Side 1",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-boom-side-2",
@@ -10777,7 +12103,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Side 2",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-boom-side-3",
@@ -10803,7 +12132,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Side 3",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-boom-back-1",
@@ -10829,7 +12161,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Back 1",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-boom-back-2",
@@ -10855,7 +12190,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Back 2",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-boom-back-3",
@@ -10881,7 +12219,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Back 3",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-boom-blink",
@@ -10907,7 +12248,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Blink",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-boom-goggles",
@@ -10933,7 +12277,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Goggles",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-boom-place",
@@ -10959,7 +12306,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Place",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-boom-push",
@@ -10985,7 +12335,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Push",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-boom-side-goggles",
@@ -11011,7 +12364,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Side goggles",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-boom-hurt",
@@ -11037,7 +12393,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Hurt",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-boom-down",
@@ -11063,7 +12422,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Down",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-boom-cheer",
@@ -11089,7 +12451,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Cheer",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-boom-drink",
@@ -11115,7 +12480,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "character",
+      "label": "Drink",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-creatures-damp-1",
@@ -11141,7 +12509,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "creature",
+      "label": "Damp 1",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-creatures-damp-2",
@@ -11167,7 +12538,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "creature",
+      "label": "Damp 2",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-creatures-damp-3",
@@ -11193,7 +12567,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "creature",
+      "label": "Damp 3",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-creatures-wick-1",
@@ -11219,7 +12596,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "creature",
+      "label": "Wick 1",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-creatures-wick-2",
@@ -11245,7 +12625,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "creature",
+      "label": "Wick 2",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-creatures-wick-3",
@@ -11271,7 +12654,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "creature",
+      "label": "Wick 3",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-creatures-barrel-crab-1",
@@ -11297,7 +12683,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "creature",
+      "label": "Barrel crab 1",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-creatures-barrel-crab-2",
@@ -11323,7 +12712,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "creature",
+      "label": "Barrel crab 2",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-creatures-barrel-crab-3",
@@ -11349,7 +12741,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "creature",
+      "label": "Barrel crab 3",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-bottles-gathering-powder",
@@ -11375,7 +12770,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Gathering powder",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-bottles-double-charge",
@@ -11401,7 +12799,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Double charge",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-bottles-frost-salts",
@@ -11427,7 +12828,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Frost salts",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-bottles-rubber-flask",
@@ -11453,7 +12857,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Rubber flask",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-bottles-scatter-charge",
@@ -11479,7 +12886,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Scatter charge",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-bottles-bottled-lightning",
@@ -11505,7 +12915,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Bottled lightning",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-bottles-swapping-draught",
@@ -11531,7 +12944,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Swapping draught",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-bottles-wall-breaker",
@@ -11557,7 +12973,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Wall breaker",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-bottles-big-shove",
@@ -11583,7 +13002,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Big shove",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-bottles-leaky-cork",
@@ -11609,7 +13031,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Leaky cork",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-bottles-fireproof-apron",
@@ -11635,7 +13060,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Fireproof apron",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-bottles-spare-flask",
@@ -11661,7 +13089,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "item",
+      "label": "Spare flask",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-barrels-powder",
@@ -11687,7 +13118,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Powder: explodes",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-barrels-frost",
@@ -11713,7 +13147,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Frost: freezes",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-barrels-oil",
@@ -11739,7 +13176,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Oil: burns",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-barrels-pull",
@@ -11765,7 +13205,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Pull: drags things in",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-barrels-powder-roll-1",
@@ -11791,7 +13234,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Powder roll 1",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-barrels-powder-roll-2",
@@ -11817,7 +13263,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Powder roll 2",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-barrels-powder-roll-3",
@@ -11843,7 +13292,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Powder roll 3",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-barrels-frost-roll-1",
@@ -11869,7 +13321,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Frost roll 1",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-barrels-frost-roll-2",
@@ -11895,7 +13350,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Frost roll 2",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-barrels-frost-roll-3",
@@ -11921,7 +13379,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Frost roll 3",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-barrels-oil-roll-1",
@@ -11947,7 +13408,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Oil roll 1",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-barrels-oil-roll-2",
@@ -11973,7 +13437,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Oil roll 2",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-barrels-oil-roll-3",
@@ -11999,7 +13466,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Oil roll 3",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-barrels-pull-roll-1",
@@ -12025,7 +13495,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Pull roll 1",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-barrels-pull-roll-2",
@@ -12051,7 +13524,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Pull roll 2",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-barrels-pull-roll-3",
@@ -12077,7 +13553,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Pull roll 3",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-wall-rack",
@@ -12103,7 +13582,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Wall rack",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-wall-banner",
@@ -12129,7 +13611,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Wall banner",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-wall-fox",
@@ -12155,7 +13640,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Wall fox",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-wall-web",
@@ -12181,7 +13669,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Wall web",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-wall-window",
@@ -12207,7 +13698,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Wall window",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-wall-shelf",
@@ -12233,7 +13727,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Wall shelf",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-wall-lantern",
@@ -12259,7 +13756,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Wall lantern",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-ground-candles",
@@ -12285,7 +13785,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Ground candles",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-ground-straw",
@@ -12311,7 +13814,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Ground straw",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-ground-bottle",
@@ -12337,7 +13843,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Ground bottle",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-ground-bricks",
@@ -12363,7 +13872,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Ground bricks",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-ground-mush",
@@ -12389,7 +13901,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Ground mush",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-ground-bones",
@@ -12415,7 +13930,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Ground bones",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-ground-grate",
@@ -12441,7 +13959,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Ground grate",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-door",
@@ -12467,7 +13988,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Door",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-stair",
@@ -12493,7 +14017,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Stair",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-chest",
@@ -12519,7 +14046,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Chest",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-chest-open",
@@ -12545,7 +14075,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Chest open",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-sign",
@@ -12571,7 +14104,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Sign",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-bracket",
@@ -12597,7 +14133,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Bracket",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-stool",
@@ -12623,7 +14162,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Stool",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-iceblock",
@@ -12649,7 +14191,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Iceblock",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-flask",
@@ -12675,7 +14220,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Flask",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-flask-mini",
@@ -12701,7 +14249,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Flask mini",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-cellar-floor",
@@ -12727,7 +14278,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "surface",
+      "label": "Floor",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-cellar-floor-deep",
@@ -12753,7 +14307,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "surface",
+      "label": "Floor deep",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-cellar-floor-ice",
@@ -12779,7 +14336,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "surface",
+      "label": "Floor ice",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-cellar-wall-front",
@@ -12805,7 +14365,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "surface",
+      "label": "Wall front",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-cellar-wall-cracked",
@@ -12831,7 +14394,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "surface",
+      "label": "Wall cracked",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-cellar-wall-top",
@@ -12857,7 +14423,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "surface",
+      "label": "Wall top",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-cellar-wall-mossy",
@@ -12883,7 +14452,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "surface",
+      "label": "Wall mossy",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-lab-rug",
@@ -12909,7 +14481,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Rug",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-lab-bench",
@@ -12935,7 +14510,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Bench",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-lab-shelf",
@@ -12961,7 +14539,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Bookcase",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-lab-lift",
@@ -12987,7 +14568,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Rope lift",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-lab-board",
@@ -13013,7 +14597,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "object",
+      "label": "Blackboard",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-tavern-1-morning",
@@ -13041,7 +14628,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "1. That morning",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-tavern-2-floor",
@@ -13069,7 +14659,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "2. The floor",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-tavern-3-tables",
@@ -13097,7 +14690,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "3. The tables and stools",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-tavern-4-bar",
@@ -13125,7 +14721,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "4. The bar",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-tavern-5-mended",
@@ -13157,7 +14756,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "place",
+      "label": "5. Everything",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-title-title-wide",
@@ -13186,7 +14788,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "title",
+      "label": "Title wide",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-title-title-tall",
@@ -13215,7 +14820,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "title",
+      "label": "Title tall",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-title-logo",
@@ -13239,7 +14847,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "title",
+      "label": "Logo",
+      "transparent": true
     },
     {
       "id": "asset.barrel-of-trouble-title-icon",
@@ -13265,7 +14876,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "title",
+      "label": "Icon",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-screens-title",
@@ -13294,7 +14908,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "title",
+      "label": "Title",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-screens-opening",
@@ -13322,7 +14939,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "screenshot",
+      "label": "Opening",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-screens-lab-phone",
@@ -13353,7 +14973,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "screenshot",
+      "label": "Lab",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-screens-lab",
@@ -13384,7 +15007,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "screenshot",
+      "label": "Lab",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-screens-cellars",
@@ -13412,7 +15038,10 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "screenshot",
+      "label": "Cellars",
+      "transparent": false
     },
     {
       "id": "asset.barrel-of-trouble-screens-results",
@@ -13442,7 +15071,27 @@
         "game.barrel-of-trouble"
       ],
       "approval_status": "draft",
-      "rights_status": "review-only"
+      "rights_status": "review-only",
+      "kind": "screenshot",
+      "label": "Results",
+      "transparent": false
     }
-  ]
+  ],
+  "kinds": {
+    "character": "One of the eight",
+    "person": "Somebody else",
+    "creature": "An animal or monster",
+    "place": "A building, room or view",
+    "object": "Furniture, props and scenery",
+    "item": "Something to carry or steal",
+    "surface": "A floor or wall texture",
+    "interface": "Icons and emblems",
+    "title": "Title art, logos and app icons",
+    "audio": "Music",
+    "font": "Fonts and their licenses",
+    "screenshot": "A picture of a finished game",
+    "source": "A source painting that other files were cut from",
+    "history": "An earlier version, kept as a record",
+    "tribute": "Belongs to the original game only"
+  }
 }

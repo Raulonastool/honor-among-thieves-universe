@@ -22,4 +22,6 @@ Raul's approach, confirmed 2026-12-22: **don't force canon where there doesn't n
 - Two games may disagree. Neither has to be corrected.
 - "Proposed" means available, not waiting for permission. Keep the label so people can tell a new idea from something a released game already did.
 
+**To see what has caught on,** look at [the ideas list](../library/ideas.md). It shows which games used, changed or skipped each one.
+
 This does not change the facts of the original game, or [what the license covers](../LICENSE.md).

@@ -213,8 +213,8 @@
       "id": "rel.boom-squeak",
       "from": "char.boom",
       "to": "char.squeak",
-      "nature": "Debtor and quiet guarantor",
-      "description": "Squeak bills Boom for everything, in detail. When it matters he signs for Boom himself, and only says so once it is paid.",
+      "nature": "Debtor and reluctant friend",
+      "description": "Squeak bills Boom for everything, in detail, and worries about him more than he lets on.",
       "status": "proposed",
       "source": "game.barrel-of-trouble"
     }
