@@ -2,7 +2,7 @@
   "schema": "hat-universe/assets@1",
   "generated": "2026-12-22",
   "base": "Paths are relative to this file. live_path is relative to the running game.",
-  "count": 572,
+  "count": 587,
   "excluded": "Player records, room data, the developer key and friends' feedback screenshots were left out on purpose.",
   "sound_effects": "All effects are synthesized in source/public/sound.js; no audio files exist for them.",
   "vector_note": "Four legacy treasure SVGs had duplicate attributes removed so they open outside the game.",
@@ -9391,15 +9391,15 @@
       "id": "asset.light-fingers-props-lamp",
       "path": "assets/web/light-fingers/props/lamp.webp",
       "format": "webp",
-      "bytes": 23190,
-      "sha256": "9e8445dcf474bf89ac4ef726b96362351328a359968029d592848172d8988e7c",
+      "bytes": 18562,
+      "sha256": "c10d560c7f01ce0ca2c38fb356665b8aac60fa5947b3b3c1ef1a7c30bf56effa",
       "project_paths": [],
       "dimensions": [
         215,
         480
       ],
       "license": "CC0-1.0",
-      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP. Leftover paving removed from the foot.",
       "characters": [],
       "items": [],
       "locations": [],
@@ -9916,15 +9916,15 @@
       "id": "asset.light-fingers-loot-copper",
       "path": "assets/web/light-fingers/loot/copper.webp",
       "format": "webp",
-      "bytes": 21344,
-      "sha256": "1db2943289b7354df412e02108e996db25139ae8e1c9310b1b80a25c95e95b39",
+      "bytes": 22286,
+      "sha256": "7d62ce67dc72b48f27553108bc1955329a58751e580d105282684b1c3deabd7f",
       "project_paths": [],
       "dimensions": [
         260,
         260
       ],
       "license": "CC0-1.0",
-      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP.",
+      "provenance": "Cut from its source painting, background removed, scaled and saved as WebP. Border lettering replaced with a ring of beads.",
       "characters": [],
       "items": [],
       "locations": [],
@@ -15241,6 +15241,443 @@
       "kind": "screenshot",
       "label": "Results",
       "transparent": false
+    },
+    {
+      "id": "asset.light-fingers-props-coin",
+      "path": "assets/web/light-fingers/props/coin.webp",
+      "format": "webp",
+      "bytes": 9786,
+      "sha256": "6674e50bd34460490a77a601a9c60defd74c94b76d9ef85a637cd2a2d0a85dae",
+      "dimensions": [
+        128,
+        128
+      ],
+      "project_paths": [],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "not-included",
+      "kind": "item",
+      "label": "Gold coin",
+      "purpose": "The coin Finch tosses on the title page",
+      "provenance": "The copper coin, recolored gold in code.",
+      "transparent": true
+    },
+    {
+      "id": "asset.light-fingers-props-board0",
+      "path": "assets/web/light-fingers/props/board0.webp",
+      "format": "webp",
+      "bytes": 4682,
+      "sha256": "adacace4a9c6e51f71da4f826aea10b0b212e8f713a6da93813ab434642410ea",
+      "dimensions": [
+        240,
+        122
+      ],
+      "project_paths": [],
+      "license": "Original code-drawn art for this project",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "not-included",
+      "kind": "object",
+      "label": "Plain sign",
+      "purpose": "Blank shop sign; the words are added in the game",
+      "provenance": "Drawn in code.",
+      "transparent": true
+    },
+    {
+      "id": "asset.light-fingers-props-board1",
+      "path": "assets/web/light-fingers/props/board1.webp",
+      "format": "webp",
+      "bytes": 4360,
+      "sha256": "2ec3ea3e6e6332de66c19dfadc63729c26ac82c786c8fb72c4e4e2c8c9088947",
+      "dimensions": [
+        240,
+        122
+      ],
+      "project_paths": [],
+      "license": "Original code-drawn art for this project",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "not-included",
+      "kind": "object",
+      "label": "Red sign",
+      "purpose": "Blank shop sign; the words are added in the game",
+      "provenance": "Drawn in code.",
+      "transparent": true
+    },
+    {
+      "id": "asset.light-fingers-props-board2",
+      "path": "assets/web/light-fingers/props/board2.webp",
+      "format": "webp",
+      "bytes": 4384,
+      "sha256": "41a0459b9dfadf57c1fdf4e3c1898e942fc9b94d31fc97c12efc7f360e209407",
+      "dimensions": [
+        240,
+        122
+      ],
+      "project_paths": [],
+      "license": "Original code-drawn art for this project",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "not-included",
+      "kind": "object",
+      "label": "Green sign",
+      "purpose": "Blank shop sign; the words are added in the game",
+      "provenance": "Drawn in code.",
+      "transparent": true
+    },
+    {
+      "id": "asset.light-fingers-props-post",
+      "path": "assets/web/light-fingers/props/post.webp",
+      "format": "webp",
+      "bytes": 4476,
+      "sha256": "94f5234c2c3f6e821822bc42228f14c17218221468ad3c659e82adaaa3bf0814",
+      "dimensions": [
+        140,
+        297
+      ],
+      "project_paths": [],
+      "license": "Original code-drawn art for this project",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "not-included",
+      "kind": "object",
+      "label": "Sign post",
+      "purpose": "Holds the shop signs",
+      "provenance": "Drawn in code.",
+      "transparent": true
+    },
+    {
+      "id": "asset.light-fingers-tex-paper",
+      "path": "assets/web/light-fingers/tex/paper.webp",
+      "format": "webp",
+      "bytes": 3182,
+      "sha256": "8f9f0a15a20f284746e3317836e1eb86f99ace486081edbc14ca7f7ba3e18745",
+      "dimensions": [
+        512,
+        512
+      ],
+      "project_paths": [],
+      "license": "Original code-drawn art for this project",
+      "characters": [],
+      "items": [],
+      "locations": [],
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "not-included",
+      "kind": "surface",
+      "label": "Parchment",
+      "purpose": "Page texture",
+      "provenance": "Made in code.",
+      "transparent": false
+    },
+    {
+      "id": "asset.light-fingers-trailer-goose-watch",
+      "path": "assets/web/light-fingers/trailer/goose-watch.webp",
+      "format": "webp",
+      "bytes": 100330,
+      "sha256": "35224b20ffd17ece80857293a8130be8e9859082777fa375965d791373a0532a",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "project_paths": [],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.crookhaven"
+      ],
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "not-included",
+      "kind": "person",
+      "label": "Goose noble in the market",
+      "purpose": "Scene from the trailer",
+      "provenance": "Frame from an AI-generated animation. See style/light-fingers/trailer-generation.json.",
+      "transparent": false
+    },
+    {
+      "id": "asset.light-fingers-trailer-finch-grin",
+      "path": "assets/web/light-fingers/trailer/finch-grin.webp",
+      "format": "webp",
+      "bytes": 79344,
+      "sha256": "7ba91504c0310420515b1b6aef17c6602e9d3d13417f2244934dcd3c8105cf89",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "project_paths": [],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crookhaven"
+      ],
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "not-included",
+      "kind": "character",
+      "label": "Finch grins",
+      "purpose": "Scene from the trailer",
+      "provenance": "Frame from an AI-generated animation. See style/light-fingers/trailer-generation.json.",
+      "transparent": false
+    },
+    {
+      "id": "asset.light-fingers-trailer-the-lift",
+      "path": "assets/web/light-fingers/trailer/the-lift.webp",
+      "format": "webp",
+      "bytes": 84834,
+      "sha256": "b9acaccdb446017dad283699ab00854316a7e56c757ac54a7cc1fd206a2867f3",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "project_paths": [],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crookhaven"
+      ],
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "not-included",
+      "kind": "character",
+      "label": "Lifting the watch",
+      "purpose": "Scene from the trailer",
+      "provenance": "Frame from an AI-generated animation. See style/light-fingers/trailer-generation.json.",
+      "transparent": false
+    },
+    {
+      "id": "asset.light-fingers-trailer-goose-notices",
+      "path": "assets/web/light-fingers/trailer/goose-notices.webp",
+      "format": "webp",
+      "bytes": 110640,
+      "sha256": "b26f63af5043ffd3fcc2d0645b240bea9a28d41efab3a259f2eca4b013833464",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "project_paths": [],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crookhaven"
+      ],
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "not-included",
+      "kind": "character",
+      "label": "The goose notices",
+      "purpose": "Scene from the trailer",
+      "provenance": "Frame from an AI-generated animation. See style/light-fingers/trailer-generation.json.",
+      "transparent": false
+    },
+    {
+      "id": "asset.light-fingers-trailer-guard-turns",
+      "path": "assets/web/light-fingers/trailer/guard-turns.webp",
+      "format": "webp",
+      "bytes": 72840,
+      "sha256": "da5bd8607ef1d29c5ee22132f9cfc08cd55c30af64435e6e94ad351cdd18c4ab",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "project_paths": [],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "characters": [],
+      "items": [],
+      "locations": [
+        "loc.crookhaven"
+      ],
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "not-included",
+      "kind": "person",
+      "label": "Mastiff guard turns",
+      "purpose": "Scene from the trailer",
+      "provenance": "Frame from an AI-generated animation. See style/light-fingers/trailer-generation.json.",
+      "transparent": false
+    },
+    {
+      "id": "asset.light-fingers-trailer-chase",
+      "path": "assets/web/light-fingers/trailer/chase.webp",
+      "format": "webp",
+      "bytes": 78244,
+      "sha256": "96ab756d79045198d9d6a444b45852389a84abc439f15a4408a623882634b8ab",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "project_paths": [],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crookhaven"
+      ],
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "not-included",
+      "kind": "character",
+      "label": "The chase",
+      "purpose": "Scene from the trailer",
+      "provenance": "Frame from an AI-generated animation. See style/light-fingers/trailer-generation.json.",
+      "transparent": false
+    },
+    {
+      "id": "asset.light-fingers-trailer-cart-leap",
+      "path": "assets/web/light-fingers/trailer/cart-leap.webp",
+      "format": "webp",
+      "bytes": 86366,
+      "sha256": "4da5534b31e839eacf6c4f3f5cb9282bca4f76d90e7f15b41378a19e35da18f4",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "project_paths": [],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crookhaven"
+      ],
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "not-included",
+      "kind": "character",
+      "label": "Over the cabbage cart",
+      "purpose": "Scene from the trailer",
+      "provenance": "Frame from an AI-generated animation. See style/light-fingers/trailer-generation.json.",
+      "transparent": false
+    },
+    {
+      "id": "asset.light-fingers-trailer-rooftop-wink",
+      "path": "assets/web/light-fingers/trailer/rooftop-wink.webp",
+      "format": "webp",
+      "bytes": 86640,
+      "sha256": "b8243b5890e577a3bc3e5e81b810a41aaccab0575a6c5a42c3f57184eeebcfe8",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "project_paths": [],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crookhaven"
+      ],
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "not-included",
+      "kind": "character",
+      "label": "Finch on the rooftop",
+      "purpose": "Scene from the trailer",
+      "provenance": "Frame from an AI-generated animation. See style/light-fingers/trailer-generation.json.",
+      "transparent": false
+    },
+    {
+      "id": "asset.light-fingers-trailer-trailer",
+      "path": "assets/web/light-fingers/trailer/trailer.mp4",
+      "format": "mp4",
+      "bytes": 19804810,
+      "sha256": "06129d3061d068afff3c56f5f640e84f7d2803e4f3962d0c801ca3662898ba20",
+      "project_paths": [],
+      "license": "AI-generated for the owner project; Verify provider terms before external distribution. No general public license granted.",
+      "characters": [
+        "char.finch"
+      ],
+      "items": [],
+      "locations": [
+        "loc.crookhaven"
+      ],
+      "used_in_game": false,
+      "used_in": [
+        "game.light-fingers"
+      ],
+      "approval_status": "draft",
+      "rights_status": "not-included",
+      "kind": "video",
+      "label": "Light Fingers trailer",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "duration_seconds": 32.7,
+      "purpose": "Trailer, 720p copy",
+      "provenance": "AI-generated animation, narration and music, cut with recorded gameplay. See style/light-fingers/trailer-generation.json."
     }
   ],
   "kinds": {
@@ -15258,7 +15695,8 @@
     "screenshot": "A picture of a finished game",
     "source": "A source painting that other files were cut from",
     "history": "An earlier version, kept as a record",
-    "tribute": "Belongs to the original game only"
+    "tribute": "Belongs to the original game only",
+    "video": "Trailers and film clips"
   },
   "licenses": {
     "CC0-1.0": "Free for anyone to use, change and sell. No credit needed. See LICENSE.md and LICENSES/CC0-1.0.txt."

@@ -15,11 +15,11 @@ Each page has what to keep the same, how they talk, and every picture of them al
 ## Everything else
 | Shelf | What is there |
 |---|---|
-| [Ideas](ideas.md) | 46 story ideas, and which games picked them up |
-| [People and creatures](people-and-creatures.md) | 19 pictures of people and 10 of creatures |
+| [Ideas](ideas.md) | 51 story ideas, and which games picked them up |
+| [People and creatures](people-and-creatures.md) | 21 pictures of people and 10 of creatures |
 | [Places](places.md) | 30 buildings, rooms and views |
-| [Objects and items](objects-and-items.md) | 75 objects and 59 items |
-| [Surfaces, interface and titles](surfaces-and-interface.md) | 16 textures, 15 icons and emblems, and title art |
+| [Objects and items](objects-and-items.md) | 79 objects and 60 items |
+| [Surfaces, interface and titles](surfaces-and-interface.md) | 17 textures, 15 icons and emblems, and title art |
 | Music (*not included*) | [The Rogue's Waltz](../assets/web/audio/rogues-waltz.mp3) and its [midnight version](../assets/web/audio/rogues-waltz-midnight-v1.mp3) |
 
 **What the labels mean:** *approved* means Raul has approved the art. *Draft* means he hasn't yet. *Original* means it came with the original game or has no review recorded.
