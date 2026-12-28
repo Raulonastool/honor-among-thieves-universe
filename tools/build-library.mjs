@@ -81,7 +81,7 @@ ${mine.length?table(mine):''}
 ## Pictures
 ${RIGHTS('../../')} Start new art from the reference drawing, never from words alone.
 ${grid(solo,'../../',90,6)}
-[All characters](../README.md#characters) • [Full record](../../CHARACTERS.json)
+[All characters](../README.md#characters) • [Voice sheet](../../style/voices/${n}.md) • [Full record](../../CHARACTERS.json)
 `;
 }
 const page=(f,title,intro,secs)=>out['library/'+f]=`${NOTE}# ${title}\n\n${intro}\n\n${RIGHTS(up)}\n${secs.map(([h,l,w,c])=>`\n## ${h}\n${grid(l,up,w,c)}`).join('')}\n[Back to the library](README.md)\n`;

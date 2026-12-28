@@ -43,6 +43,8 @@ Fonts use the SIL Open Font License. The Blitmap rose is already CC0 from its cr
 
 ## The Late Mr. Tuttle (development)
 - [New people, places and Guild rules](canon/LATE_MR_TUTTLE.md)
+- [Storytelling](style/STORYTELLING.md): scenes, comedy, mystery and endings
+- [Voice sheets](style/voices/README.md): how each character talks, wants and hides
 - [Writing dialogue](style/DIALOGUE.md)
 - [Crookhaven after dark: night art](style/NOIR.md)
 - [The game, and ideas to reuse](games/THE_LATE_MR_TUTTLE.md)

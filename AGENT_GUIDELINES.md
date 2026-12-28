@@ -23,7 +23,9 @@
 - The dedication letter is personal. Do not quote or alter it elsewhere.
 
 ## Writing a character
-Use the `speech` and `dialogue` fields. Quick test: hide the name; can you still tell who is talking?
+**Before writing a scene, read [storytelling](style/STORYTELLING.md) and the [voice sheet](style/voices/README.md) for everybody in it.** For quick shouts, use the `speech` and `dialogue` fields. Quick test: hide the name; can you still tell who is talking?
+
+These are shouts from a party game. A longer scene needs the plainer voice on the voice sheets.
 
 | | Say | Avoid |
 |---|---|---|

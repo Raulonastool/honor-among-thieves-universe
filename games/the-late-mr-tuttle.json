@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "game.the-late-mr-tuttle",
   "name": "The Late Mr. Tuttle",
-  "status": "in-development",
+  "status": "playable",
   "source": "external",
   "canonImpact": "fixed-story",
   "worldEra": "after-dungeon",
@@ -20,7 +20,7 @@
     "item.hourglass"
   ],
   "runtime": "independent",
-  "notes": "Playable: the opening, the locked room, Finch and Velvet. All new lore is proposed. The solution is withheld from this public repository.",
+  "notes": "Playable from beginning to end. All new lore is proposed. The solution is withheld from this public repository.",
   "ideas": {
     "used": [],
     "changed": [],

@@ -2,6 +2,8 @@
 
 Eight recognizable characters, rotating four-seat groups as working direction. Shipped roles and painted appearances are authoritative; proposed emotional development below is not a retroactive biography. Ages, families, origins and romance remain unspecified. Character abilities in future games require game-specific design; original flagship characters remain cosmetic.
 
+**Writing them?** See the [voice sheets](../style/voices/README.md).
+
 ## Finch the Fox — The Self-Appointed Leader
 
 ![Finch original neutral portrait](../assets/web/portraits/finch-neutral.webp)
