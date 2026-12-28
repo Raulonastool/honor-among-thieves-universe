@@ -18,7 +18,7 @@ Floors, walls, icons and title art.
 
 |   |   |   |   |   |
 |---|---|---|---|---|
-| <a href="../assets/web/light-fingers/tex/cobble.webp"><img src="../assets/web/light-fingers/tex/cobble.webp" width="110" alt="Cobble"></a><br>Cobble |  |  |  |  |
+| <a href="../assets/web/light-fingers/tex/cobble.webp"><img src="../assets/web/light-fingers/tex/cobble.webp" width="110" alt="Cobble"></a><br>Cobble | <a href="../assets/web/light-fingers/tex/paper.webp"><img src="../assets/web/light-fingers/tex/paper.webp" width="110" alt="Parchment"></a><br>Parchment<br>*not included* |  |  |  |
 
 **Barrel of Trouble** · draft
 

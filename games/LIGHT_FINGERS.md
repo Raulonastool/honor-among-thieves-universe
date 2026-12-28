@@ -14,6 +14,9 @@ Finch walks, then runs, through Crookhaven. There is no steal button: passing cl
 - **Barrels, carts, stalls, puddles and chickens** get in the way.
 - **The pace builds** from a stroll to a sprint, and the music speeds up with it. Day turns to night across seven districts.
 - **Collection:** 40 items to find. The Daily Vine reports every run.
+- **Who carries what:** each kind of person has their own things, and perfect steals find better ones.
+- **Today's List:** three things to steal each day, the same for everyone. Finishing it builds a streak. One missed day is forgiven.
+- **Medals and achievements:** bronze, silver and gold for stealing more of each item, and 16 achievements with three levels.
 
 ## Ideas other games can reuse
 
@@ -23,8 +26,13 @@ Finch walks, then runs, through Crookhaven. There is no steal button: passing cl
 | Always a way through | The street is built around a safe path, so there should always be a way past. | Any runner |
 | One street a day | Everyone gets the same daily street and can race the leader's ghost. | Any daily challenge |
 | Scores come from replayed moves | The server plays the run again and works out the score itself. | Any leaderboard |
+| A short list each day | Three things to find, easier to get that day. Missing one day doesn't break the streak. | Any collecting game |
+| Medals for repeats | Finding something again still counts toward the next medal. | Any collecting game |
 | No sign-in needed | Guests go on the leaderboard and keep their scores if they sign in later. | Any leaderboard |
 | Plain results | Say what happened, then show the numbers. Joke headlines wore thin over repeated runs. | Any game replayed often |
+
+## Trailer
+[Watch the trailer](../assets/web/light-fingers/trailer/trailer.mp4), 33 seconds. The scenes and how they were made are in the [art kit](../style/light-fingers/README.md#trailer).
 
 ## Before release
 - Play it on more phones. A short freeze was reported after restarting, and it isn't confirmed fixed.

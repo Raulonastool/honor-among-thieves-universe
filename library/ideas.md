@@ -53,15 +53,20 @@ When you choose, note it in your game's record so the next person can see it. [H
 | ID | Idea | Started in | Use it in | Picked up since |
 |---|---|---|---|---|
 | LF-01 | Finch picks pockets on the streets of Crookhaven by walking very close to people. | Light Fingers | Any game | Not yet |
-| LF-02 | Seventeen townsfolk, including a goose noble with a monocle, a bear baker, a goat mayor and a mastiff guard. None has a name yet. | Light Fingers | Any game | Not yet |
+| LF-02 | Seventeen townsfolk, including a goose noble with a monocle, a bear baker, a goat mayor and a mastiff guard. Four have proposed names, LF-11 to LF-14. | Light Fingers | Any game | Not yet |
 | LF-03 | The mayor is a goat who wears a chain of office. | Light Fingers | Any game | Not yet |
 | LF-04 | The town guard are mastiffs in blue tabards. | Light Fingers | Any game | Not yet |
 | LF-05 | Finch has a rival: a raccoon in a green hood. | Light Fingers | Any game | Not yet |
 | LF-06 | Seven district names: Market Row, Spoon Lane, Temple Steps, Guildhall Hill, Tinkers' End, The Old Ruins and Baker's Dawn. | Light Fingers | Best kept to this game | Not yet |
-| LF-07 | Gerald, a snail with his name painted on his shell. | Light Fingers | Any game, as a cameo | Not yet |
+| LF-07 | Gerald, a snail in a red bow tie. | Light Fingers | Any game, as a cameo | Not yet |
 | LF-08 | Brick's notebook holds poems, mostly about rain. | Light Fingers | Any game | Not yet |
 | LF-09 | Clause nine is underlined twice in Squeak's contract. | Light Fingers | Any game | Not yet |
 | LF-10 | The Unqualified King reigned for nine days. | Light Fingers | Any game | Not yet |
+| LF-11 | **Lord Pomfrey:** the goose noble in the purple coat and top hat. His gold watch has the family crest on it, and Finch keeps stealing it. | Light Fingers | Any game | Not yet |
+| LF-12 | **Sorrel:** the raccoon in the green hood, Finch's rival. Why they are rivals is left open. | Light Fingers | Any game | Not yet |
+| LF-13 | **Mayor Thrupp:** the goat with the chain of office. | Light Fingers | Any game | Not yet |
+| LF-14 | **Sergeant Hobb:** a mastiff in the town guard. | Light Fingers | Any game | Not yet |
+| LF-15 | You can guess what people carry from what they do. Fishers have fish, the baker has pies and cheese, and nobles have monocles and pearls. | Light Fingers | Any game | Not yet |
 
 ## Older pieces that games have used or changed
 | ID | What happened |

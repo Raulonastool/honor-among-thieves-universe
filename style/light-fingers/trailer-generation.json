@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "reviewStatus": "draft",
+  "game": "game.light-fingers",
+  "note": "Exact prompts. References are listed in the order they were sent. Each was a single figure or object cropped from the file named, on a plain background.",
+  "generations": [
+    {
+      "part": "Story scenes, 18 seconds",
+      "timestamp": "2026-12-24T16:58:25.193Z",
+      "provider": "fal through Bash.tv",
+      "model": "alibaba/happy-wan/prime/reference-to-video",
+      "input": {
+        "aspect_ratio": "16:9",
+        "audio": true,
+        "duration": 18,
+        "prompt": "A premium cinematic animated commercial for a mobile game, 18 seconds, seven shots with clean hard cuts. Style: high-end hand-painted 2D storybook feature animation with ink outlines, exactly matching the character art in the reference images, rich painterly backgrounds, volumetric golden light, shallow depth of field, expressive snappy character acting, dynamic camera. Setting: Crookhaven, a crooked medieval fantasy market town of leaning timber houses, striped market stalls, lanterns and cobblestones, crowded with clothed animal townsfolk.\n\nCharacters: FINCH is the lean orange fox thief in the burgundy hooded cloak in Image 1 (seen from behind in Image 5). THE GOOSE is the haughty aristocrat in purple coat and top hat in Image 2. THE GUARD is the bulldog in blue tabard and steel helmet in Image 3. THE WATCH is the gold pocket watch in Image 4. The plain backgrounds of the reference images are not part of the scene.\n\nShot 1 (0-2.5s): Sweeping crane shot down through the golden-hour market, settling on the haughty Goose strolling through the crowd, nose in the air, the gold Watch swinging on its chain from his waistcoat and glinting.\nShot 2 (2.5-4.5s): Close-up. Finch leans in a shadowed doorway. His eyes catch the glint. One eyebrow rises. A slow sly grin.\nShot 3 (4.5-7s): Extreme close-up in slow motion as they pass shoulder to shoulder: Finch's dark gloved fingers delicately lift the gold Watch from the Goose's waistcoat, chain trailing through sunlit dust.\nShot 4 (7-9.5s): Finch saunters toward the camera, smug, twirling the Watch on its chain. Behind him, the Goose pats his pockets and his beak drops open in outrage.\nShot 5 (9.5-11s): Crash zoom onto the Guard's face as he turns and his eyes narrow.\nShot 6 (11-15s): Exhilarating chase. Low camera races backward in front of Finch as he sprints toward us down the market street, eyes wide, cloak streaming, coins spilling from his arms, the Guard and the furious Goose charging behind, chickens scattering, cabbages flying.\nShot 7 (15-18s): Calm. Dusk rooftop above the glowing town. Finch sits on the ridge tiles beside a small heap of treasure, looks straight into the camera, winks, and flips a gold coin spinning toward the lens until it fills the frame.\n\nEach character appears only once per shot, with consistent design throughout. Audio: sound effects only, crowd murmur, footsteps, chain clink, goose honk, chickens. No music, no speech, no narration. No text, no captions, no logos, no watermark.",
+        "resolution": "720p"
+      },
+      "references": [
+        "assets/masters/light-fingers/finch-acts-v1-draft.webp",
+        "assets/masters/light-fingers/aristocrat0-v1-draft.webp",
+        "assets/masters/light-fingers/guard0-v1-draft.webp",
+        "assets/web/light-fingers/loot/pocketwatch.webp",
+        "assets/masters/light-fingers/finch-run-v1-draft.webp"
+      ]
+    },
+    {
+      "part": "Chase and cart leap, 6 seconds",
+      "timestamp": "2026-12-24T17:03:16.090Z",
+      "provider": "fal through Bash.tv",
+      "model": "alibaba/happy-wan/prime/reference-to-video",
+      "input": {
+        "aspect_ratio": "16:9",
+        "audio": true,
+        "duration": 6,
+        "prompt": "High-end hand-painted 2D storybook feature animation with ink outlines, exactly matching the character art in the reference images; rich painterly backgrounds, golden late-afternoon light, strong motion blur, dynamic camera. The plain backgrounds of the reference images are not part of the scene. Setting: a crooked medieval fantasy market street of leaning timber houses, striped stalls and cobblestones.\n\nFINCH is the lean orange fox in the burgundy hooded cloak in Image 1. THE GOOSE is the aristocrat in purple coat and top hat in Image 2. THE GUARD is the bulldog in blue tabard and steel helmet in Image 3.\n\nShot 1 (0-3s): Fast side-on tracking shot, the camera racing alongside from left to right. Finch sprints in full profile, a long natural two-legged running stride, body leaning hard forward, arms pumping, cloak and bushy tail streaming straight behind him, the street whipping past in motion blur. Several paces behind him the Guard and then the Goose run in pursuit, the Goose flapping and shouting. He clutches a bulging sack, coins trailing out of it.\nHard cut.\nShot 2 (3-6s): Low angle beside a wooden vegetable cart. Finch leaps clean over the cart toward and past the camera, cloak spread wide against the sun, gloves pushing off the cart, cabbages and coins exploding outward in slow motion. The Guard crashes into the cart behind him.\n\nEach character appears only once per shot. Audio: sound effects only, running feet, goose honking, cart crash. No music, no speech. No text, no captions, no logo.",
+        "resolution": "720p"
+      },
+      "references": [
+        "assets/masters/light-fingers/finch-acts-v1-draft.webp",
+        "assets/masters/light-fingers/aristocrat0-v1-draft.webp",
+        "assets/masters/light-fingers/guard0-v1-draft.webp"
+      ]
+    },
+    {
+      "part": "Narration",
+      "timestamp": "2026-12-24T17:06:02.807Z",
+      "provider": "fal through Bash.tv",
+      "model": "elevenlabs/tts/eleven-v4",
+      "input": {
+        "output_format": "mp3_44100_192",
+        "stability": 0.4,
+        "text": "[warm, sly storyteller] In Crookhaven, every pocket is full.\n\n[long pause]\n\n[dry, amused] For now.\n\n[long pause]\n\n[confident, playful] Get close. Steal everything.\n\n[long pause]\n\n[lowered, ominous] But get too close...\n\n[long pause]\n\n[urgent, delighted] Run!\n\n[long pause]\n\n[warm, confident] Light Fingers. Play free now.",
+        "timestamps": true,
+        "voice": "George"
+      },
+      "references": []
+    },
+    {
+      "part": "Score",
+      "timestamp": "2026-12-24T17:06:36.860Z",
+      "provider": "fal through Bash.tv",
+      "model": "elevenlabs/music/v2.5",
+      "input": {
+        "force_instrumental": true,
+        "music_length_ms": 33000,
+        "prompt": "Original instrumental score for a 32-second animated comedy heist commercial, 140 BPM, D minor, premium feature-animation orchestra. 0-9 seconds: sneaky tiptoe pizzicato strings, bassoon and clarinet, finger snaps, sly and sparse. 9 seconds: big confident drop, swaggering gypsy-jazz caper groove with upright bass, brushed drums, accordion, plucked strings and brass stabs. 15.5 seconds: sudden stop, one held tense tremolo string note. 17 seconds: explosive full-speed chase, galloping strings, driving drums, brass, fiddle, thrilling and fun. 26 seconds: drops to quiet playful solo pizzicato and celesta. 29 seconds: triumphant final brass and strings hit with a cheeky two-note button ending, ring out. No vocals."
+      },
+      "references": []
+    }
+  ]
+}
